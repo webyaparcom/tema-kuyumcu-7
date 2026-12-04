@@ -1,0 +1,39 @@
+{
+  "id": "5e6e2x7ozo",
+  "name": {
+    "tr": "Galeri",
+    "en": "Gallery",
+    "ar": "المعرض"
+  },
+  "description": {
+    "tr": "Cevdet Mücevherat vitrininden burma, tektaş, hasır, ziynet ve alyans kareleri (temsilî).",
+    "en": "Frames of twisted bangles, solitaires, woven bangles, coins and bands from the Cevdet Mucevherat display (representative).",
+    "ar": "لقطات من واجهة Cevdet Mücevherat للأساور والسوليتير والليرات والدبل (تمثيلية)."
+  },
+  "keyword": {
+    "tr": "kuyumcu galeri, altın bilezik, pırlanta yüzük",
+    "en": "jeweller gallery, gold bangle, diamond ring",
+    "ar": "معرض صائغ، سوار ذهب، خاتم ألماس"
+  },
+  "path": "galeri",
+  "icon": "photo_library",
+  "category": "",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "0j6td4"
+    ],
+    "footer": []
+  },
+  "index": 3,
+  "url": "",
+  "text": {},
+  "title": {
+    "tr": "Galeri",
+    "en": "Gallery",
+    "ar": "المعرض"
+  },
+  "date": "2026-12-03T18:37:33.875Z",
+  "update": "2026-12-03T21:51:00.285Z"
+}

@@ -1,0 +1,41 @@
+{
+  "id": "n2d96b9vlb",
+  "name": {
+    "tr": "Set & Rehber",
+    "en": "Sets & Guide",
+    "ar": "الأطقم والدليل"
+  },
+  "description": {
+    "tr": "Düğün ve nişan seti seçici, pırlanta 4C rehberi ve yüzük ölçü hesaplayıcı: toplam gram, tahmini fiyat ve WhatsApp ile sorma.",
+    "en": "Wedding and engagement set picker, diamond 4C guide and ring size calculator: total weight, estimated price and asking on WhatsApp.",
+    "ar": "منتقي أطقم الزفاف والخطوبة ودليل الألماس 4C وحاسبة مقاس الخاتم: الوزن الكلي والسعر التقديري والسؤال عبر واتساب."
+  },
+  "keyword": {
+    "tr": "düğün seti, nişan seti, pırlanta 4C, yüzük ölçüsü",
+    "en": "wedding set, engagement set, diamond 4C, ring size",
+    "ar": "طقم زفاف، طقم خطوبة، الألماس 4C، مقاس الخاتم"
+  },
+  "path": "rehber",
+  "icon": "redeem",
+  "category": "",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "btp9jw",
+      "s2l2bl",
+      "2ognh1"
+    ],
+    "footer": []
+  },
+  "index": 2,
+  "url": "",
+  "text": {},
+  "title": {
+    "tr": "Set & Rehber",
+    "en": "Sets & Guide",
+    "ar": "الأطقم والدليل"
+  },
+  "date": "2026-12-03T18:37:33.865Z",
+  "update": "2026-12-03T21:51:00.281Z"
+}

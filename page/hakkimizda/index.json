@@ -1,0 +1,47 @@
+{
+  "name": {
+    "tr": "Kurumsal",
+    "en": "About",
+    "ar": "من نحن"
+  },
+  "status": "play",
+  "category": "",
+  "id": "hakkimizda",
+  "url": "",
+  "path": "hakkimizda",
+  "index": 0,
+  "icon": "storefront",
+  "desing": {
+    "header": [],
+    "body": [
+      "lkmjly",
+      "iuocfd"
+    ],
+    "footer": []
+  },
+  "pathnext": "",
+  "description": {
+    "tr": "Cevdet Mücevherat: Gaziantep Şehitkamil'de ayar damgalı altın, ziynet ve sertifikalı pırlanta; tartı, yazılı fiyat ve bakım ilkeleri.",
+    "en": "Cevdet Mucevherat: hallmarked gold, coins and certified diamonds in Sehitkamil, Gaziantep; weighing, written price and care principles.",
+    "ar": "Cevdet Mücevherat: ذهب مدموغ وليرات وألماس معتمد في شهيد كامل، غازي عنتاب؛ مبادئ الوزن والسعر المكتوب والعناية."
+  },
+  "spot": {
+    "tr": "",
+    "en": "",
+    "ar": ""
+  },
+  "desc": {},
+  "title": {
+    "tr": "Kurumsal",
+    "en": "About",
+    "ar": "من نحن"
+  },
+  "keyword": {
+    "tr": "Gaziantep kuyumcu, Şehitkamil kuyumcu, ayar damgası",
+    "en": "Gaziantep jeweller, Sehitkamil jeweller, hallmark",
+    "ar": "صائغ غازي عنتاب، صائغ شهيد كامل، دمغة العيار"
+  },
+  "text": {},
+  "update": "2026-12-03T21:51:00.274Z",
+  "date": "2026-10-30"
+}

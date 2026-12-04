@@ -1,0 +1,40 @@
+{
+  "id": "5b4izic56b",
+  "name": {
+    "tr": "Katalog",
+    "en": "Catalogue",
+    "ar": "الكتالوج"
+  },
+  "description": {
+    "tr": "22 ayar burma ve hasır bilezik, İtalyan zincir, çeyrek, yarım, tam, ata, gram altın, tektaş ve alyans: ayar, tür ve grama göre filtreli katalog.",
+    "en": "Twisted and woven 22K bangles, Italian chains, gold coins, gold bars, solitaires and wedding bands in a catalogue filtered by karat, type and weight.",
+    "ar": "أساور مبرومة ومضفورة عيار 22 وسلاسل إيطالية وليرات وسبائك وسوليتير ودبل في كتالوج مصفّى حسب العيار والنوع والوزن."
+  },
+  "keyword": {
+    "tr": "burma bilezik, hasır bilezik, çeyrek altın, gram altın, tektaş",
+    "en": "twisted bangle, woven bangle, quarter gold coin, gold bar, solitaire",
+    "ar": "سوار مبروم، سوار مضفور، ربع ليرة، سبيكة ذهب، سوليتير"
+  },
+  "path": "katalog",
+  "icon": "storefront",
+  "category": "",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "mb09mw",
+      "jfbguc"
+    ],
+    "footer": []
+  },
+  "index": 1,
+  "url": "",
+  "text": {},
+  "title": {
+    "tr": "Katalog",
+    "en": "Catalogue",
+    "ar": "الكتالوج"
+  },
+  "date": "2026-12-03T18:37:33.856Z",
+  "update": "2026-12-03T21:51:00.277Z"
+}

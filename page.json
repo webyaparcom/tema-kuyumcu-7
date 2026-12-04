@@ -1,0 +1,163 @@
+{
+  "data": [
+    {
+      "name": {
+        "tr": "Kurumsal",
+        "en": "About",
+        "ar": "من نحن"
+      },
+      "status": "play",
+      "id": "hakkimizda",
+      "path": "hakkimizda",
+      "category": "",
+      "url": "",
+      "index": 0,
+      "icon": "storefront",
+      "desing": {
+        "header": [],
+        "body": [
+          "lkmjly",
+          "iuocfd"
+        ],
+        "footer": []
+      },
+      "pathnext": "",
+      "description": {
+        "tr": "Cevdet Mücevherat: Gaziantep Şehitkamil'de ayar damgalı altın, ziynet ve sertifikalı pırlanta; tartı, yazılı fiyat ve bakım ilkeleri.",
+        "en": "Cevdet Mucevherat: hallmarked gold, coins and certified diamonds in Sehitkamil, Gaziantep; weighing, written price and care principles.",
+        "ar": "Cevdet Mücevherat: ذهب مدموغ وليرات وألماس معتمد في شهيد كامل، غازي عنتاب؛ مبادئ الوزن والسعر المكتوب والعناية."
+      }
+    },
+    {
+      "id": "5b4izic56b",
+      "name": {
+        "tr": "Katalog",
+        "en": "Catalogue",
+        "ar": "الكتالوج"
+      },
+      "description": {
+        "tr": "22 ayar burma ve hasır bilezik, İtalyan zincir, çeyrek, yarım, tam, ata, gram altın, tektaş ve alyans: ayar, tür ve grama göre filtreli katalog.",
+        "en": "Twisted and woven 22K bangles, Italian chains, gold coins, gold bars, solitaires and wedding bands in a catalogue filtered by karat, type and weight.",
+        "ar": "أساور مبرومة ومضفورة عيار 22 وسلاسل إيطالية وليرات وسبائك وسوليتير ودبل في كتالوج مصفّى حسب العيار والنوع والوزن."
+      },
+      "path": "katalog",
+      "icon": "storefront",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "mb09mw",
+          "jfbguc"
+        ],
+        "footer": []
+      },
+      "index": 1
+    },
+    {
+      "id": "n2d96b9vlb",
+      "name": {
+        "tr": "Set & Rehber",
+        "en": "Sets & Guide",
+        "ar": "الأطقم والدليل"
+      },
+      "description": {
+        "tr": "Düğün ve nişan seti seçici, pırlanta 4C rehberi ve yüzük ölçü hesaplayıcı: toplam gram, tahmini fiyat ve WhatsApp ile sorma.",
+        "en": "Wedding and engagement set picker, diamond 4C guide and ring size calculator: total weight, estimated price and asking on WhatsApp.",
+        "ar": "منتقي أطقم الزفاف والخطوبة ودليل الألماس 4C وحاسبة مقاس الخاتم: الوزن الكلي والسعر التقديري والسؤال عبر واتساب."
+      },
+      "path": "rehber",
+      "icon": "redeem",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "btp9jw",
+          "s2l2bl",
+          "2ognh1"
+        ],
+        "footer": []
+      },
+      "index": 2
+    },
+    {
+      "id": "5e6e2x7ozo",
+      "name": {
+        "tr": "Galeri",
+        "en": "Gallery",
+        "ar": "المعرض"
+      },
+      "description": {
+        "tr": "Cevdet Mücevherat vitrininden burma, tektaş, hasır, ziynet ve alyans kareleri (temsilî).",
+        "en": "Frames of twisted bangles, solitaires, woven bangles, coins and bands from the Cevdet Mucevherat display (representative).",
+        "ar": "لقطات من واجهة Cevdet Mücevherat للأساور والسوليتير والليرات والدبل (تمثيلية)."
+      },
+      "path": "galeri",
+      "icon": "photo_library",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "0j6td4"
+        ],
+        "footer": []
+      },
+      "index": 3
+    },
+    {
+      "id": "49i58asnrm",
+      "name": {
+        "tr": "Randevu",
+        "en": "Appointment",
+        "ar": "موعد"
+      },
+      "description": {
+        "tr": "Set hazırlama, pırlanta danışmanlığı, ölçü ayarı ve bozdurma için mağaza randevusu: hizmetleri seçin, gün ve saat belirleyin, WhatsApp ile iletin.",
+        "en": "Store appointment for set preparation, diamond consultation, resizing and exchange: choose services, a day and time, send via WhatsApp.",
+        "ar": "موعد في المتجر لتجهيز الأطقم واستشارة الألماس وتعديل المقاس والصرف: اختر الخدمات واليوم والساعة وأرسل عبر واتساب."
+      },
+      "path": "randevu",
+      "icon": "event",
+      "category": "",
+      "status": "play",
+      "desing": {
+        "header": [],
+        "body": [
+          "lh3g5w"
+        ],
+        "footer": []
+      },
+      "index": 4
+    },
+    {
+      "name": {
+        "tr": "İletişim",
+        "en": "Contact",
+        "ar": "اتصل بنا"
+      },
+      "status": "play",
+      "id": "iletisim",
+      "path": "iletisim",
+      "category": "",
+      "url": "",
+      "index": 5,
+      "icon": "call",
+      "desing": {
+        "header": [],
+        "body": [
+          "xll01u"
+        ],
+        "footer": []
+      },
+      "pathnext": "",
+      "description": {
+        "tr": "Cevdet Mücevherat iletişim: Şehitkamil, Gaziantep; demo telefon ve WhatsApp, çalışma saatleri ve tıklayınca yüklenen harita.",
+        "en": "Contact Cevdet Mucevherat: Sehitkamil, Gaziantep; demo phone and WhatsApp, opening hours and a click-to-load map.",
+        "ar": "اتصل بـ Cevdet Mücevherat: شهيد كامل، غازي عنتاب؛ هاتف وواتساب تجريبيان وساعات العمل وخريطة تُحمّل عند النقر."
+      }
+    }
+  ],
+  "desc": []
+}

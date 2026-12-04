@@ -1,0 +1,46 @@
+{
+  "name": {
+    "tr": "İletişim",
+    "en": "Contact",
+    "ar": "اتصل بنا"
+  },
+  "status": "play",
+  "category": "",
+  "id": "iletisim",
+  "url": "",
+  "path": "iletisim",
+  "index": 5,
+  "icon": "call",
+  "desing": {
+    "header": [],
+    "body": [
+      "xll01u"
+    ],
+    "footer": []
+  },
+  "pathnext": "",
+  "description": {
+    "tr": "Cevdet Mücevherat iletişim: Şehitkamil, Gaziantep; demo telefon ve WhatsApp, çalışma saatleri ve tıklayınca yüklenen harita.",
+    "en": "Contact Cevdet Mucevherat: Sehitkamil, Gaziantep; demo phone and WhatsApp, opening hours and a click-to-load map.",
+    "ar": "اتصل بـ Cevdet Mücevherat: شهيد كامل، غازي عنتاب؛ هاتف وواتساب تجريبيان وساعات العمل وخريطة تُحمّل عند النقر."
+  },
+  "spot": {
+    "tr": "",
+    "en": "",
+    "ar": ""
+  },
+  "desc": {},
+  "title": {
+    "tr": "İletişim",
+    "en": "Contact",
+    "ar": "اتصل بنا"
+  },
+  "keyword": {
+    "tr": "iletişim, Gaziantep kuyumcu, Şehitkamil",
+    "en": "contact, Gaziantep jeweller, Sehitkamil",
+    "ar": "اتصال، صائغ غازي عنتاب، شهيد كامل"
+  },
+  "text": {},
+  "update": "2026-12-03T21:51:00.292Z",
+  "date": "2026-10-30"
+}

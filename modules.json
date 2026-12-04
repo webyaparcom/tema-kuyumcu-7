@@ -1,0 +1,4837 @@
+{
+  "data": [
+    {
+      "name": "Demo Bandı",
+      "path": "demo-bandi",
+      "local": "header",
+      "category": "demo",
+      "id": "k8db01",
+      "desing": {
+        "tone": "info",
+        "bandBg": "",
+        "bandFg": "",
+        "ctaHref": "https://webyapar.com/temalar",
+        "ariaLabel": {
+          "tr": "Demo site uyarısı",
+          "en": "Demo site notice",
+          "ar": "تنبيه الموقع التجريبي"
+        },
+        "text": {
+          "tr": "Bu bir demo sitedir — içerik kurgusaldır, ödeme alınmaz",
+          "en": "This is a demo site — the content is fictional and no payment is taken",
+          "ar": "هذا موقع تجريبي — المحتوى افتراضي ولا يتم تحصيل أي مدفوعات"
+        },
+        "ctaText": {
+          "tr": "Bu temayı iste",
+          "en": "Get this theme",
+          "ar": "اطلب هذا القالب"
+        },
+        "newTabText": {
+          "tr": "(yeni sekmede açılır)",
+          "en": "(opens in a new tab)",
+          "ar": "(يفتح في علامة تبويب جديدة)"
+        },
+        "girisHref": "",
+        "girisText": {
+          "tr": "Üye Girişi",
+          "en": "Login",
+          "ar": "تسجيل الدخول"
+        },
+        "hataBildir": "https://webyapar.com/api/portal/tema-hata.js"
+      },
+      "version": "1.0.0",
+      "icon": "info",
+      "index": 0
+    },
+    {
+      "name": "Menü 4",
+      "path": "menu-4",
+      "local": "header",
+      "category": "menu",
+      "id": "k8mn01",
+      "desing": {
+        "logo": "logo.png",
+        "color": "var(--mx-site-text, #1b1b1b)",
+        "height": "84px",
+        "background-color": "var(--mx-site-bg, #ffffff)",
+        "menubg": "",
+        "menutext": "#fff",
+        "menuhoverbg": "rgba(255,255,255,.18)"
+      },
+      "version": "1.0.0",
+      "icon": "menu",
+      "index": 1
+    },
+    {
+      "name": "Hero 2 (Ortalanmış)",
+      "path": "hero-2",
+      "local": "body",
+      "category": "hero",
+      "id": "k8hr01",
+      "desing": {
+        "max": "1200px",
+        "gradient": "linear-gradient(135deg, color-mix(in srgb, var(--mx-site-primary, #2563eb) 42%, #000), color-mix(in srgb, var(--mx-site-primary, #2563eb) 24%, #000))",
+        "glow1": "rgba(255,255,255,.16)",
+        "glow2": "rgba(255,255,255,.1)",
+        "btnbg": "var(--mx-site-surface, #ffffff)",
+        "btncolor": "var(--mx-site-text, #1b1b1b)",
+        "badge": {
+          "tr": "Emlak",
+          "en": "Real estate",
+          "ar": "عقارات"
+        },
+        "title": {
+          "tr": "Hayalinizdeki yeri birlikte bulalım",
+          "en": "Let's find your dream home together",
+          "ar": "لنجد معًا المكان الذي تحلم به"
+        },
+        "description": {
+          "tr": "Satılık ve kiralık seçkin portföy, şeffaf süreç, her ilanda yetki belgesi numarası.",
+          "en": "A curated sale and rental portfolio, a transparent process, a permit number on every listing.",
+          "ar": "محفظة مختارة للبيع والإيجار وعملية شفافة ورقم ترخيص في كل إعلان."
+        },
+        "btn1Text": {
+          "tr": "İlanları gör",
+          "en": "Browse listings",
+          "ar": "تصفح الإعلانات"
+        },
+        "btn1Url": "ilanlar",
+        "btn2Text": {
+          "tr": "Değerleme",
+          "en": "Valuation",
+          "ar": "التقييم"
+        },
+        "btn2Url": "iletisim"
+      },
+      "version": "1.0.0",
+      "icon": "hero",
+      "index": 2
+    },
+    {
+      "name": "İlan Filtre (Emlak İlan Listesi)",
+      "path": "ilan-filtre",
+      "local": "body",
+      "category": "page-list",
+      "id": "k8il01",
+      "desing": {
+        "max": "1200px",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "textcolor": "var(--mx-site-text, #1b1b1b)",
+        "mutedcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #fff))",
+        "surface": "var(--mx-site-surface, #ffffff)",
+        "surface2": "var(--mx-site-surface-2, #ececea)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "pageSize": 6,
+        "sort": "date",
+        "urlState": true,
+        "title": {
+          "tr": "Emlak İlanları",
+          "en": "Property Listings",
+          "ar": "إعلانات العقارات"
+        },
+        "subtitle": {
+          "tr": "Satılık ve kiralık ilanları süzün, sıralayın ve karşılaştırın.",
+          "en": "Filter, sort and compare properties for sale and for rent.",
+          "ar": "صفِّ العقارات المعروضة للبيع والإيجار ورتّبها وقارن بينها."
+        },
+        "searchLabel": {
+          "tr": "İlan ara",
+          "en": "Search listings",
+          "ar": "ابحث في الإعلانات"
+        },
+        "searchPlaceholder": {
+          "tr": "Semt veya ilan başlığı…",
+          "en": "District or listing title…",
+          "ar": "الحي أو عنوان الإعلان…"
+        },
+        "dealGroupLabel": {
+          "tr": "İşlem türü",
+          "en": "Deal type",
+          "ar": "نوع الصفقة"
+        },
+        "dealAll": {
+          "tr": "Tümü",
+          "en": "All",
+          "ar": "الكل"
+        },
+        "dealSale": {
+          "tr": "Satılık",
+          "en": "For sale",
+          "ar": "للبيع"
+        },
+        "dealRent": {
+          "tr": "Kiralık",
+          "en": "For rent",
+          "ar": "للإيجار"
+        },
+        "filtersTitle": {
+          "tr": "Filtreler",
+          "en": "Filters",
+          "ar": "التصفية"
+        },
+        "typeTitle": {
+          "tr": "Emlak türü",
+          "en": "Property type",
+          "ar": "نوع العقار"
+        },
+        "roomsTitle": {
+          "tr": "Oda sayısı",
+          "en": "Rooms",
+          "ar": "عدد الغرف"
+        },
+        "m2Title": {
+          "tr": "Alan (m²)",
+          "en": "Area (m²)",
+          "ar": "المساحة (م²)"
+        },
+        "priceTitle": {
+          "tr": "Fiyat",
+          "en": "Price",
+          "ar": "السعر"
+        },
+        "districtTitle": {
+          "tr": "Semt",
+          "en": "District",
+          "ar": "الحي"
+        },
+        "districtAll": {
+          "tr": "Tüm semtler",
+          "en": "All districts",
+          "ar": "كل الأحياء"
+        },
+        "minLabel": {
+          "tr": "En az",
+          "en": "Min",
+          "ar": "الحد الأدنى"
+        },
+        "maxLabel": {
+          "tr": "En çok",
+          "en": "Max",
+          "ar": "الحد الأقصى"
+        },
+        "m2Unit": {
+          "tr": "m²",
+          "en": "m²",
+          "ar": "م²"
+        },
+        "sortLabel": {
+          "tr": "Sırala",
+          "en": "Sort by",
+          "ar": "ترتيب حسب"
+        },
+        "sortDate": {
+          "tr": "En yeni",
+          "en": "Newest",
+          "ar": "الأحدث"
+        },
+        "sortPrice": {
+          "tr": "Fiyat: düşükten yükseğe",
+          "en": "Price: low to high",
+          "ar": "السعر: من الأقل إلى الأعلى"
+        },
+        "sortPriceDesc": {
+          "tr": "Fiyat: yüksekten düşüğe",
+          "en": "Price: high to low",
+          "ar": "السعر: من الأعلى إلى الأقل"
+        },
+        "sortM2": {
+          "tr": "Alan: büyükten küçüğe",
+          "en": "Area: large to small",
+          "ar": "المساحة: من الأكبر إلى الأصغر"
+        },
+        "sortM2Asc": {
+          "tr": "Alan: küçükten büyüğe",
+          "en": "Area: small to large",
+          "ar": "المساحة: من الأصغر إلى الأكبر"
+        },
+        "resetFilters": {
+          "tr": "Filtreleri temizle",
+          "en": "Clear filters",
+          "ar": "مسح عوامل التصفية"
+        },
+        "resultCount": {
+          "tr": {
+            "one": "{n} ilan bulundu",
+            "other": "{n} ilan bulundu"
+          },
+          "en": {
+            "one": "{n} listing found",
+            "other": "{n} listings found"
+          },
+          "ar": {
+            "zero": "لم يتم العثور على إعلانات",
+            "one": "تم العثور على إعلان واحد",
+            "two": "تم العثور على إعلانين",
+            "few": "تم العثور على {n} إعلانات",
+            "many": "تم العثور على {n} إعلانًا",
+            "other": "تم العثور على {n} إعلان"
+          }
+        },
+        "photoCount": {
+          "tr": {
+            "one": "{n} fotoğraf",
+            "other": "{n} fotoğraf"
+          },
+          "en": {
+            "one": "{n} photo",
+            "other": "{n} photos"
+          },
+          "ar": {
+            "one": "صورة واحدة",
+            "two": "صورتان",
+            "few": "{n} صور",
+            "many": "{n} صورة",
+            "other": "{n} صورة"
+          }
+        },
+        "noResultTitle": {
+          "tr": "Sonuç bulunamadı",
+          "en": "No results found",
+          "ar": "لم يتم العثور على نتائج"
+        },
+        "noResultText": {
+          "tr": "Filtreleri gevşetmeyi veya temizlemeyi deneyin.",
+          "en": "Try loosening or clearing your filters.",
+          "ar": "جرّب تخفيف عوامل التصفية أو مسحها."
+        },
+        "pagesLabel": {
+          "tr": "Sayfalama",
+          "en": "Pagination",
+          "ar": "التنقل بين الصفحات"
+        },
+        "prevPage": {
+          "tr": "Önceki sayfa",
+          "en": "Previous page",
+          "ar": "الصفحة السابقة"
+        },
+        "nextPage": {
+          "tr": "Sonraki sayfa",
+          "en": "Next page",
+          "ar": "الصفحة التالية"
+        },
+        "pageN": {
+          "tr": "Sayfa {n}",
+          "en": "Page {n}",
+          "ar": "الصفحة {n}"
+        },
+        "permitLabel": {
+          "tr": "Yetki belgesi no",
+          "en": "Authorization certificate no.",
+          "ar": "رقم شهادة التفويض"
+        },
+        "permitDemo": {
+          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
+          "en": "Authorization no.: sample listing (DEMO)",
+          "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)"
+        },
+        "perMonth": {
+          "tr": "/ ay",
+          "en": "/ month",
+          "ar": "/ شهريًا"
+        },
+        "details": {
+          "tr": "İlan detayı",
+          "en": "View listing",
+          "ar": "تفاصيل الإعلان"
+        },
+        "dateLabel": {
+          "tr": "İlan tarihi",
+          "en": "Listed on",
+          "ar": "تاريخ الإعلان"
+        },
+        "demoNote": {
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
+          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي)."
+        }
+      },
+      "version": "1.0.0",
+      "icon": "real_estate_agent",
+      "data": {
+        "facets": [
+          "type",
+          "rooms",
+          "m2",
+          "price",
+          "district"
+        ],
+        "typeLabels": {
+          "daire": {
+            "tr": "Daire",
+            "en": "Apartment",
+            "ar": "شقة"
+          },
+          "villa": {
+            "tr": "Villa",
+            "en": "Villa",
+            "ar": "فيلا"
+          },
+          "rezidans": {
+            "tr": "Rezidans",
+            "en": "Residence",
+            "ar": "مجمّع سكني"
+          },
+          "arsa": {
+            "tr": "Arsa",
+            "en": "Land",
+            "ar": "أرض"
+          },
+          "isyeri": {
+            "tr": "İşyeri",
+            "en": "Commercial",
+            "ar": "محل تجاري"
+          }
+        },
+        "listings": [
+          {
+            "id": "ilan-001",
+            "title": {
+              "tr": "Deniz manzaralı 3+1 daire",
+              "en": "3+1 apartment with sea view",
+              "ar": "شقة 3+1 بإطلالة بحرية"
+            },
+            "deal": "sale",
+            "type": "daire",
+            "rooms": "3+1",
+            "m2": 142,
+            "price": 6850000,
+            "currency": "TRY",
+            "city": {
+              "tr": "İstanbul",
+              "en": "Istanbul",
+              "ar": "إسطنبول"
+            },
+            "district": {
+              "tr": "Kadıköy",
+              "en": "Kadikoy",
+              "ar": "قاضي كوي"
+            },
+            "img": [],
+            "permitNo": "DEMO-34-0001",
+            "url": "",
+            "date": "2026-10-24",
+            "badge": {
+              "tr": "Yeni",
+              "en": "New",
+              "ar": "جديد"
+            }
+          },
+          {
+            "id": "ilan-002",
+            "title": {
+              "tr": "Bahçe katı 2+1 kiralık daire",
+              "en": "2+1 garden-floor apartment for rent",
+              "ar": "شقة 2+1 في الطابق الأرضي مع حديقة للإيجار"
+            },
+            "deal": "rent",
+            "type": "daire",
+            "rooms": "2+1",
+            "m2": 95,
+            "price": 38000,
+            "currency": "TRY",
+            "city": {
+              "tr": "Ankara",
+              "en": "Ankara",
+              "ar": "أنقرة"
+            },
+            "district": {
+              "tr": "Çankaya",
+              "en": "Cankaya",
+              "ar": "تشانكايا"
+            },
+            "img": [],
+            "permitNo": "DEMO-06-0002",
+            "url": "",
+            "date": "2026-10-22"
+          },
+          {
+            "id": "ilan-003",
+            "title": {
+              "tr": "Havuzlu müstakil villa",
+              "en": "Detached villa with pool",
+              "ar": "فيلا مستقلة مع مسبح"
+            },
+            "deal": "sale",
+            "type": "villa",
+            "rooms": "5+2",
+            "m2": 320,
+            "price": 18900000,
+            "currency": "TRY",
+            "city": {
+              "tr": "Muğla",
+              "en": "Mugla",
+              "ar": "موغلا"
+            },
+            "district": {
+              "tr": "Bodrum",
+              "en": "Bodrum",
+              "ar": "بودروم"
+            },
+            "img": [],
+            "permitNo": "DEMO-48-0003",
+            "url": "",
+            "date": "2026-10-18"
+          },
+          {
+            "id": "ilan-004",
+            "title": {
+              "tr": "Eşyalı 1+1 kiralık daire",
+              "en": "Furnished 1+1 apartment for rent",
+              "ar": "شقة 1+1 مفروشة للإيجار"
+            },
+            "deal": "rent",
+            "type": "daire",
+            "rooms": "1+1",
+            "m2": 55,
+            "price": 22500,
+            "currency": "TRY",
+            "city": {
+              "tr": "İzmir",
+              "en": "Izmir",
+              "ar": "إزمير"
+            },
+            "district": {
+              "tr": "Karşıyaka",
+              "en": "Karsiyaka",
+              "ar": "قارشيياكا"
+            },
+            "img": [],
+            "permitNo": "DEMO-35-0004",
+            "url": "",
+            "date": "2026-10-15"
+          },
+          {
+            "id": "ilan-005",
+            "title": {
+              "tr": "İmarlı satılık arsa",
+              "en": "Zoned plot for sale",
+              "ar": "أرض مخططة للبيع"
+            },
+            "deal": "sale",
+            "type": "arsa",
+            "rooms": "",
+            "m2": 600,
+            "price": 3200000,
+            "currency": "TRY",
+            "city": {
+              "tr": "İzmir",
+              "en": "Izmir",
+              "ar": "إزمير"
+            },
+            "district": {
+              "tr": "Urla",
+              "en": "Urla",
+              "ar": "أورلا"
+            },
+            "img": [],
+            "permitNo": "DEMO-35-0005",
+            "url": "",
+            "date": "2026-10-11"
+          },
+          {
+            "id": "ilan-006",
+            "title": {
+              "tr": "Cadde üstü kiralık dükkân",
+              "en": "Street-front shop for rent",
+              "ar": "محل على الشارع الرئيسي للإيجار"
+            },
+            "deal": "rent",
+            "type": "isyeri",
+            "rooms": "",
+            "m2": 120,
+            "price": 65000,
+            "currency": "TRY",
+            "city": {
+              "tr": "İstanbul",
+              "en": "Istanbul",
+              "ar": "إسطنبول"
+            },
+            "district": {
+              "tr": "Şişli",
+              "en": "Sisli",
+              "ar": "شيشلي"
+            },
+            "img": [],
+            "permitNo": "DEMO-34-0006",
+            "url": "",
+            "date": "2026-10-08"
+          },
+          {
+            "id": "ilan-007",
+            "title": {
+              "tr": "Site içinde 2+1 daire",
+              "en": "2+1 apartment in a gated complex",
+              "ar": "شقة 2+1 داخل مجمع سكني مسوّر"
+            },
+            "deal": "sale",
+            "type": "daire",
+            "rooms": "2+1",
+            "m2": 100,
+            "price": 4150000,
+            "currency": "TRY",
+            "city": {
+              "tr": "Bursa",
+              "en": "Bursa",
+              "ar": "بورصة"
+            },
+            "district": {
+              "tr": "Nilüfer",
+              "en": "Nilufer",
+              "ar": "نيلوفر"
+            },
+            "img": [],
+            "permitNo": "DEMO-16-0007",
+            "url": "",
+            "date": "2026-10-05"
+          },
+          {
+            "id": "ilan-008",
+            "title": {
+              "tr": "Merkezi konumda 1+1 rezidans",
+              "en": "1+1 residence in a central location",
+              "ar": "وحدة 1+1 في مجمّع سكني بموقع مركزي"
+            },
+            "deal": "sale",
+            "type": "rezidans",
+            "rooms": "1+1",
+            "m2": 70,
+            "price": 5300000,
+            "currency": "TRY",
+            "city": {
+              "tr": "İstanbul",
+              "en": "Istanbul",
+              "ar": "إسطنبول"
+            },
+            "district": {
+              "tr": "Beşiktaş",
+              "en": "Besiktas",
+              "ar": "بشيكتاش"
+            },
+            "img": [],
+            "permitNo": "DEMO-34-0008",
+            "url": "",
+            "date": "2026-10-02"
+          }
+        ]
+      },
+      "index": 3
+    },
+    {
+      "name": "İstatistik Bandı 1",
+      "path": "stats-1",
+      "local": "body",
+      "category": "stats",
+      "id": "k8st01",
+      "desing": {
+        "max": "1200px",
+        "gradient": "linear-gradient(135deg, color-mix(in srgb, var(--mx-site-primary, #2563eb) 42%, #000), color-mix(in srgb, var(--mx-site-primary, #2563eb) 24%, #000))",
+        "numbercolor": "#ffffff",
+        "labelcolor": "rgba(255,255,255,.88)",
+        "iconsize": "56px",
+        "iconbox": "88px",
+        "stil": ""
+      },
+      "version": "1.0.0",
+      "icon": "monitoring",
+      "data": [
+        {
+          "number": 150,
+          "suffix": "+",
+          "label": {
+            "tr": "Tamamlanan Proje",
+            "en": "Completed Projects",
+            "ar": "مشروع منجز"
+          },
+          "icon": "task_alt"
+        },
+        {
+          "number": 50,
+          "suffix": "+",
+          "label": {
+            "tr": "Mutlu Müşteri",
+            "en": "Happy Customers",
+            "ar": "عميل سعيد"
+          },
+          "icon": "sentiment_satisfied"
+        },
+        {
+          "number": 10,
+          "suffix": "+",
+          "label": {
+            "tr": "Yıllık Deneyim",
+            "en": "Years of Experience",
+            "ar": "سنوات من الخبرة"
+          },
+          "icon": "workspace_premium"
+        },
+        {
+          "number": 24,
+          "suffix": "/7",
+          "label": {
+            "tr": "Destek",
+            "en": "Support",
+            "ar": "الدعم"
+          },
+          "icon": "support_agent"
+        }
+      ],
+      "index": 4
+    },
+    {
+      "name": "Ekip 1",
+      "path": "team-1",
+      "local": "body",
+      "category": "team",
+      "id": "k8tm01",
+      "desing": {
+        "max": "1200px",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "cardbg": "var(--mx-site-surface, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "titlecolor": "var(--mx-site-text, #1b1b1b)",
+        "textcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "badge": {
+          "tr": "Ekip",
+          "en": "Team",
+          "ar": "الفريق"
+        },
+        "title": {
+          "tr": "Danışmanlarımız",
+          "en": "Our advisors",
+          "ar": "مستشارونا"
+        },
+        "description": {
+          "tr": "Alanında deneyimli ekibimiz projelerinize değer katmak için burada.",
+          "en": "Our experienced team is here to add value to your projects.",
+          "ar": "فريقنا ذو الخبرة هنا ليضيف قيمة إلى مشاريعك."
+        },
+        "accentText": "#ffffff"
+      },
+      "version": "1.0.0",
+      "icon": "groups",
+      "data": [
+        {
+          "name": "Ad Soyad",
+          "role": {
+            "tr": "Kurucu / CEO",
+            "en": "Founder / CEO",
+            "ar": "المؤسس / الرئيس التنفيذي"
+          },
+          "bio": {
+            "tr": "10+ yıllık sektör deneyimi ile strateji ve yönetim.",
+            "en": "Strategy and management with 10+ years of industry experience.",
+            "ar": "الاستراتيجية والإدارة بخبرة تتجاوز 10 سنوات في القطاع."
+          },
+          "img": ""
+        },
+        {
+          "name": "Ad Soyad",
+          "role": {
+            "tr": "Tasarım Direktörü",
+            "en": "Design Director",
+            "ar": "مدير التصميم"
+          },
+          "bio": {
+            "tr": "Marka kimliği ve kullanıcı deneyimi tasarımı.",
+            "en": "Brand identity and user experience design.",
+            "ar": "تصميم هوية العلامة التجارية وتجربة المستخدم."
+          },
+          "img": ""
+        },
+        {
+          "name": "Ad Soyad",
+          "role": {
+            "tr": "Yazılım Geliştirici",
+            "en": "Software Developer",
+            "ar": "مطوّر برمجيات"
+          },
+          "bio": {
+            "tr": "Modern web teknolojileri ile ölçeklenebilir çözümler.",
+            "en": "Scalable solutions with modern web technologies.",
+            "ar": "حلول قابلة للتوسّع بتقنيات الويب الحديثة."
+          },
+          "img": ""
+        }
+      ],
+      "index": 5
+    },
+    {
+      "name": "Footer 3",
+      "path": "footer-3",
+      "local": "footer",
+      "category": "footer",
+      "id": "k8ft01",
+      "desing": {
+        "showlang": true,
+        "bgcolor": "var(--mx-site-surface-2, #f1f1ee)",
+        "color": "var(--mx-site-text, #1b1b1b)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "minimal_design": true,
+        "social_media": false,
+        "logo_maxh": "60px",
+        "logo_plate": false,
+        "contact_line": "auto",
+        "logoDark": "",
+        "duzen": "",
+        "slogan": "",
+        "ikinciSutun": "",
+        "iletisimNot": ""
+      },
+      "version": "1.0.0",
+      "icon": "widgets",
+      "data": [],
+      "index": 6
+    },
+    {
+      "name": "İletişim",
+      "path": "contact-3",
+      "local": "body",
+      "category": "contact",
+      "id": "k8ct01",
+      "desing": {
+        "color": "var(--mx-site-text, #1b1b1b)",
+        "name": {
+          "tr": "Bize Ulaşın",
+          "en": "Contact Us",
+          "ar": "تواصل معنا"
+        },
+        "margin": "30px 0px 30px 0px",
+        "linkcolor": "var(--mx-site-primary, #2563eb)",
+        "stil": ""
+      },
+      "version": "1.0.0",
+      "icon": "contact_mail",
+      "data": [
+        {
+          "icon": "phone",
+          "text": "+90",
+          "url": ""
+        },
+        {
+          "icon": "email",
+          "text": ""
+        },
+        {
+          "icon": "map",
+          "text": ""
+        }
+      ],
+      "index": 7
+    },
+    {
+      "name": "Maps",
+      "path": "map-2",
+      "local": "body",
+      "category": "map",
+      "id": "k8mp01",
+      "desing": {
+        "height": "200px",
+        "opacity": "0.5",
+        "backgroundcolor": "#ffffff",
+        "color": "var(--mx-site-text, #1b1b1b)",
+        "img": "map.png",
+        "externalUrl": "",
+        "margin": "0px 0px 0px 0px"
+      },
+      "version": "1.0.0",
+      "icon": "widgets",
+      "index": 8
+    },
+    {
+      "name": "Tanıtım Modülü",
+      "path": "module-1",
+      "local": "body",
+      "category": "module",
+      "id": "k8in01",
+      "desing": {
+        "name": {
+          "tr": "Hakkımızda",
+          "en": "About us",
+          "ar": "من نحن"
+        },
+        "description": {
+          "tr": "Bu sayfa bir tema örneğidir; içerik demo üretiminde doldurulur.",
+          "en": "This page is a theme sample; its content is filled in during demo production.",
+          "ar": "هذه الصفحة نموذج للقالب؛ يُملأ محتواها عند إنتاج العرض التجريبي."
+        },
+        "name2": {
+          "tr": "Vizyonumuz",
+          "en": "Our Vision",
+          "ar": "رؤيتنا"
+        },
+        "spot2": {
+          "tr": "Sektörümüzde yenilikçi yaklaşımlarla öncü olmak.",
+          "en": "To lead our industry with innovative approaches.",
+          "ar": "أن نكون روّادًا في قطاعنا بأساليب مبتكرة."
+        },
+        "icon2": "visibility",
+        "name3": {
+          "tr": "Misyonumuz",
+          "en": "Our Mission",
+          "ar": "مهمتنا"
+        },
+        "spot3": {
+          "tr": "İhtiyaç duyulan çözümleri hızlı ve şeffaf sunmak.",
+          "en": "Deliver needed solutions quickly and transparently.",
+          "ar": "تقديم الحلول المطلوبة بسرعة وشفافية."
+        },
+        "icon3": "flag",
+        "img": "index.jpg",
+        "bgcolor": "var(--mx-site-surface, #ffffff)",
+        "fontcolor": "var(--mx-site-text, #1b1b1b)",
+        "margintop": "20",
+        "marginbotton": "20",
+        "title": {
+          "tr": "Kurumsal",
+          "en": "Corporate",
+          "ar": "المؤسسة"
+        },
+        "stil": ""
+      },
+      "version": "1.1.0",
+      "icon": "business",
+      "index": 9
+    },
+    {
+      "name": "İlan Filtre (Emlak İlan Listesi)",
+      "path": "ilan-filtre",
+      "local": "body",
+      "category": "page-list",
+      "id": "k8il02",
+      "desing": {
+        "max": "1200px",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "textcolor": "var(--mx-site-text, #1b1b1b)",
+        "mutedcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #fff))",
+        "surface": "var(--mx-site-surface, #ffffff)",
+        "surface2": "var(--mx-site-surface-2, #ececea)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bordercolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
+        "pageSize": 6,
+        "sort": "date",
+        "urlState": true,
+        "title": {
+          "tr": "Emlak İlanları",
+          "en": "Property Listings",
+          "ar": "إعلانات العقارات"
+        },
+        "subtitle": {
+          "tr": "Satılık ve kiralık ilanları süzün, sıralayın ve karşılaştırın.",
+          "en": "Filter, sort and compare properties for sale and for rent.",
+          "ar": "صفِّ العقارات المعروضة للبيع والإيجار ورتّبها وقارن بينها."
+        },
+        "searchLabel": {
+          "tr": "İlan ara",
+          "en": "Search listings",
+          "ar": "ابحث في الإعلانات"
+        },
+        "searchPlaceholder": {
+          "tr": "Semt veya ilan başlığı…",
+          "en": "District or listing title…",
+          "ar": "الحي أو عنوان الإعلان…"
+        },
+        "dealGroupLabel": {
+          "tr": "İşlem türü",
+          "en": "Deal type",
+          "ar": "نوع الصفقة"
+        },
+        "dealAll": {
+          "tr": "Tümü",
+          "en": "All",
+          "ar": "الكل"
+        },
+        "dealSale": {
+          "tr": "Satılık",
+          "en": "For sale",
+          "ar": "للبيع"
+        },
+        "dealRent": {
+          "tr": "Kiralık",
+          "en": "For rent",
+          "ar": "للإيجار"
+        },
+        "filtersTitle": {
+          "tr": "Filtreler",
+          "en": "Filters",
+          "ar": "التصفية"
+        },
+        "typeTitle": {
+          "tr": "Emlak türü",
+          "en": "Property type",
+          "ar": "نوع العقار"
+        },
+        "roomsTitle": {
+          "tr": "Oda sayısı",
+          "en": "Rooms",
+          "ar": "عدد الغرف"
+        },
+        "m2Title": {
+          "tr": "Alan (m²)",
+          "en": "Area (m²)",
+          "ar": "المساحة (م²)"
+        },
+        "priceTitle": {
+          "tr": "Fiyat",
+          "en": "Price",
+          "ar": "السعر"
+        },
+        "districtTitle": {
+          "tr": "Semt",
+          "en": "District",
+          "ar": "الحي"
+        },
+        "districtAll": {
+          "tr": "Tüm semtler",
+          "en": "All districts",
+          "ar": "كل الأحياء"
+        },
+        "minLabel": {
+          "tr": "En az",
+          "en": "Min",
+          "ar": "الحد الأدنى"
+        },
+        "maxLabel": {
+          "tr": "En çok",
+          "en": "Max",
+          "ar": "الحد الأقصى"
+        },
+        "m2Unit": {
+          "tr": "m²",
+          "en": "m²",
+          "ar": "م²"
+        },
+        "sortLabel": {
+          "tr": "Sırala",
+          "en": "Sort by",
+          "ar": "ترتيب حسب"
+        },
+        "sortDate": {
+          "tr": "En yeni",
+          "en": "Newest",
+          "ar": "الأحدث"
+        },
+        "sortPrice": {
+          "tr": "Fiyat: düşükten yükseğe",
+          "en": "Price: low to high",
+          "ar": "السعر: من الأقل إلى الأعلى"
+        },
+        "sortPriceDesc": {
+          "tr": "Fiyat: yüksekten düşüğe",
+          "en": "Price: high to low",
+          "ar": "السعر: من الأعلى إلى الأقل"
+        },
+        "sortM2": {
+          "tr": "Alan: büyükten küçüğe",
+          "en": "Area: large to small",
+          "ar": "المساحة: من الأكبر إلى الأصغر"
+        },
+        "sortM2Asc": {
+          "tr": "Alan: küçükten büyüğe",
+          "en": "Area: small to large",
+          "ar": "المساحة: من الأصغر إلى الأكبر"
+        },
+        "resetFilters": {
+          "tr": "Filtreleri temizle",
+          "en": "Clear filters",
+          "ar": "مسح عوامل التصفية"
+        },
+        "resultCount": {
+          "tr": {
+            "one": "{n} ilan bulundu",
+            "other": "{n} ilan bulundu"
+          },
+          "en": {
+            "one": "{n} listing found",
+            "other": "{n} listings found"
+          },
+          "ar": {
+            "zero": "لم يتم العثور على إعلانات",
+            "one": "تم العثور على إعلان واحد",
+            "two": "تم العثور على إعلانين",
+            "few": "تم العثور على {n} إعلانات",
+            "many": "تم العثور على {n} إعلانًا",
+            "other": "تم العثور على {n} إعلان"
+          }
+        },
+        "photoCount": {
+          "tr": {
+            "one": "{n} fotoğraf",
+            "other": "{n} fotoğraf"
+          },
+          "en": {
+            "one": "{n} photo",
+            "other": "{n} photos"
+          },
+          "ar": {
+            "one": "صورة واحدة",
+            "two": "صورتان",
+            "few": "{n} صور",
+            "many": "{n} صورة",
+            "other": "{n} صورة"
+          }
+        },
+        "noResultTitle": {
+          "tr": "Sonuç bulunamadı",
+          "en": "No results found",
+          "ar": "لم يتم العثور على نتائج"
+        },
+        "noResultText": {
+          "tr": "Filtreleri gevşetmeyi veya temizlemeyi deneyin.",
+          "en": "Try loosening or clearing your filters.",
+          "ar": "جرّب تخفيف عوامل التصفية أو مسحها."
+        },
+        "pagesLabel": {
+          "tr": "Sayfalama",
+          "en": "Pagination",
+          "ar": "التنقل بين الصفحات"
+        },
+        "prevPage": {
+          "tr": "Önceki sayfa",
+          "en": "Previous page",
+          "ar": "الصفحة السابقة"
+        },
+        "nextPage": {
+          "tr": "Sonraki sayfa",
+          "en": "Next page",
+          "ar": "الصفحة التالية"
+        },
+        "pageN": {
+          "tr": "Sayfa {n}",
+          "en": "Page {n}",
+          "ar": "الصفحة {n}"
+        },
+        "permitLabel": {
+          "tr": "Yetki belgesi no",
+          "en": "Authorization certificate no.",
+          "ar": "رقم شهادة التفويض"
+        },
+        "permitDemo": {
+          "tr": "Yetki belgesi no: örnek ilan (DEMO)",
+          "en": "Authorization no.: sample listing (DEMO)",
+          "ar": "رقم شهادة التفويض: إعلان تجريبي (عرض توضيحي)"
+        },
+        "perMonth": {
+          "tr": "/ ay",
+          "en": "/ month",
+          "ar": "/ شهريًا"
+        },
+        "details": {
+          "tr": "İlan detayı",
+          "en": "View listing",
+          "ar": "تفاصيل الإعلان"
+        },
+        "dateLabel": {
+          "tr": "İlan tarihi",
+          "en": "Listed on",
+          "ar": "تاريخ الإعلان"
+        },
+        "demoNote": {
+          "tr": "Bu sayfadaki ilanlar kurgusaldır; yetki belgesi numaraları örnektir (DEMO).",
+          "en": "Listings on this page are fictional; authorization numbers are samples (DEMO).",
+          "ar": "الإعلانات في هذه الصفحة وهمية، وأرقام شهادات التفويض أمثلة فقط (عرض توضيحي)."
+        }
+      },
+      "version": "1.0.0",
+      "icon": "real_estate_agent",
+      "data": {
+        "facets": [
+          "type",
+          "rooms",
+          "m2",
+          "price",
+          "district"
+        ],
+        "typeLabels": {
+          "daire": {
+            "tr": "Daire",
+            "en": "Apartment",
+            "ar": "شقة"
+          },
+          "villa": {
+            "tr": "Villa",
+            "en": "Villa",
+            "ar": "فيلا"
+          },
+          "rezidans": {
+            "tr": "Rezidans",
+            "en": "Residence",
+            "ar": "مجمّع سكني"
+          },
+          "arsa": {
+            "tr": "Arsa",
+            "en": "Land",
+            "ar": "أرض"
+          },
+          "isyeri": {
+            "tr": "İşyeri",
+            "en": "Commercial",
+            "ar": "محل تجاري"
+          }
+        },
+        "listings": [
+          {
+            "id": "ilan-001",
+            "title": {
+              "tr": "Deniz manzaralı 3+1 daire",
+              "en": "3+1 apartment with sea view",
+              "ar": "شقة 3+1 بإطلالة بحرية"
+            },
+            "deal": "sale",
+            "type": "daire",
+            "rooms": "3+1",
+            "m2": 142,
+            "price": 6850000,
+            "currency": "TRY",
+            "city": {
+              "tr": "İstanbul",
+              "en": "Istanbul",
+              "ar": "إسطنبول"
+            },
+            "district": {
+              "tr": "Kadıköy",
+              "en": "Kadikoy",
+              "ar": "قاضي كوي"
+            },
+            "img": [],
+            "permitNo": "DEMO-34-0001",
+            "url": "",
+            "date": "2026-10-24",
+            "badge": {
+              "tr": "Yeni",
+              "en": "New",
+              "ar": "جديد"
+            }
+          },
+          {
+            "id": "ilan-002",
+            "title": {
+              "tr": "Bahçe katı 2+1 kiralık daire",
+              "en": "2+1 garden-floor apartment for rent",
+              "ar": "شقة 2+1 في الطابق الأرضي مع حديقة للإيجار"
+            },
+            "deal": "rent",
+            "type": "daire",
+            "rooms": "2+1",
+            "m2": 95,
+            "price": 38000,
+            "currency": "TRY",
+            "city": {
+              "tr": "Ankara",
+              "en": "Ankara",
+              "ar": "أنقرة"
+            },
+            "district": {
+              "tr": "Çankaya",
+              "en": "Cankaya",
+              "ar": "تشانكايا"
+            },
+            "img": [],
+            "permitNo": "DEMO-06-0002",
+            "url": "",
+            "date": "2026-10-22"
+          },
+          {
+            "id": "ilan-003",
+            "title": {
+              "tr": "Havuzlu müstakil villa",
+              "en": "Detached villa with pool",
+              "ar": "فيلا مستقلة مع مسبح"
+            },
+            "deal": "sale",
+            "type": "villa",
+            "rooms": "5+2",
+            "m2": 320,
+            "price": 18900000,
+            "currency": "TRY",
+            "city": {
+              "tr": "Muğla",
+              "en": "Mugla",
+              "ar": "موغلا"
+            },
+            "district": {
+              "tr": "Bodrum",
+              "en": "Bodrum",
+              "ar": "بودروم"
+            },
+            "img": [],
+            "permitNo": "DEMO-48-0003",
+            "url": "",
+            "date": "2026-10-18"
+          },
+          {
+            "id": "ilan-004",
+            "title": {
+              "tr": "Eşyalı 1+1 kiralık daire",
+              "en": "Furnished 1+1 apartment for rent",
+              "ar": "شقة 1+1 مفروشة للإيجار"
+            },
+            "deal": "rent",
+            "type": "daire",
+            "rooms": "1+1",
+            "m2": 55,
+            "price": 22500,
+            "currency": "TRY",
+            "city": {
+              "tr": "İzmir",
+              "en": "Izmir",
+              "ar": "إزمير"
+            },
+            "district": {
+              "tr": "Karşıyaka",
+              "en": "Karsiyaka",
+              "ar": "قارشيياكا"
+            },
+            "img": [],
+            "permitNo": "DEMO-35-0004",
+            "url": "",
+            "date": "2026-10-15"
+          },
+          {
+            "id": "ilan-005",
+            "title": {
+              "tr": "İmarlı satılık arsa",
+              "en": "Zoned plot for sale",
+              "ar": "أرض مخططة للبيع"
+            },
+            "deal": "sale",
+            "type": "arsa",
+            "rooms": "",
+            "m2": 600,
+            "price": 3200000,
+            "currency": "TRY",
+            "city": {
+              "tr": "İzmir",
+              "en": "Izmir",
+              "ar": "إزمير"
+            },
+            "district": {
+              "tr": "Urla",
+              "en": "Urla",
+              "ar": "أورلا"
+            },
+            "img": [],
+            "permitNo": "DEMO-35-0005",
+            "url": "",
+            "date": "2026-10-11"
+          },
+          {
+            "id": "ilan-006",
+            "title": {
+              "tr": "Cadde üstü kiralık dükkân",
+              "en": "Street-front shop for rent",
+              "ar": "محل على الشارع الرئيسي للإيجار"
+            },
+            "deal": "rent",
+            "type": "isyeri",
+            "rooms": "",
+            "m2": 120,
+            "price": 65000,
+            "currency": "TRY",
+            "city": {
+              "tr": "İstanbul",
+              "en": "Istanbul",
+              "ar": "إسطنبول"
+            },
+            "district": {
+              "tr": "Şişli",
+              "en": "Sisli",
+              "ar": "شيشلي"
+            },
+            "img": [],
+            "permitNo": "DEMO-34-0006",
+            "url": "",
+            "date": "2026-10-08"
+          },
+          {
+            "id": "ilan-007",
+            "title": {
+              "tr": "Site içinde 2+1 daire",
+              "en": "2+1 apartment in a gated complex",
+              "ar": "شقة 2+1 داخل مجمع سكني مسوّر"
+            },
+            "deal": "sale",
+            "type": "daire",
+            "rooms": "2+1",
+            "m2": 100,
+            "price": 4150000,
+            "currency": "TRY",
+            "city": {
+              "tr": "Bursa",
+              "en": "Bursa",
+              "ar": "بورصة"
+            },
+            "district": {
+              "tr": "Nilüfer",
+              "en": "Nilufer",
+              "ar": "نيلوفر"
+            },
+            "img": [],
+            "permitNo": "DEMO-16-0007",
+            "url": "",
+            "date": "2026-10-05"
+          },
+          {
+            "id": "ilan-008",
+            "title": {
+              "tr": "Merkezi konumda 1+1 rezidans",
+              "en": "1+1 residence in a central location",
+              "ar": "وحدة 1+1 في مجمّع سكني بموقع مركزي"
+            },
+            "deal": "sale",
+            "type": "rezidans",
+            "rooms": "1+1",
+            "m2": 70,
+            "price": 5300000,
+            "currency": "TRY",
+            "city": {
+              "tr": "İstanbul",
+              "en": "Istanbul",
+              "ar": "إسطنبول"
+            },
+            "district": {
+              "tr": "Beşiktaş",
+              "en": "Besiktas",
+              "ar": "بشيكتاش"
+            },
+            "img": [],
+            "permitNo": "DEMO-34-0008",
+            "url": "",
+            "date": "2026-10-02"
+          }
+        ]
+      },
+      "index": 10
+    },
+    {
+      "name": "Demo Kredi Şeridi",
+      "description": "Demo sitelerin alt bilgisinde duran kredi şeridi: «Bu demo Webyapar tarafından hazırlanmıştır — Bu temayı iste». Marka adı çevrilmez (Latin, dir=ltr izole), bağlantı demo adına göre webyapar.com/temalar#<slug>. Üç dil (TR/EN/AR), mantıksal CSS (RTL), mobilde sarar, reduced-motion'a saygılı.",
+      "version": "1.0.0",
+      "icon": "campaign",
+      "category": "demo",
+      "tags": [
+        "demo",
+        "footer",
+        "kredi",
+        "rtl"
+      ],
+      "desing": {
+        "href": "https://webyapar.com/temalar#kuyumcu-7",
+        "brand": "Webyapar",
+        "text": {
+          "tr": "Bu demo {brand} tarafından hazırlanmıştır —",
+          "en": "This demo was prepared by {brand} —",
+          "ar": "تم إعداد هذا العرض التجريبي بواسطة {brand} —"
+        },
+        "ctaText": {
+          "tr": "Bu temayı iste",
+          "en": "Get this theme",
+          "ar": "اطلب هذا القالب"
+        },
+        "newTabText": {
+          "tr": "(yeni sekmede açılır)",
+          "en": "(opens in a new tab)",
+          "ar": "(يفتح في علامة تبويب جديدة)"
+        },
+        "ariaLabel": {
+          "tr": "Demo bilgisi",
+          "en": "Demo credit",
+          "ar": "معلومات العرض التجريبي"
+        }
+      },
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing/data"
+      },
+      "id": "6qlskx",
+      "path": "demo-kredi",
+      "local": "footer",
+      "data": [],
+      "index": 11
+    },
+    {
+      "name": "Menu 2",
+      "desing": {
+        "bgcolor": "#1A2014",
+        "color": "#F6F5EC",
+        "activebgcolor": "#AFC877",
+        "activecolor": "#10140B",
+        "ariaToggle": {
+          "tr": "Menüyü aç/kapat",
+          "en": "Toggle menu",
+          "ar": "تبديل القائمة"
+        }
+      },
+      "category": "menu",
+      "description": "Sticky header navigasyon menüsü. Logo, sayfa linkleri ve mobil hamburger menü içerir. 16 farklı projede kullanılır: üretim, e-ticaret, kurumsal, eğitim, ajans ve hizmet sektörü firmalarında. Scroll animasyonu, aktif sayfa vurgulama ve responsive menü geçişi özellikleri vardır.",
+      "version": "1.0.0",
+      "icon": "menu",
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing/data"
+      },
+      "id": "8cf1xx",
+      "path": "menu-2-b",
+      "local": "header",
+      "data": [],
+      "index": 12
+    },
+    {
+      "name": "Altın Fiyat Bandı (Bilgilendirme)",
+      "description": "Statik, bilgilendirme amaçlı gram altın / ayar fiyat bandı. Değerler elle girilir (canlı veri yoktur); güncelleme tarihi-saati Intl ile biçimlenir ve «bilgilendirme amaçlıdır, bağlayıcı değildir» uyarısı her zaman görünür. Yatay kayan bant tek kopyadır (içerik çoğaltılmaz); duraklat düğmesi vardır, prefers-reduced-motion'da durağan ve kaydırılabilir; RTL'de kayma yönü ters döner.",
+      "version": "1.0.0",
+      "icon": "payments",
+      "category": "page-list",
+      "desing": {
+        "bgcolor": "#1A2014",
+        "textcolor": "#F6F5EC",
+        "mutedcolor": "#C9CDB8",
+        "surface": "#232A1B",
+        "accent": "#AFC877",
+        "accentText": "#10140B",
+        "bordercolor": "rgba(246, 245, 236, 0.18)",
+        "speed": 48,
+        "title": {
+          "tr": "DEMO VERİ · Altın ve gümüş satış",
+          "en": "DEMO DATA · Gold and silver selling",
+          "ar": "بيانات تجريبية · بيع الذهب والفضة"
+        },
+        "karatFmt": {
+          "tr": "{n} ayar",
+          "en": "{n}K",
+          "ar": "عيار {n}"
+        },
+        "gramFmt": {
+          "tr": "{n} g",
+          "en": "{n} g",
+          "ar": "{n} غ"
+        },
+        "updatedLabel": {
+          "tr": "Son güncelleme",
+          "en": "Last updated",
+          "ar": "آخر تحديث"
+        },
+        "disclaimer": {
+          "tr": "DEMO VERİ: gerçek piyasa fiyatı değildir, canlı veri çekilmez; işlem öncesi güncel fiyatı mağazadan teyit edin.",
+          "en": "DEMO DATA: not real market prices and no live feed; confirm the current price in store before any purchase.",
+          "ar": "بيانات تجريبية: ليست أسعار السوق الحقيقية ولا تُجلب مباشرة؛ تحقق من السعر الحالي في المتجر قبل الشراء."
+        },
+        "pauseLabel": {
+          "tr": "Bandı durdur",
+          "en": "Pause ticker",
+          "ar": "إيقاف الشريط مؤقتًا"
+        },
+        "playLabel": {
+          "tr": "Bandı başlat",
+          "en": "Resume ticker",
+          "ar": "تشغيل الشريط"
+        }
+      },
+      "data": {
+        "updatedAt": "2026-12-03T10:00:00+03:00",
+        "rows": [
+          {
+            "name": {
+              "tr": "Has altın",
+              "en": "Fine gold",
+              "ar": "ذهب خالص"
+            },
+            "gram": 1,
+            "ayar": 24,
+            "price": 5925
+          },
+          {
+            "name": {
+              "tr": "Gram altın",
+              "en": "Gram gold",
+              "ar": "غرام الذهب"
+            },
+            "gram": 1,
+            "ayar": 24,
+            "price": 5895
+          },
+          {
+            "name": {
+              "tr": "22 ayar bilezik",
+              "en": "22K bangle gold",
+              "ar": "ذهب الأساور عيار 22"
+            },
+            "gram": 1,
+            "ayar": 22,
+            "price": 5427
+          },
+          {
+            "name": {
+              "tr": "18 ayar",
+              "en": "18K gold",
+              "ar": "ذهب عيار 18"
+            },
+            "gram": 1,
+            "ayar": 18,
+            "price": 4444
+          },
+          {
+            "name": {
+              "tr": "14 ayar",
+              "en": "14K gold",
+              "ar": "ذهب عيار 14"
+            },
+            "gram": 1,
+            "ayar": 14,
+            "price": 3466
+          },
+          {
+            "name": {
+              "tr": "Çeyrek altın",
+              "en": "Quarter coin",
+              "ar": "ربع ليرة"
+            },
+            "gram": 1.75,
+            "ayar": 22,
+            "price": 9658
+          },
+          {
+            "name": {
+              "tr": "Yarım altın",
+              "en": "Half coin",
+              "ar": "نصف ليرة"
+            },
+            "gram": 3.5,
+            "ayar": 22,
+            "price": 19316
+          },
+          {
+            "name": {
+              "tr": "Tam altın",
+              "en": "Full coin",
+              "ar": "ليرة كاملة"
+            },
+            "gram": 7,
+            "ayar": 22,
+            "price": 38631
+          },
+          {
+            "name": {
+              "tr": "Ata lira",
+              "en": "Ata lira",
+              "ar": "ليرة أتا"
+            },
+            "gram": 7.216,
+            "ayar": 22,
+            "price": 39863
+          },
+          {
+            "name": {
+              "tr": "Gümüş (gram)",
+              "en": "Silver (gram)",
+              "ar": "الفضة (غرام)"
+            },
+            "gram": 1,
+            "ayar": 0,
+            "price": 78.9
+          }
+        ]
+      },
+      "tags": [
+        "kuyumcu",
+        "altın",
+        "fiyat",
+        "gold",
+        "ticker",
+        "rtl"
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing/data"
+      },
+      "id": "mb09mw",
+      "path": "altin-fiyat-bandi",
+      "local": "body",
+      "index": 13
+    },
+    {
+      "name": "Kuyumcu Vitrin Açılışı — başlık, WhatsApp ve ayar damgalı ürün kolajı",
+      "description": "Solda üst etiket, h1, metin, katalog + WhatsApp düğmeleri ve güven çipleri; sağda büyük vitrin görseli (mobilde ayrı dikey görsel, <picture>) ve üstüne binen üç ürünlük ayar damgalı kolaj (22K · 14K · 0,30 ct). JS yok; LCP görseli eager + fetchpriority=high. Kuyumcu-7 teması için tasarlandı (D17 yeni modül).",
+      "version": "1.0.0",
+      "icon": "diamond",
+      "category": "body",
+      "tags": [
+        "kuyumcu",
+        "hero",
+        "açılış",
+        "whatsapp",
+        "vitrin"
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing (metinler) + data {cipler, kolaj}"
+      },
+      "desing": {
+        "ust": {
+          "tr": "Gaziantep · Şehitkamil",
+          "en": "Gaziantep · Sehitkamil",
+          "ar": "غازي عنتاب · شهيد كامل"
+        },
+        "baslik": {
+          "tr": "Antep burmasından pırlanta tektaşa, ayarı damgalı altın",
+          "en": "From the Antep twist to the diamond solitaire: hallmarked gold",
+          "ar": "من المبروم العنتابي إلى سوليتير الألماس: ذهب بعيار مدموغ"
+        },
+        "metin": {
+          "tr": "22 ayar bilezik, ziynet, gram altın, alyans ve sertifikalı pırlanta. Ayar, tür ve grama göre süzün; beğendiğinizi WhatsApp'tan sorun ya da mağazada tartıyla görün. Demo site: fiyatlar DEMO VERİ, telefon ve WhatsApp demo numaradır; görseller temsilîdir.",
+          "en": "22K bangles, gold coins, gold bars, wedding bands and certified diamonds. Filter by karat, type and weight; ask on WhatsApp or see it weighed in store. Demo site: prices are DEMO DATA, phone and WhatsApp are demo numbers; images are representative.",
+          "ar": "أساور عيار 22 وليرات وسبائك ودبل وألماس معتمد. صفِّ حسب العيار والنوع والوزن؛ اسأل عبر واتساب أو شاهده موزونًا في المتجر. موقع تجريبي: الأسعار بيانات تجريبية، والهاتف وواتساب أرقام تجريبية؛ الصور تمثيلية."
+        },
+        "img": "kuyumcu-7-hero.webp",
+        "imgMobil": "kuyumcu-7-hero-m-480.webp",
+        "imgKucuk": "kuyumcu-7-hero-960.webp",
+        "alt": {
+          "tr": "Taş duvarlı kuyumcu vitrininde burma bilezikler, zincirler ve tektaş yüzük",
+          "en": "Twisted bangles, chains and a solitaire on a stone-walled jeweller's counter",
+          "ar": "أساور مبرومة وسلاسل وخاتم سوليتير على طاولة صائغ بجدار حجري"
+        },
+        "cta_ad": {
+          "tr": "Kataloğu incele",
+          "en": "Browse the catalogue",
+          "ar": "تصفح الكتالوج"
+        },
+        "cta_url": "katalog",
+        "wa": "905550000000",
+        "waAd": {
+          "tr": "WhatsApp'tan sor",
+          "en": "Ask on WhatsApp",
+          "ar": "اسأل عبر واتساب"
+        },
+        "waMetin": {
+          "tr": "Merhaba Cevdet Mücevherat, ürünleriniz hakkında bilgi almak istiyorum.",
+          "en": "Hello Cevdet Mücevherat, I would like information about your products.",
+          "ar": "مرحبًا Cevdet Mücevherat، أود الاستفسار عن منتجاتكم."
+        },
+        "waNot": {
+          "tr": "Demo numara: +90 555 000 00 00",
+          "en": "Demo number: +90 555 000 00 00",
+          "ar": "رقم تجريبي: +90 555 000 00 00"
+        },
+        "demoNot": {
+          "tr": "",
+          "en": "",
+          "ar": ""
+        }
+      },
+      "data": {
+        "cipler": [
+          {
+            "ikon": "verified",
+            "metin": {
+              "tr": "22 ayar damgalı",
+              "en": "22K hallmarked",
+              "ar": "بدمغة عيار 22"
+            }
+          },
+          {
+            "ikon": "account_balance",
+            "metin": {
+              "tr": "Darphane ziynet",
+              "en": "Mint-standard coins",
+              "ar": "ليرات بمعيار دار السك"
+            }
+          },
+          {
+            "ikon": "workspace_premium",
+            "metin": {
+              "tr": "Sertifikalı pırlanta",
+              "en": "Certified diamonds",
+              "ar": "ألماس معتمد"
+            }
+          },
+          {
+            "ikon": "scale",
+            "metin": {
+              "tr": "Gram etiketi her üründe",
+              "en": "Weight on every tag",
+              "ar": "الوزن على كل بطاقة"
+            }
+          }
+        ],
+        "kolaj": [
+          {
+            "img": "kuyumcu-7-burma-22-480.webp",
+            "ad": {
+              "tr": "Burma bilezik",
+              "en": "Twisted bangle",
+              "ar": "سوار مبروم"
+            },
+            "damga": "22K"
+          },
+          {
+            "img": "kuyumcu-7-tektas-480.webp",
+            "ad": {
+              "tr": "Tektaş 0,30 ct",
+              "en": "Solitaire 0.30 ct",
+              "ar": "سوليتير 0.30"
+            },
+            "damga": "14K"
+          },
+          {
+            "img": "kuyumcu-7-ceyrek-480.webp",
+            "ad": {
+              "tr": "Çeyrek altın",
+              "en": "Quarter coin",
+              "ar": "ربع ليرة"
+            },
+            "damga": "22K"
+          }
+        ]
+      },
+      "id": "cidnhb",
+      "path": "kuyumcu-vitrin-acilis",
+      "local": "body",
+      "index": 14
+    },
+    {
+      "name": "Kuyumcu Katalog + WhatsApp — filtreli katalog, ürün detayı, fiyat sor / sipariş",
+      "description": "Ayar, tür ve gram aralığına göre süzülen, sıralanabilen kuyumcu kataloğu; kartta ayar damgası, gram, tahmini fiyat (gram × ayarın gram satışı, sikkede adet; pırlantada «sorunuz») ve wa.me «fiyat sor»; altta ürün detayı (nitelikler, adet, WhatsApp ile sipariş). Izgara ve ilk detay sunucuda basılır (JS'siz gezilir), JS filtreler, URL'yi ?ayar=&tur=&gmin=&gmax=&urun= ile eşler. limit + katalogUrl ile ana sayfa vitrini kipi. Dış API yok; fiyatlar desing.fiyat (demo işaretli).",
+      "version": "1.0.0",
+      "icon": "storefront",
+      "category": "body",
+      "tags": [
+        "kuyumcu",
+        "katalog",
+        "filtre",
+        "whatsapp",
+        "ürün detay",
+        "altın"
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "data (ürün dizisi) + desing.fiyat (gram/adet satış)"
+      },
+      "desing": {
+        "ust": {
+          "tr": "Vitrinden",
+          "en": "From the display",
+          "ar": "من الواجهة"
+        },
+        "baslik": {
+          "tr": "Bu haftanın vitrini",
+          "en": "This week's display",
+          "ar": "واجهة هذا الأسبوع"
+        },
+        "metin": {
+          "tr": "Kartta ayar, gram ve tahmini fiyat; «Fiyat sor» WhatsApp iletisini ürün koduyla hazır açar.",
+          "en": "Karat, weight and estimated price on each card; «Ask price» opens a WhatsApp message with the product code.",
+          "ar": "العيار والوزن والسعر التقديري على كل بطاقة؛ «اسأل عن السعر» يفتح رسالة واتساب برمز المنتج."
+        },
+        "wa": "905550000000",
+        "waGoster": "+90 555 000 00 00",
+        "waDemo": true,
+        "firma": "Cevdet Mücevherat",
+        "fiyat": {
+          "has": 5925,
+          "ayar22": 5427,
+          "ayar18": 4444,
+          "ayar14": 3466,
+          "gram": 5895,
+          "ceyrek": 9658,
+          "yarim": 19316,
+          "tam": 38631,
+          "ata": 39863,
+          "gumus": 78.9
+        },
+        "fiyatDemo": true,
+        "limit": 8,
+        "filtre": false,
+        "detay": false,
+        "katalogUrl": "katalog",
+        "turlar": {
+          "burma-bilezik": {
+            "tr": "Burma bilezik",
+            "en": "Twisted bangle",
+            "ar": "سوار مبروم"
+          },
+          "hasir-bilezik": {
+            "tr": "Hasır bilezik",
+            "en": "Woven bangle",
+            "ar": "سوار مضفور"
+          },
+          "italyan-zincir": {
+            "tr": "İtalyan zincir",
+            "en": "Italian chain",
+            "ar": "سلسلة إيطالية"
+          },
+          "ceyrek": {
+            "tr": "Çeyrek altın",
+            "en": "Quarter coin",
+            "ar": "ربع ليرة"
+          },
+          "yarim": {
+            "tr": "Yarım altın",
+            "en": "Half coin",
+            "ar": "نصف ليرة"
+          },
+          "tam": {
+            "tr": "Tam altın",
+            "en": "Full coin",
+            "ar": "ليرة كاملة"
+          },
+          "ata": {
+            "tr": "Ata lira",
+            "en": "Ata lira",
+            "ar": "ليرة أتا"
+          },
+          "gram-altin": {
+            "tr": "Gram altın",
+            "en": "Gold bar",
+            "ar": "سبيكة ذهب"
+          },
+          "tektas": {
+            "tr": "Pırlanta tektaş",
+            "en": "Diamond solitaire",
+            "ar": "سوليتير ألماس"
+          },
+          "bestas": {
+            "tr": "Pırlanta beştaş",
+            "en": "Five-stone diamond ring",
+            "ar": "خاتم خماسي الألماس"
+          },
+          "alyans": {
+            "tr": "Alyans",
+            "en": "Wedding band",
+            "ar": "دبلة"
+          }
+        },
+        "waFiyatSor": {
+          "tr": "Merhaba {firma}, {urun} için güncel fiyat bilgisi alabilir miyim?",
+          "en": "Hello {firma}, could I get the current price for {urun}?",
+          "ar": "مرحبًا {firma}، هل يمكنني معرفة السعر الحالي لـ {urun}؟"
+        },
+        "waSiparis": {
+          "tr": "Merhaba {firma}, {adet} adet {urun} sipariş vermek istiyorum. Teslimat ve ödeme bilgisi rica ederim.",
+          "en": "Hello {firma}, I would like to order {adet} × {urun}. Please share delivery and payment details.",
+          "ar": "مرحبًا {firma}، أود طلب {adet} × {urun}. أرجو إرسال معلومات التسليم والدفع."
+        },
+        "etiket": {
+          "ayar": {
+            "tr": "Ayar",
+            "en": "Karat",
+            "ar": "العيار"
+          },
+          "tur": {
+            "tr": "Tür",
+            "en": "Type",
+            "ar": "النوع"
+          },
+          "gram": {
+            "tr": "Gram",
+            "en": "Weight",
+            "ar": "الوزن"
+          },
+          "gramAralik": {
+            "tr": "Gram aralığı",
+            "en": "Weight range",
+            "ar": "نطاق الوزن"
+          },
+          "gramMin": {
+            "tr": "En az gram",
+            "en": "Minimum grams",
+            "ar": "الحد الأدنى بالغرام"
+          },
+          "gramMax": {
+            "tr": "En çok gram",
+            "en": "Maximum grams",
+            "ar": "الحد الأقصى بالغرام"
+          },
+          "sirala": {
+            "tr": "Sırala",
+            "en": "Sort",
+            "ar": "ترتيب"
+          },
+          "tumu": {
+            "tr": "Tümü",
+            "en": "All",
+            "ar": "الكل"
+          },
+          "onerilen": {
+            "tr": "Önerilen",
+            "en": "Recommended",
+            "ar": "المقترح"
+          },
+          "gramArtan": {
+            "tr": "Gram (artan)",
+            "en": "Weight (low to high)",
+            "ar": "الوزن (تصاعدي)"
+          },
+          "gramAzalan": {
+            "tr": "Gram (azalan)",
+            "en": "Weight (high to low)",
+            "ar": "الوزن (تنازلي)"
+          },
+          "fiyatArtan": {
+            "tr": "Tahmini fiyat (artan)",
+            "en": "Estimated price (low to high)",
+            "ar": "السعر التقديري (تصاعدي)"
+          },
+          "temizle": {
+            "tr": "Temizle",
+            "en": "Clear",
+            "ar": "مسح"
+          },
+          "incele": {
+            "tr": "İncele",
+            "en": "Details",
+            "ar": "التفاصيل"
+          },
+          "fiyatSor": {
+            "tr": "Fiyat sor",
+            "en": "Ask price",
+            "ar": "اسأل عن السعر"
+          },
+          "siparis": {
+            "tr": "WhatsApp ile sipariş",
+            "en": "Order on WhatsApp",
+            "ar": "اطلب عبر واتساب"
+          },
+          "adet": {
+            "tr": "Adet",
+            "en": "Quantity",
+            "ar": "الكمية"
+          },
+          "detayBaslik": {
+            "tr": "Ürün detayı",
+            "en": "Product details",
+            "ar": "تفاصيل المنتج"
+          },
+          "bos": {
+            "tr": "Bu ölçütlere uyan ürün yok; filtreleri temizleyin ya da WhatsApp'tan özel sipariş isteyin.",
+            "en": "No product matches these filters; clear them or ask for a custom order on WhatsApp.",
+            "ar": "لا توجد منتجات مطابقة؛ امسح عوامل التصفية أو اطلب طلبًا خاصًا عبر واتساب."
+          },
+          "sayac": {
+            "tr": "{n} ürün listeleniyor",
+            "en": "{n} products listed",
+            "ar": "{n} منتجات معروضة"
+          },
+          "tahmini": {
+            "tr": "tahmini",
+            "en": "estimated",
+            "ar": "تقديري"
+          },
+          "iscilikHaric": {
+            "tr": "tahmini, işçilik hariç",
+            "en": "estimated, excl. labour",
+            "ar": "تقديري، دون المصنعية"
+          },
+          "fiyatSorunuz": {
+            "tr": "Fiyat için sorunuz",
+            "en": "Ask for price",
+            "ar": "اسأل عن السعر"
+          },
+          "demoNo": {
+            "tr": "Demo numara: {no}",
+            "en": "Demo number: {no}",
+            "ar": "رقم تجريبي: {no}"
+          },
+          "geri": {
+            "tr": "← Kataloğa dön",
+            "en": "← Back to catalogue",
+            "ar": "→ العودة إلى الكتالوج"
+          },
+          "ayarFmt": {
+            "tr": "{n} ayar",
+            "en": "{n}K",
+            "ar": "عيار {n}"
+          },
+          "gramFmt": {
+            "tr": "{n} g",
+            "en": "{n} g",
+            "ar": "{n} غ"
+          },
+          "gumus925": {
+            "tr": "925 gümüş",
+            "en": "925 silver",
+            "ar": "فضة 925"
+          },
+          "karat": {
+            "tr": "Pırlanta",
+            "en": "Diamond",
+            "ar": "الألماس"
+          },
+          "renk": {
+            "tr": "Renk",
+            "en": "Colour",
+            "ar": "اللون"
+          },
+          "berraklik": {
+            "tr": "Berraklık",
+            "en": "Clarity",
+            "ar": "النقاء"
+          },
+          "fiyatNot": {
+            "tr": "Tahmini fiyat, demo gram satış fiyatından hesaplanır (işçilik hariç); kesin tutar mağazada tartımla ya da WhatsApp'ta teyit edilir.",
+            "en": "The estimate uses the demo per-gram selling price (excluding labour); the exact amount is confirmed by weighing in store or on WhatsApp.",
+            "ar": "يُحسب السعر التقديري من سعر بيع الغرام التجريبي (دون المصنعية)؛ ويؤكد المبلغ النهائي بالوزن في المتجر أو عبر واتساب."
+          },
+          "demoRozet": {
+            "tr": "DEMO VERİ · tahmini fiyat",
+            "en": "DEMO DATA · estimated price",
+            "ar": "بيانات تجريبية · سعر تقديري"
+          },
+          "tumuAd": {
+            "tr": "Tüm katalog ({n} ürün)",
+            "en": "Full catalogue ({n} items)",
+            "ar": "الكتالوج الكامل ({n} منتجًا)"
+          },
+          "filtreAria": {
+            "tr": "Ürün filtresi",
+            "en": "Product filter",
+            "ar": "تصفية المنتجات"
+          }
+        }
+      },
+      "data": [
+        {
+          "id": "burma-22-20g",
+          "ad": {
+            "tr": "22 Ayar Burma Bilezik (20 g)",
+            "en": "22K Twisted Bangle (20 g)",
+            "ar": "سوار مبروم عيار 22 (20 غ)"
+          },
+          "tur": "burma-bilezik",
+          "ayar": 22,
+          "gram": 20,
+          "img": "kuyumcu-7-burma-22.webp",
+          "imgKucuk": "kuyumcu-7-burma-22-480.webp",
+          "aciklama": {
+            "tr": "Klasik Antep burması; düğün takısının vazgeçilmezi, 22 ayar damgalı.",
+            "en": "The classic Antep twist; a wedding essential, hallmarked 22K.",
+            "ar": "المبروم العنتابي الكلاسيكي؛ أساسي في هدايا الزفاف، بدمغة عيار 22."
+          }
+        },
+        {
+          "id": "burma-22-30g",
+          "ad": {
+            "tr": "22 Ayar Kalın Burma Bilezik (30 g)",
+            "en": "22K Heavy Twisted Bangle (30 g)",
+            "ar": "سوار مبروم عريض عيار 22 (30 غ)"
+          },
+          "tur": "burma-bilezik",
+          "ayar": 22,
+          "gram": 30,
+          "img": "kuyumcu-7-burma-22.webp",
+          "imgKucuk": "kuyumcu-7-burma-22-480.webp",
+          "aciklama": {
+            "tr": "Kalın burgulu, birikim değeri yüksek 22 ayar burma.",
+            "en": "A heavy twist with strong saving value, 22K.",
+            "ar": "مبروم عريض بقيمة ادخارية عالية، عيار 22."
+          }
+        },
+        {
+          "id": "hasir-22-15g",
+          "ad": {
+            "tr": "22 Ayar Hasır Bilezik (15 g)",
+            "en": "22K Woven Bangle (15 g)",
+            "ar": "سوار مضفور عيار 22 (15 غ)"
+          },
+          "tur": "hasir-bilezik",
+          "ayar": 22,
+          "gram": 15,
+          "img": "kuyumcu-7-hasir-22.webp",
+          "imgKucuk": "kuyumcu-7-hasir-22-480.webp",
+          "aciklama": {
+            "tr": "El işçiliği örgü hasır; esnek ve hafif.",
+            "en": "Hand-woven mesh; flexible and light.",
+            "ar": "ضفيرة يدوية؛ مرنة وخفيفة."
+          }
+        },
+        {
+          "id": "hasir-14-10g",
+          "ad": {
+            "tr": "14 Ayar Hasır Bilezik (10 g)",
+            "en": "14K Woven Bangle (10 g)",
+            "ar": "سوار مضفور عيار 14 (10 غ)"
+          },
+          "tur": "hasir-bilezik",
+          "ayar": 14,
+          "gram": 10,
+          "img": "kuyumcu-7-hasir-14.webp",
+          "imgKucuk": "kuyumcu-7-hasir-14-480.webp",
+          "aciklama": {
+            "tr": "Günlük kullanım için dayanıklı 14 ayar hasır örgü.",
+            "en": "A durable 14K woven bangle for everyday wear.",
+            "ar": "ضفيرة عيار 14 متينة للاستخدام اليومي."
+          }
+        },
+        {
+          "id": "italyan-zincir-14-8g",
+          "ad": {
+            "tr": "14 Ayar İtalyan Zincir (45 cm, 8 g)",
+            "en": "14K Italian Chain (45 cm, 8 g)",
+            "ar": "سلسلة إيطالية عيار 14 (45 سم، 8 غ)"
+          },
+          "tur": "italyan-zincir",
+          "ayar": 14,
+          "gram": 8,
+          "img": "kuyumcu-7-italyan-zincir-14.webp",
+          "imgKucuk": "kuyumcu-7-italyan-zincir-14-480.webp",
+          "aciklama": {
+            "tr": "İnce İtalyan örgü, kolye ucuna uygun, 45 cm.",
+            "en": "A fine Italian weave that takes a pendant, 45 cm.",
+            "ar": "نسج إيطالي رفيع يناسب الدلاية، 45 سم."
+          }
+        },
+        {
+          "id": "italyan-zincir-22-12g",
+          "ad": {
+            "tr": "22 Ayar İtalyan Zincir (50 cm, 12 g)",
+            "en": "22K Italian Chain (50 cm, 12 g)",
+            "ar": "سلسلة إيطالية عيار 22 (50 سم، 12 غ)"
+          },
+          "tur": "italyan-zincir",
+          "ayar": 22,
+          "gram": 12,
+          "img": "kuyumcu-7-italyan-zincir-22.webp",
+          "imgKucuk": "kuyumcu-7-italyan-zincir-22-480.webp",
+          "aciklama": {
+            "tr": "Parlak İtalyan örgü, 22 ayar, 50 cm.",
+            "en": "A bright Italian weave, 22K, 50 cm.",
+            "ar": "نسج إيطالي لامع، عيار 22، 50 سم."
+          }
+        },
+        {
+          "id": "ceyrek-22",
+          "ad": {
+            "tr": "Çeyrek Altın",
+            "en": "Quarter Gold Coin",
+            "ar": "ربع ليرة ذهب"
+          },
+          "tur": "ceyrek",
+          "ayar": 22,
+          "gram": 1.75,
+          "img": "kuyumcu-7-ceyrek.webp",
+          "imgKucuk": "kuyumcu-7-ceyrek-480.webp",
+          "aciklama": {
+            "tr": "Darphane standardında çeyrek (1,75 g, 22 ayar); düğün ve nişan takısı.",
+            "en": "Mint-standard quarter (1.75 g, 22K); the classic wedding gift.",
+            "ar": "ربع بمعيار دار السك (1.75 غ، عيار 22)؛ هدية الزفاف التقليدية."
+          }
+        },
+        {
+          "id": "yarim-22",
+          "ad": {
+            "tr": "Yarım Altın",
+            "en": "Half Gold Coin",
+            "ar": "نصف ليرة ذهب"
+          },
+          "tur": "yarim",
+          "ayar": 22,
+          "gram": 3.5,
+          "img": "kuyumcu-7-yarim.webp",
+          "imgKucuk": "kuyumcu-7-yarim-480.webp",
+          "aciklama": {
+            "tr": "Yarım altın (3,50 g, 22 ayar).",
+            "en": "Half coin (3.50 g, 22K).",
+            "ar": "نصف ليرة (3.50 غ، عيار 22)."
+          }
+        },
+        {
+          "id": "tam-22",
+          "ad": {
+            "tr": "Tam Altın (Cumhuriyet)",
+            "en": "Full Gold Coin (Republic)",
+            "ar": "ليرة كاملة (الجمهورية)"
+          },
+          "tur": "tam",
+          "ayar": 22,
+          "gram": 7,
+          "img": "kuyumcu-7-tam.webp",
+          "imgKucuk": "kuyumcu-7-tam-480.webp",
+          "aciklama": {
+            "tr": "Tam Cumhuriyet altını (7,00 g, 22 ayar).",
+            "en": "Full Republic coin (7.00 g, 22K).",
+            "ar": "ليرة الجمهورية الكاملة (7.00 غ، عيار 22)."
+          }
+        },
+        {
+          "id": "ata-22",
+          "ad": {
+            "tr": "Ata Lira",
+            "en": "Ata Lira Coin",
+            "ar": "ليرة أتا"
+          },
+          "tur": "ata",
+          "ayar": 22,
+          "gram": 7.216,
+          "img": "kuyumcu-7-ata.webp",
+          "imgKucuk": "kuyumcu-7-ata-480.webp",
+          "aciklama": {
+            "tr": "Ata lira (7,216 g, 22 ayar); geleneksel hediyelik ve birikim altını.",
+            "en": "Ata lira (7.216 g, 22K); a traditional gift and saving coin.",
+            "ar": "ليرة أتا (7.216 غ، عيار 22)؛ هدية تقليدية وذهب للادخار."
+          }
+        },
+        {
+          "id": "gram-altin-1g",
+          "ad": {
+            "tr": "Gram Altın (1 g, 24 ayar)",
+            "en": "Gold Bar (1 g, 24K)",
+            "ar": "سبيكة ذهب (1 غ، عيار 24)"
+          },
+          "tur": "gram-altin",
+          "ayar": 24,
+          "gram": 1,
+          "img": "kuyumcu-7-gram-altin.webp",
+          "imgKucuk": "kuyumcu-7-gram-altin-480.webp",
+          "aciklama": {
+            "tr": "Sertifikalı ambalajda 1 gram külçe (995 has).",
+            "en": "A 1 gram bar in a certified pack (995 fine).",
+            "ar": "سبيكة 1 غرام في غلاف معتمد (995)."
+          }
+        },
+        {
+          "id": "gram-altin-5g",
+          "ad": {
+            "tr": "Gram Altın (5 g, 24 ayar)",
+            "en": "Gold Bar (5 g, 24K)",
+            "ar": "سبيكة ذهب (5 غ، عيار 24)"
+          },
+          "tur": "gram-altin",
+          "ayar": 24,
+          "gram": 5,
+          "img": "kuyumcu-7-gram-altin.webp",
+          "imgKucuk": "kuyumcu-7-gram-altin-480.webp",
+          "aciklama": {
+            "tr": "Sertifikalı ambalajda 5 gram külçe (995 has).",
+            "en": "A 5 gram bar in a certified pack (995 fine).",
+            "ar": "سبيكة 5 غرامات في غلاف معتمد (995)."
+          }
+        },
+        {
+          "id": "tektas-14-030",
+          "ad": {
+            "tr": "Pırlanta Tektaş Yüzük (0,30 ct)",
+            "en": "Diamond Solitaire Ring (0.30 ct)",
+            "ar": "خاتم سوليتير ألماس (0.30 قيراط)"
+          },
+          "tur": "tektas",
+          "ayar": 14,
+          "gram": 2.8,
+          "img": "kuyumcu-7-tektas.webp",
+          "imgKucuk": "kuyumcu-7-tektas-480.webp",
+          "aciklama": {
+            "tr": "14 ayar beyaz altın, 0,30 ct G renk VS2 pırlanta, sertifikalı.",
+            "en": "14K white gold, 0.30 ct G colour VS2 diamond, certified.",
+            "ar": "ذهب أبيض عيار 14، ألماسة 0.30 قيراط لون G ونقاء VS2، معتمدة."
+          },
+          "karat": 0.3,
+          "renk": "G",
+          "berraklik": "VS2"
+        },
+        {
+          "id": "tektas-18-050",
+          "ad": {
+            "tr": "Pırlanta Tektaş Yüzük (0,50 ct)",
+            "en": "Diamond Solitaire Ring (0.50 ct)",
+            "ar": "خاتم سوليتير ألماس (0.50 قيراط)"
+          },
+          "tur": "tektas",
+          "ayar": 18,
+          "gram": 3.2,
+          "img": "kuyumcu-7-tektas.webp",
+          "imgKucuk": "kuyumcu-7-tektas-480.webp",
+          "aciklama": {
+            "tr": "18 ayar beyaz altın, 0,50 ct F renk VS1 pırlanta, sertifikalı.",
+            "en": "18K white gold, 0.50 ct F colour VS1 diamond, certified.",
+            "ar": "ذهب أبيض عيار 18، ألماسة 0.50 قيراط لون F ونقاء VS1، معتمدة."
+          },
+          "karat": 0.5,
+          "renk": "F",
+          "berraklik": "VS1"
+        },
+        {
+          "id": "bestas-14-050",
+          "ad": {
+            "tr": "Pırlanta Beştaş Yüzük (0,50 ct)",
+            "en": "Five-Stone Diamond Ring (0.50 ct)",
+            "ar": "خاتم خماسي الألماس (0.50 قيراط)"
+          },
+          "tur": "bestas",
+          "ayar": 14,
+          "gram": 3.5,
+          "img": "kuyumcu-7-bestas.webp",
+          "imgKucuk": "kuyumcu-7-bestas-480.webp",
+          "aciklama": {
+            "tr": "14 ayar, toplam 0,50 ct beş pırlanta (H / SI1).",
+            "en": "14K, five diamonds totalling 0.50 ct (H / SI1).",
+            "ar": "عيار 14، خمس ألماسات بمجموع 0.50 قيراط (H / SI1)."
+          },
+          "karat": 0.5,
+          "renk": "H",
+          "berraklik": "SI1"
+        },
+        {
+          "id": "alyans-14-4g",
+          "ad": {
+            "tr": "14 Ayar Klasik Alyans (4 g)",
+            "en": "14K Classic Wedding Band (4 g)",
+            "ar": "دبلة كلاسيكية عيار 14 (4 غ)"
+          },
+          "tur": "alyans",
+          "ayar": 14,
+          "gram": 4,
+          "img": "kuyumcu-7-alyans.webp",
+          "imgKucuk": "kuyumcu-7-alyans-480.webp",
+          "aciklama": {
+            "tr": "Düz klasik alyans; iç yüzeye isim ve tarih yazılabilir.",
+            "en": "A plain classic band; names and a date can be engraved inside.",
+            "ar": "دبلة كلاسيكية سادة؛ يمكن نقش الأسماء والتاريخ من الداخل."
+          }
+        },
+        {
+          "id": "alyans-22-5g",
+          "ad": {
+            "tr": "22 Ayar Burma Alyans (5 g)",
+            "en": "22K Twisted Wedding Band (5 g)",
+            "ar": "دبلة مبرومة عيار 22 (5 غ)"
+          },
+          "tur": "alyans",
+          "ayar": 22,
+          "gram": 5,
+          "img": "kuyumcu-7-alyans.webp",
+          "imgKucuk": "kuyumcu-7-alyans-480.webp",
+          "aciklama": {
+            "tr": "Geleneksel burma desenli 22 ayar alyans.",
+            "en": "A 22K band with a traditional twist pattern.",
+            "ar": "دبلة عيار 22 بنقشة مبرومة تقليدية."
+          }
+        }
+      ],
+      "id": "gmlvwh",
+      "path": "kuyumcu-katalog-whatsapp",
+      "local": "body",
+      "index": 15
+    },
+    {
+      "name": "Kuyumcu Katalog + WhatsApp — filtreli katalog, ürün detayı, fiyat sor / sipariş",
+      "description": "Ayar, tür ve gram aralığına göre süzülen, sıralanabilen kuyumcu kataloğu; kartta ayar damgası, gram, tahmini fiyat (gram × ayarın gram satışı, sikkede adet; pırlantada «sorunuz») ve wa.me «fiyat sor»; altta ürün detayı (nitelikler, adet, WhatsApp ile sipariş). Izgara ve ilk detay sunucuda basılır (JS'siz gezilir), JS filtreler, URL'yi ?ayar=&tur=&gmin=&gmax=&urun= ile eşler. limit + katalogUrl ile ana sayfa vitrini kipi. Dış API yok; fiyatlar desing.fiyat (demo işaretli).",
+      "version": "1.0.0",
+      "icon": "storefront",
+      "category": "body",
+      "tags": [
+        "kuyumcu",
+        "katalog",
+        "filtre",
+        "whatsapp",
+        "ürün detay",
+        "altın"
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "data (ürün dizisi) + desing.fiyat (gram/adet satış)"
+      },
+      "desing": {
+        "ust": {
+          "tr": "Katalog",
+          "en": "Catalogue",
+          "ar": "الكتالوج"
+        },
+        "baslik": {
+          "tr": "Altın, ziynet ve pırlanta kataloğu",
+          "en": "Gold, coins and diamond catalogue",
+          "ar": "كتالوج الذهب والليرات والألماس"
+        },
+        "metin": {
+          "tr": "22 ayar burma ve hasır bilezik, 14 ve 22 ayar İtalyan zincir, ziynet altınları, gram altın, tektaş, beştaş ve alyanslar. Ayar, tür ve grama göre süzün; ürünü inceleyip WhatsApp'tan fiyat sorun ya da sipariş verin.",
+          "en": "22K twisted and woven bangles, 14K and 22K Italian chains, gold coins, gold bars, solitaires, five-stone rings and wedding bands. Filter by karat, type and weight; open a product and ask for the price or order on WhatsApp.",
+          "ar": "أساور مبرومة ومضفورة عيار 22، سلاسل إيطالية عيار 14 و22، ليرات ذهبية، سبائك، سوليتير، خواتم خماسية ودبل. صفِّ حسب العيار والنوع والوزن؛ افتح المنتج واسأل عن السعر أو اطلب عبر واتساب."
+        },
+        "wa": "905550000000",
+        "waGoster": "+90 555 000 00 00",
+        "waDemo": true,
+        "firma": "Cevdet Mücevherat",
+        "fiyat": {
+          "has": 5925,
+          "ayar22": 5427,
+          "ayar18": 4444,
+          "ayar14": 3466,
+          "gram": 5895,
+          "ceyrek": 9658,
+          "yarim": 19316,
+          "tam": 38631,
+          "ata": 39863,
+          "gumus": 78.9
+        },
+        "fiyatDemo": true,
+        "limit": 0,
+        "filtre": true,
+        "detay": true,
+        "katalogUrl": "",
+        "turlar": {
+          "burma-bilezik": {
+            "tr": "Burma bilezik",
+            "en": "Twisted bangle",
+            "ar": "سوار مبروم"
+          },
+          "hasir-bilezik": {
+            "tr": "Hasır bilezik",
+            "en": "Woven bangle",
+            "ar": "سوار مضفور"
+          },
+          "italyan-zincir": {
+            "tr": "İtalyan zincir",
+            "en": "Italian chain",
+            "ar": "سلسلة إيطالية"
+          },
+          "ceyrek": {
+            "tr": "Çeyrek altın",
+            "en": "Quarter coin",
+            "ar": "ربع ليرة"
+          },
+          "yarim": {
+            "tr": "Yarım altın",
+            "en": "Half coin",
+            "ar": "نصف ليرة"
+          },
+          "tam": {
+            "tr": "Tam altın",
+            "en": "Full coin",
+            "ar": "ليرة كاملة"
+          },
+          "ata": {
+            "tr": "Ata lira",
+            "en": "Ata lira",
+            "ar": "ليرة أتا"
+          },
+          "gram-altin": {
+            "tr": "Gram altın",
+            "en": "Gold bar",
+            "ar": "سبيكة ذهب"
+          },
+          "tektas": {
+            "tr": "Pırlanta tektaş",
+            "en": "Diamond solitaire",
+            "ar": "سوليتير ألماس"
+          },
+          "bestas": {
+            "tr": "Pırlanta beştaş",
+            "en": "Five-stone diamond ring",
+            "ar": "خاتم خماسي الألماس"
+          },
+          "alyans": {
+            "tr": "Alyans",
+            "en": "Wedding band",
+            "ar": "دبلة"
+          }
+        },
+        "waFiyatSor": {
+          "tr": "Merhaba {firma}, {urun} için güncel fiyat bilgisi alabilir miyim?",
+          "en": "Hello {firma}, could I get the current price for {urun}?",
+          "ar": "مرحبًا {firma}، هل يمكنني معرفة السعر الحالي لـ {urun}؟"
+        },
+        "waSiparis": {
+          "tr": "Merhaba {firma}, {adet} adet {urun} sipariş vermek istiyorum. Teslimat ve ödeme bilgisi rica ederim.",
+          "en": "Hello {firma}, I would like to order {adet} × {urun}. Please share delivery and payment details.",
+          "ar": "مرحبًا {firma}، أود طلب {adet} × {urun}. أرجو إرسال معلومات التسليم والدفع."
+        },
+        "etiket": {
+          "ayar": {
+            "tr": "Ayar",
+            "en": "Karat",
+            "ar": "العيار"
+          },
+          "tur": {
+            "tr": "Tür",
+            "en": "Type",
+            "ar": "النوع"
+          },
+          "gram": {
+            "tr": "Gram",
+            "en": "Weight",
+            "ar": "الوزن"
+          },
+          "gramAralik": {
+            "tr": "Gram aralığı",
+            "en": "Weight range",
+            "ar": "نطاق الوزن"
+          },
+          "gramMin": {
+            "tr": "En az gram",
+            "en": "Minimum grams",
+            "ar": "الحد الأدنى بالغرام"
+          },
+          "gramMax": {
+            "tr": "En çok gram",
+            "en": "Maximum grams",
+            "ar": "الحد الأقصى بالغرام"
+          },
+          "sirala": {
+            "tr": "Sırala",
+            "en": "Sort",
+            "ar": "ترتيب"
+          },
+          "tumu": {
+            "tr": "Tümü",
+            "en": "All",
+            "ar": "الكل"
+          },
+          "onerilen": {
+            "tr": "Önerilen",
+            "en": "Recommended",
+            "ar": "المقترح"
+          },
+          "gramArtan": {
+            "tr": "Gram (artan)",
+            "en": "Weight (low to high)",
+            "ar": "الوزن (تصاعدي)"
+          },
+          "gramAzalan": {
+            "tr": "Gram (azalan)",
+            "en": "Weight (high to low)",
+            "ar": "الوزن (تنازلي)"
+          },
+          "fiyatArtan": {
+            "tr": "Tahmini fiyat (artan)",
+            "en": "Estimated price (low to high)",
+            "ar": "السعر التقديري (تصاعدي)"
+          },
+          "temizle": {
+            "tr": "Temizle",
+            "en": "Clear",
+            "ar": "مسح"
+          },
+          "incele": {
+            "tr": "İncele",
+            "en": "Details",
+            "ar": "التفاصيل"
+          },
+          "fiyatSor": {
+            "tr": "Fiyat sor",
+            "en": "Ask price",
+            "ar": "اسأل عن السعر"
+          },
+          "siparis": {
+            "tr": "WhatsApp ile sipariş",
+            "en": "Order on WhatsApp",
+            "ar": "اطلب عبر واتساب"
+          },
+          "adet": {
+            "tr": "Adet",
+            "en": "Quantity",
+            "ar": "الكمية"
+          },
+          "detayBaslik": {
+            "tr": "Ürün detayı",
+            "en": "Product details",
+            "ar": "تفاصيل المنتج"
+          },
+          "bos": {
+            "tr": "Bu ölçütlere uyan ürün yok; filtreleri temizleyin ya da WhatsApp'tan özel sipariş isteyin.",
+            "en": "No product matches these filters; clear them or ask for a custom order on WhatsApp.",
+            "ar": "لا توجد منتجات مطابقة؛ امسح عوامل التصفية أو اطلب طلبًا خاصًا عبر واتساب."
+          },
+          "sayac": {
+            "tr": "{n} ürün listeleniyor",
+            "en": "{n} products listed",
+            "ar": "{n} منتجات معروضة"
+          },
+          "tahmini": {
+            "tr": "tahmini",
+            "en": "estimated",
+            "ar": "تقديري"
+          },
+          "iscilikHaric": {
+            "tr": "tahmini, işçilik hariç",
+            "en": "estimated, excl. labour",
+            "ar": "تقديري، دون المصنعية"
+          },
+          "fiyatSorunuz": {
+            "tr": "Fiyat için sorunuz",
+            "en": "Ask for price",
+            "ar": "اسأل عن السعر"
+          },
+          "demoNo": {
+            "tr": "Demo numara: {no}",
+            "en": "Demo number: {no}",
+            "ar": "رقم تجريبي: {no}"
+          },
+          "geri": {
+            "tr": "← Kataloğa dön",
+            "en": "← Back to catalogue",
+            "ar": "→ العودة إلى الكتالوج"
+          },
+          "ayarFmt": {
+            "tr": "{n} ayar",
+            "en": "{n}K",
+            "ar": "عيار {n}"
+          },
+          "gramFmt": {
+            "tr": "{n} g",
+            "en": "{n} g",
+            "ar": "{n} غ"
+          },
+          "gumus925": {
+            "tr": "925 gümüş",
+            "en": "925 silver",
+            "ar": "فضة 925"
+          },
+          "karat": {
+            "tr": "Pırlanta",
+            "en": "Diamond",
+            "ar": "الألماس"
+          },
+          "renk": {
+            "tr": "Renk",
+            "en": "Colour",
+            "ar": "اللون"
+          },
+          "berraklik": {
+            "tr": "Berraklık",
+            "en": "Clarity",
+            "ar": "النقاء"
+          },
+          "fiyatNot": {
+            "tr": "Tahmini fiyat, demo gram satış fiyatından hesaplanır (işçilik hariç); kesin tutar mağazada tartımla ya da WhatsApp'ta teyit edilir.",
+            "en": "The estimate uses the demo per-gram selling price (excluding labour); the exact amount is confirmed by weighing in store or on WhatsApp.",
+            "ar": "يُحسب السعر التقديري من سعر بيع الغرام التجريبي (دون المصنعية)؛ ويؤكد المبلغ النهائي بالوزن في المتجر أو عبر واتساب."
+          },
+          "demoRozet": {
+            "tr": "DEMO VERİ · tahmini fiyat",
+            "en": "DEMO DATA · estimated price",
+            "ar": "بيانات تجريبية · سعر تقديري"
+          },
+          "tumuAd": {
+            "tr": "Tüm katalog ({n} ürün)",
+            "en": "Full catalogue ({n} items)",
+            "ar": "الكتالوج الكامل ({n} منتجًا)"
+          },
+          "filtreAria": {
+            "tr": "Ürün filtresi",
+            "en": "Product filter",
+            "ar": "تصفية المنتجات"
+          }
+        }
+      },
+      "data": [
+        {
+          "id": "burma-22-20g",
+          "ad": {
+            "tr": "22 Ayar Burma Bilezik (20 g)",
+            "en": "22K Twisted Bangle (20 g)",
+            "ar": "سوار مبروم عيار 22 (20 غ)"
+          },
+          "tur": "burma-bilezik",
+          "ayar": 22,
+          "gram": 20,
+          "img": "kuyumcu-7-burma-22.webp",
+          "imgKucuk": "kuyumcu-7-burma-22-480.webp",
+          "aciklama": {
+            "tr": "Klasik Antep burması; düğün takısının vazgeçilmezi, 22 ayar damgalı.",
+            "en": "The classic Antep twist; a wedding essential, hallmarked 22K.",
+            "ar": "المبروم العنتابي الكلاسيكي؛ أساسي في هدايا الزفاف، بدمغة عيار 22."
+          }
+        },
+        {
+          "id": "burma-22-30g",
+          "ad": {
+            "tr": "22 Ayar Kalın Burma Bilezik (30 g)",
+            "en": "22K Heavy Twisted Bangle (30 g)",
+            "ar": "سوار مبروم عريض عيار 22 (30 غ)"
+          },
+          "tur": "burma-bilezik",
+          "ayar": 22,
+          "gram": 30,
+          "img": "kuyumcu-7-burma-22.webp",
+          "imgKucuk": "kuyumcu-7-burma-22-480.webp",
+          "aciklama": {
+            "tr": "Kalın burgulu, birikim değeri yüksek 22 ayar burma.",
+            "en": "A heavy twist with strong saving value, 22K.",
+            "ar": "مبروم عريض بقيمة ادخارية عالية، عيار 22."
+          }
+        },
+        {
+          "id": "hasir-22-15g",
+          "ad": {
+            "tr": "22 Ayar Hasır Bilezik (15 g)",
+            "en": "22K Woven Bangle (15 g)",
+            "ar": "سوار مضفور عيار 22 (15 غ)"
+          },
+          "tur": "hasir-bilezik",
+          "ayar": 22,
+          "gram": 15,
+          "img": "kuyumcu-7-hasir-22.webp",
+          "imgKucuk": "kuyumcu-7-hasir-22-480.webp",
+          "aciklama": {
+            "tr": "El işçiliği örgü hasır; esnek ve hafif.",
+            "en": "Hand-woven mesh; flexible and light.",
+            "ar": "ضفيرة يدوية؛ مرنة وخفيفة."
+          }
+        },
+        {
+          "id": "hasir-14-10g",
+          "ad": {
+            "tr": "14 Ayar Hasır Bilezik (10 g)",
+            "en": "14K Woven Bangle (10 g)",
+            "ar": "سوار مضفور عيار 14 (10 غ)"
+          },
+          "tur": "hasir-bilezik",
+          "ayar": 14,
+          "gram": 10,
+          "img": "kuyumcu-7-hasir-14.webp",
+          "imgKucuk": "kuyumcu-7-hasir-14-480.webp",
+          "aciklama": {
+            "tr": "Günlük kullanım için dayanıklı 14 ayar hasır örgü.",
+            "en": "A durable 14K woven bangle for everyday wear.",
+            "ar": "ضفيرة عيار 14 متينة للاستخدام اليومي."
+          }
+        },
+        {
+          "id": "italyan-zincir-14-8g",
+          "ad": {
+            "tr": "14 Ayar İtalyan Zincir (45 cm, 8 g)",
+            "en": "14K Italian Chain (45 cm, 8 g)",
+            "ar": "سلسلة إيطالية عيار 14 (45 سم، 8 غ)"
+          },
+          "tur": "italyan-zincir",
+          "ayar": 14,
+          "gram": 8,
+          "img": "kuyumcu-7-italyan-zincir-14.webp",
+          "imgKucuk": "kuyumcu-7-italyan-zincir-14-480.webp",
+          "aciklama": {
+            "tr": "İnce İtalyan örgü, kolye ucuna uygun, 45 cm.",
+            "en": "A fine Italian weave that takes a pendant, 45 cm.",
+            "ar": "نسج إيطالي رفيع يناسب الدلاية، 45 سم."
+          }
+        },
+        {
+          "id": "italyan-zincir-22-12g",
+          "ad": {
+            "tr": "22 Ayar İtalyan Zincir (50 cm, 12 g)",
+            "en": "22K Italian Chain (50 cm, 12 g)",
+            "ar": "سلسلة إيطالية عيار 22 (50 سم، 12 غ)"
+          },
+          "tur": "italyan-zincir",
+          "ayar": 22,
+          "gram": 12,
+          "img": "kuyumcu-7-italyan-zincir-22.webp",
+          "imgKucuk": "kuyumcu-7-italyan-zincir-22-480.webp",
+          "aciklama": {
+            "tr": "Parlak İtalyan örgü, 22 ayar, 50 cm.",
+            "en": "A bright Italian weave, 22K, 50 cm.",
+            "ar": "نسج إيطالي لامع، عيار 22، 50 سم."
+          }
+        },
+        {
+          "id": "ceyrek-22",
+          "ad": {
+            "tr": "Çeyrek Altın",
+            "en": "Quarter Gold Coin",
+            "ar": "ربع ليرة ذهب"
+          },
+          "tur": "ceyrek",
+          "ayar": 22,
+          "gram": 1.75,
+          "img": "kuyumcu-7-ceyrek.webp",
+          "imgKucuk": "kuyumcu-7-ceyrek-480.webp",
+          "aciklama": {
+            "tr": "Darphane standardında çeyrek (1,75 g, 22 ayar); düğün ve nişan takısı.",
+            "en": "Mint-standard quarter (1.75 g, 22K); the classic wedding gift.",
+            "ar": "ربع بمعيار دار السك (1.75 غ، عيار 22)؛ هدية الزفاف التقليدية."
+          }
+        },
+        {
+          "id": "yarim-22",
+          "ad": {
+            "tr": "Yarım Altın",
+            "en": "Half Gold Coin",
+            "ar": "نصف ليرة ذهب"
+          },
+          "tur": "yarim",
+          "ayar": 22,
+          "gram": 3.5,
+          "img": "kuyumcu-7-yarim.webp",
+          "imgKucuk": "kuyumcu-7-yarim-480.webp",
+          "aciklama": {
+            "tr": "Yarım altın (3,50 g, 22 ayar).",
+            "en": "Half coin (3.50 g, 22K).",
+            "ar": "نصف ليرة (3.50 غ، عيار 22)."
+          }
+        },
+        {
+          "id": "tam-22",
+          "ad": {
+            "tr": "Tam Altın (Cumhuriyet)",
+            "en": "Full Gold Coin (Republic)",
+            "ar": "ليرة كاملة (الجمهورية)"
+          },
+          "tur": "tam",
+          "ayar": 22,
+          "gram": 7,
+          "img": "kuyumcu-7-tam.webp",
+          "imgKucuk": "kuyumcu-7-tam-480.webp",
+          "aciklama": {
+            "tr": "Tam Cumhuriyet altını (7,00 g, 22 ayar).",
+            "en": "Full Republic coin (7.00 g, 22K).",
+            "ar": "ليرة الجمهورية الكاملة (7.00 غ، عيار 22)."
+          }
+        },
+        {
+          "id": "ata-22",
+          "ad": {
+            "tr": "Ata Lira",
+            "en": "Ata Lira Coin",
+            "ar": "ليرة أتا"
+          },
+          "tur": "ata",
+          "ayar": 22,
+          "gram": 7.216,
+          "img": "kuyumcu-7-ata.webp",
+          "imgKucuk": "kuyumcu-7-ata-480.webp",
+          "aciklama": {
+            "tr": "Ata lira (7,216 g, 22 ayar); geleneksel hediyelik ve birikim altını.",
+            "en": "Ata lira (7.216 g, 22K); a traditional gift and saving coin.",
+            "ar": "ليرة أتا (7.216 غ، عيار 22)؛ هدية تقليدية وذهب للادخار."
+          }
+        },
+        {
+          "id": "gram-altin-1g",
+          "ad": {
+            "tr": "Gram Altın (1 g, 24 ayar)",
+            "en": "Gold Bar (1 g, 24K)",
+            "ar": "سبيكة ذهب (1 غ، عيار 24)"
+          },
+          "tur": "gram-altin",
+          "ayar": 24,
+          "gram": 1,
+          "img": "kuyumcu-7-gram-altin.webp",
+          "imgKucuk": "kuyumcu-7-gram-altin-480.webp",
+          "aciklama": {
+            "tr": "Sertifikalı ambalajda 1 gram külçe (995 has).",
+            "en": "A 1 gram bar in a certified pack (995 fine).",
+            "ar": "سبيكة 1 غرام في غلاف معتمد (995)."
+          }
+        },
+        {
+          "id": "gram-altin-5g",
+          "ad": {
+            "tr": "Gram Altın (5 g, 24 ayar)",
+            "en": "Gold Bar (5 g, 24K)",
+            "ar": "سبيكة ذهب (5 غ، عيار 24)"
+          },
+          "tur": "gram-altin",
+          "ayar": 24,
+          "gram": 5,
+          "img": "kuyumcu-7-gram-altin.webp",
+          "imgKucuk": "kuyumcu-7-gram-altin-480.webp",
+          "aciklama": {
+            "tr": "Sertifikalı ambalajda 5 gram külçe (995 has).",
+            "en": "A 5 gram bar in a certified pack (995 fine).",
+            "ar": "سبيكة 5 غرامات في غلاف معتمد (995)."
+          }
+        },
+        {
+          "id": "tektas-14-030",
+          "ad": {
+            "tr": "Pırlanta Tektaş Yüzük (0,30 ct)",
+            "en": "Diamond Solitaire Ring (0.30 ct)",
+            "ar": "خاتم سوليتير ألماس (0.30 قيراط)"
+          },
+          "tur": "tektas",
+          "ayar": 14,
+          "gram": 2.8,
+          "img": "kuyumcu-7-tektas.webp",
+          "imgKucuk": "kuyumcu-7-tektas-480.webp",
+          "aciklama": {
+            "tr": "14 ayar beyaz altın, 0,30 ct G renk VS2 pırlanta, sertifikalı.",
+            "en": "14K white gold, 0.30 ct G colour VS2 diamond, certified.",
+            "ar": "ذهب أبيض عيار 14، ألماسة 0.30 قيراط لون G ونقاء VS2، معتمدة."
+          },
+          "karat": 0.3,
+          "renk": "G",
+          "berraklik": "VS2"
+        },
+        {
+          "id": "tektas-18-050",
+          "ad": {
+            "tr": "Pırlanta Tektaş Yüzük (0,50 ct)",
+            "en": "Diamond Solitaire Ring (0.50 ct)",
+            "ar": "خاتم سوليتير ألماس (0.50 قيراط)"
+          },
+          "tur": "tektas",
+          "ayar": 18,
+          "gram": 3.2,
+          "img": "kuyumcu-7-tektas.webp",
+          "imgKucuk": "kuyumcu-7-tektas-480.webp",
+          "aciklama": {
+            "tr": "18 ayar beyaz altın, 0,50 ct F renk VS1 pırlanta, sertifikalı.",
+            "en": "18K white gold, 0.50 ct F colour VS1 diamond, certified.",
+            "ar": "ذهب أبيض عيار 18، ألماسة 0.50 قيراط لون F ونقاء VS1، معتمدة."
+          },
+          "karat": 0.5,
+          "renk": "F",
+          "berraklik": "VS1"
+        },
+        {
+          "id": "bestas-14-050",
+          "ad": {
+            "tr": "Pırlanta Beştaş Yüzük (0,50 ct)",
+            "en": "Five-Stone Diamond Ring (0.50 ct)",
+            "ar": "خاتم خماسي الألماس (0.50 قيراط)"
+          },
+          "tur": "bestas",
+          "ayar": 14,
+          "gram": 3.5,
+          "img": "kuyumcu-7-bestas.webp",
+          "imgKucuk": "kuyumcu-7-bestas-480.webp",
+          "aciklama": {
+            "tr": "14 ayar, toplam 0,50 ct beş pırlanta (H / SI1).",
+            "en": "14K, five diamonds totalling 0.50 ct (H / SI1).",
+            "ar": "عيار 14، خمس ألماسات بمجموع 0.50 قيراط (H / SI1)."
+          },
+          "karat": 0.5,
+          "renk": "H",
+          "berraklik": "SI1"
+        },
+        {
+          "id": "alyans-14-4g",
+          "ad": {
+            "tr": "14 Ayar Klasik Alyans (4 g)",
+            "en": "14K Classic Wedding Band (4 g)",
+            "ar": "دبلة كلاسيكية عيار 14 (4 غ)"
+          },
+          "tur": "alyans",
+          "ayar": 14,
+          "gram": 4,
+          "img": "kuyumcu-7-alyans.webp",
+          "imgKucuk": "kuyumcu-7-alyans-480.webp",
+          "aciklama": {
+            "tr": "Düz klasik alyans; iç yüzeye isim ve tarih yazılabilir.",
+            "en": "A plain classic band; names and a date can be engraved inside.",
+            "ar": "دبلة كلاسيكية سادة؛ يمكن نقش الأسماء والتاريخ من الداخل."
+          }
+        },
+        {
+          "id": "alyans-22-5g",
+          "ad": {
+            "tr": "22 Ayar Burma Alyans (5 g)",
+            "en": "22K Twisted Wedding Band (5 g)",
+            "ar": "دبلة مبرومة عيار 22 (5 غ)"
+          },
+          "tur": "alyans",
+          "ayar": 22,
+          "gram": 5,
+          "img": "kuyumcu-7-alyans.webp",
+          "imgKucuk": "kuyumcu-7-alyans-480.webp",
+          "aciklama": {
+            "tr": "Geleneksel burma desenli 22 ayar alyans.",
+            "en": "A 22K band with a traditional twist pattern.",
+            "ar": "دبلة عيار 22 بنقشة مبرومة تقليدية."
+          }
+        }
+      ],
+      "id": "jfbguc",
+      "path": "kuyumcu-katalog-whatsapp",
+      "local": "body",
+      "index": 16
+    },
+    {
+      "name": "Kuyumcu Set Seçici — düğün / nişan seti, parça çıkar, toplam gram + WhatsApp",
+      "description": "Tür çipleri (Tümü / Düğün / Nişan) ve set kartları (radyo); seçili setin özetinde parçalar onay kutusuyla çıkarılır, toplam gram ve tahmini fiyat (işçilik hariç; pırlantalı parça «sorunuz» olarak ayrı) canlı hesaplanır, wa.me «bu seti sor» iletisi parça listesi + toplamla kurulur. Tüm setler ve ilk setin özeti sunucuda basılır (JS'siz okunur). Dış API yok.",
+      "version": "1.0.0",
+      "icon": "redeem",
+      "category": "body",
+      "tags": [
+        "kuyumcu",
+        "düğün",
+        "nişan",
+        "set",
+        "whatsapp",
+        "hesaplayıcı"
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "data {setler, urunler} + desing.fiyat"
+      },
+      "desing": {
+        "ust": {
+          "tr": "Düğün & nişan",
+          "en": "Wedding & engagement",
+          "ar": "الزفاف والخطوبة"
+        },
+        "baslik": {
+          "tr": "Setinizi seçin, istemediğinizi çıkarın",
+          "en": "Pick your set, remove what you don't need",
+          "ar": "اختر طقمك واحذف ما لا تحتاجه"
+        },
+        "metin": {
+          "tr": "Hazır setlerden birini seçin; parçaları çıkardıkça toplam gram ve tahmini fiyat değişir. Seti WhatsApp'tan tek iletiyle sorun.",
+          "en": "Choose a ready set; total weight and estimated price update as you remove pieces. Ask about the set in a single WhatsApp message.",
+          "ar": "اختر طقمًا جاهزًا؛ يتغير الوزن الكلي والسعر التقديري كلما حذفت قطعة. اسأل عن الطقم برسالة واتساب واحدة."
+        },
+        "wa": "905550000000",
+        "waGoster": "+90 555 000 00 00",
+        "waDemo": true,
+        "firma": "Cevdet Mücevherat",
+        "fiyat": {
+          "has": 5925,
+          "ayar22": 5427,
+          "ayar18": 4444,
+          "ayar14": 3466,
+          "gram": 5895,
+          "ceyrek": 9658,
+          "yarim": 19316,
+          "tam": 38631,
+          "ata": 39863,
+          "gumus": 78.9
+        },
+        "turlar": {
+          "dugun": {
+            "tr": "Düğün",
+            "en": "Wedding",
+            "ar": "زفاف"
+          },
+          "nisan": {
+            "tr": "Nişan",
+            "en": "Engagement",
+            "ar": "خطوبة"
+          }
+        },
+        "waSet": {
+          "tr": "Merhaba {firma}, «{set}» için fiyat ve randevu bilgisi almak istiyorum.\n{liste}\nToplam: {gram}.",
+          "en": "Hello {firma}, I would like price and appointment details for «{set}».\n{liste}\nTotal: {gram}.",
+          "ar": "مرحبًا {firma}، أود معرفة السعر وموعد لطقم «{set}».\n{liste}\nالمجموع: {gram}."
+        },
+        "randevuUrl": "randevu",
+        "etiket": {
+          "tumu": {
+            "tr": "Tümü",
+            "en": "All",
+            "ar": "الكل"
+          },
+          "turAria": {
+            "tr": "Set türü",
+            "en": "Set type",
+            "ar": "نوع الطقم"
+          },
+          "parcaSay": {
+            "tr": "{n} parça",
+            "en": "{n} pieces",
+            "ar": "{n} قطع"
+          },
+          "parcalar": {
+            "tr": "Setteki parçalar — istemediğinizi çıkarın",
+            "en": "Pieces in the set — untick what you don't want",
+            "ar": "قطع الطقم — ألغِ ما لا تريده"
+          },
+          "parca": {
+            "tr": "Parça",
+            "en": "Pieces",
+            "ar": "القطع"
+          },
+          "toplamGram": {
+            "tr": "Toplam gram",
+            "en": "Total weight",
+            "ar": "الوزن الكلي"
+          },
+          "tahminiFiyat": {
+            "tr": "Tahmini fiyat",
+            "en": "Estimated price",
+            "ar": "السعر التقديري"
+          },
+          "pirlantaEk": {
+            "tr": "+ {n} pırlantalı parça (sorunuz)",
+            "en": "+ {n} diamond piece(s) (ask)",
+            "ar": "+ {n} قطعة ألماس (اسأل)"
+          },
+          "sorunuz": {
+            "tr": "fiyat sorunuz",
+            "en": "ask for price",
+            "ar": "اسأل عن السعر"
+          },
+          "waAd": {
+            "tr": "Bu seti WhatsApp'tan sor",
+            "en": "Ask about this set on WhatsApp",
+            "ar": "اسأل عن هذا الطقم عبر واتساب"
+          },
+          "randevuAd": {
+            "tr": "Mağazada randevu al",
+            "en": "Book a store visit",
+            "ar": "احجز زيارة للمتجر"
+          },
+          "not": {
+            "tr": "Tahmin demo gram/adet satış fiyatından hesaplanır (DEMO VERİ); işçilik ve kesin tutar mağazada teyit edilir.",
+            "en": "The estimate uses demo per-gram / per-coin prices (DEMO DATA); labour and the exact amount are confirmed in store.",
+            "ar": "يُحسب التقدير من أسعار تجريبية للغرام والقطعة؛ وتؤكد المصنعية والمبلغ النهائي في المتجر."
+          },
+          "demoNo": {
+            "tr": "Demo numara: {no}",
+            "en": "Demo number: {no}",
+            "ar": "رقم تجريبي: {no}"
+          },
+          "ayarFmt": {
+            "tr": "{n} ayar",
+            "en": "{n}K",
+            "ar": "عيار {n}"
+          },
+          "gramFmt": {
+            "tr": "{n} g",
+            "en": "{n} g",
+            "ar": "{n} غ"
+          }
+        }
+      },
+      "data": {
+        "setler": [
+          {
+            "id": "dugun-klasik",
+            "tur": "dugun",
+            "ad": {
+              "tr": "Klasik Düğün Seti",
+              "en": "Classic Wedding Set",
+              "ar": "طقم الزفاف الكلاسيكي"
+            },
+            "aciklama": {
+              "tr": "Burma bilezik, çeyrek, yarım ve burma alyans.",
+              "en": "Twisted bangle, quarter and half coins, twisted band.",
+              "ar": "سوار مبروم وربع ونصف ليرة ودبلة مبرومة."
+            },
+            "parcalar": [
+              "burma-22-20g",
+              "ceyrek-22",
+              "yarim-22",
+              "alyans-22-5g"
+            ]
+          },
+          {
+            "id": "dugun-gelin",
+            "tur": "dugun",
+            "ad": {
+              "tr": "Gelin Takı Seti",
+              "en": "Bridal Gold Set",
+              "ar": "طقم ذهب العروس"
+            },
+            "aciklama": {
+              "tr": "Kalın burma, hasır bilezik, İtalyan zincir, tam ve ata lira.",
+              "en": "Heavy twist, woven bangle, Italian chain, full coin and Ata lira.",
+              "ar": "مبروم عريض وسوار مضفور وسلسلة إيطالية وليرة كاملة وليرة أتا."
+            },
+            "parcalar": [
+              "burma-22-30g",
+              "hasir-22-15g",
+              "italyan-zincir-22-12g",
+              "tam-22",
+              "ata-22"
+            ]
+          },
+          {
+            "id": "nisan-tektas",
+            "tur": "nisan",
+            "ad": {
+              "tr": "Tektaşlı Nişan Seti",
+              "en": "Solitaire Engagement Set",
+              "ar": "طقم خطوبة بالسوليتير"
+            },
+            "aciklama": {
+              "tr": "Tektaş yüzük, klasik alyans ve çeyrek altın.",
+              "en": "Solitaire ring, classic band and a quarter coin.",
+              "ar": "خاتم سوليتير ودبلة كلاسيكية وربع ليرة."
+            },
+            "parcalar": [
+              "tektas-14-030",
+              "alyans-14-4g",
+              "ceyrek-22"
+            ]
+          },
+          {
+            "id": "nisan-bestas",
+            "tur": "nisan",
+            "ad": {
+              "tr": "Beştaşlı Nişan Seti",
+              "en": "Five-Stone Engagement Set",
+              "ar": "طقم خطوبة خماسي"
+            },
+            "aciklama": {
+              "tr": "Beştaş yüzük, 14 ayar hasır bilezik ve İtalyan zincir.",
+              "en": "Five-stone ring, 14K woven bangle and Italian chain.",
+              "ar": "خاتم خماسي وسوار مضفور عيار 14 وسلسلة إيطالية."
+            },
+            "parcalar": [
+              "bestas-14-050",
+              "hasir-14-10g",
+              "italyan-zincir-14-8g"
+            ]
+          }
+        ],
+        "urunler": [
+          {
+            "id": "burma-22-20g",
+            "ad": {
+              "tr": "22 Ayar Burma Bilezik (20 g)",
+              "en": "22K Twisted Bangle (20 g)",
+              "ar": "سوار مبروم عيار 22 (20 غ)"
+            },
+            "tur": "burma-bilezik",
+            "ayar": 22,
+            "gram": 20,
+            "img": "kuyumcu-7-burma-22-480.webp"
+          },
+          {
+            "id": "burma-22-30g",
+            "ad": {
+              "tr": "22 Ayar Kalın Burma Bilezik (30 g)",
+              "en": "22K Heavy Twisted Bangle (30 g)",
+              "ar": "سوار مبروم عريض عيار 22 (30 غ)"
+            },
+            "tur": "burma-bilezik",
+            "ayar": 22,
+            "gram": 30,
+            "img": "kuyumcu-7-burma-22-480.webp"
+          },
+          {
+            "id": "hasir-22-15g",
+            "ad": {
+              "tr": "22 Ayar Hasır Bilezik (15 g)",
+              "en": "22K Woven Bangle (15 g)",
+              "ar": "سوار مضفور عيار 22 (15 غ)"
+            },
+            "tur": "hasir-bilezik",
+            "ayar": 22,
+            "gram": 15,
+            "img": "kuyumcu-7-hasir-22-480.webp"
+          },
+          {
+            "id": "hasir-14-10g",
+            "ad": {
+              "tr": "14 Ayar Hasır Bilezik (10 g)",
+              "en": "14K Woven Bangle (10 g)",
+              "ar": "سوار مضفور عيار 14 (10 غ)"
+            },
+            "tur": "hasir-bilezik",
+            "ayar": 14,
+            "gram": 10,
+            "img": "kuyumcu-7-hasir-14-480.webp"
+          },
+          {
+            "id": "italyan-zincir-14-8g",
+            "ad": {
+              "tr": "14 Ayar İtalyan Zincir (45 cm, 8 g)",
+              "en": "14K Italian Chain (45 cm, 8 g)",
+              "ar": "سلسلة إيطالية عيار 14 (45 سم، 8 غ)"
+            },
+            "tur": "italyan-zincir",
+            "ayar": 14,
+            "gram": 8,
+            "img": "kuyumcu-7-italyan-zincir-14-480.webp"
+          },
+          {
+            "id": "italyan-zincir-22-12g",
+            "ad": {
+              "tr": "22 Ayar İtalyan Zincir (50 cm, 12 g)",
+              "en": "22K Italian Chain (50 cm, 12 g)",
+              "ar": "سلسلة إيطالية عيار 22 (50 سم، 12 غ)"
+            },
+            "tur": "italyan-zincir",
+            "ayar": 22,
+            "gram": 12,
+            "img": "kuyumcu-7-italyan-zincir-22-480.webp"
+          },
+          {
+            "id": "ceyrek-22",
+            "ad": {
+              "tr": "Çeyrek Altın",
+              "en": "Quarter Gold Coin",
+              "ar": "ربع ليرة ذهب"
+            },
+            "tur": "ceyrek",
+            "ayar": 22,
+            "gram": 1.75,
+            "img": "kuyumcu-7-ceyrek-480.webp"
+          },
+          {
+            "id": "yarim-22",
+            "ad": {
+              "tr": "Yarım Altın",
+              "en": "Half Gold Coin",
+              "ar": "نصف ليرة ذهب"
+            },
+            "tur": "yarim",
+            "ayar": 22,
+            "gram": 3.5,
+            "img": "kuyumcu-7-yarim-480.webp"
+          },
+          {
+            "id": "tam-22",
+            "ad": {
+              "tr": "Tam Altın (Cumhuriyet)",
+              "en": "Full Gold Coin (Republic)",
+              "ar": "ليرة كاملة (الجمهورية)"
+            },
+            "tur": "tam",
+            "ayar": 22,
+            "gram": 7,
+            "img": "kuyumcu-7-tam-480.webp"
+          },
+          {
+            "id": "ata-22",
+            "ad": {
+              "tr": "Ata Lira",
+              "en": "Ata Lira Coin",
+              "ar": "ليرة أتا"
+            },
+            "tur": "ata",
+            "ayar": 22,
+            "gram": 7.216,
+            "img": "kuyumcu-7-ata-480.webp"
+          },
+          {
+            "id": "gram-altin-1g",
+            "ad": {
+              "tr": "Gram Altın (1 g, 24 ayar)",
+              "en": "Gold Bar (1 g, 24K)",
+              "ar": "سبيكة ذهب (1 غ، عيار 24)"
+            },
+            "tur": "gram-altin",
+            "ayar": 24,
+            "gram": 1,
+            "img": "kuyumcu-7-gram-altin-480.webp"
+          },
+          {
+            "id": "gram-altin-5g",
+            "ad": {
+              "tr": "Gram Altın (5 g, 24 ayar)",
+              "en": "Gold Bar (5 g, 24K)",
+              "ar": "سبيكة ذهب (5 غ، عيار 24)"
+            },
+            "tur": "gram-altin",
+            "ayar": 24,
+            "gram": 5,
+            "img": "kuyumcu-7-gram-altin-480.webp"
+          },
+          {
+            "id": "tektas-14-030",
+            "ad": {
+              "tr": "Pırlanta Tektaş Yüzük (0,30 ct)",
+              "en": "Diamond Solitaire Ring (0.30 ct)",
+              "ar": "خاتم سوليتير ألماس (0.30 قيراط)"
+            },
+            "tur": "tektas",
+            "ayar": 14,
+            "gram": 2.8,
+            "img": "kuyumcu-7-tektas-480.webp",
+            "karat": 0.3
+          },
+          {
+            "id": "tektas-18-050",
+            "ad": {
+              "tr": "Pırlanta Tektaş Yüzük (0,50 ct)",
+              "en": "Diamond Solitaire Ring (0.50 ct)",
+              "ar": "خاتم سوليتير ألماس (0.50 قيراط)"
+            },
+            "tur": "tektas",
+            "ayar": 18,
+            "gram": 3.2,
+            "img": "kuyumcu-7-tektas-480.webp",
+            "karat": 0.5
+          },
+          {
+            "id": "bestas-14-050",
+            "ad": {
+              "tr": "Pırlanta Beştaş Yüzük (0,50 ct)",
+              "en": "Five-Stone Diamond Ring (0.50 ct)",
+              "ar": "خاتم خماسي الألماس (0.50 قيراط)"
+            },
+            "tur": "bestas",
+            "ayar": 14,
+            "gram": 3.5,
+            "img": "kuyumcu-7-bestas-480.webp",
+            "karat": 0.5
+          },
+          {
+            "id": "alyans-14-4g",
+            "ad": {
+              "tr": "14 Ayar Klasik Alyans (4 g)",
+              "en": "14K Classic Wedding Band (4 g)",
+              "ar": "دبلة كلاسيكية عيار 14 (4 غ)"
+            },
+            "tur": "alyans",
+            "ayar": 14,
+            "gram": 4,
+            "img": "kuyumcu-7-alyans-480.webp"
+          },
+          {
+            "id": "alyans-22-5g",
+            "ad": {
+              "tr": "22 Ayar Burma Alyans (5 g)",
+              "en": "22K Twisted Wedding Band (5 g)",
+              "ar": "دبلة مبرومة عيار 22 (5 غ)"
+            },
+            "tur": "alyans",
+            "ayar": 22,
+            "gram": 5,
+            "img": "kuyumcu-7-alyans-480.webp"
+          }
+        ]
+      },
+      "id": "btp9jw",
+      "path": "kuyumcu-set-secici",
+      "local": "body",
+      "index": 17
+    },
+    {
+      "name": "Pırlanta 4C Rehberi — karat, renk, berraklık, kesim + taş yorumlayıcı",
+      "description": "Dört kartlı 4C rehberi: Karat (SVG boy karşılaştırması, ct → yaklaşık çap mm), Renk (D→M renk şeridi ve gruplar), Berraklık (FL…I3 ölçeği), Kesim (ışık geri dönüş çubukları); altta «taşımı yorumla» aracı: karat · renk · berraklık · kesim seçilince yaklaşık çap, 0–100 puan, sınıf ve öneri. Varsayılan seçimin yorumu sunucuda basılır (JS'siz okunur). Dış API yok.",
+      "version": "1.0.0",
+      "icon": "diamond",
+      "category": "body",
+      "tags": [
+        "kuyumcu",
+        "pırlanta",
+        "4C",
+        "rehber",
+        "hesaplayıcı"
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing (ölçekler ve metinler)"
+      },
+      "desing": {
+        "ust": {
+          "tr": "Pırlanta rehberi",
+          "en": "Diamond guide",
+          "ar": "دليل الألماس"
+        },
+        "baslik": {
+          "tr": "Pırlantada 4C: neye bakmalı?",
+          "en": "The 4Cs of diamonds: what to look for",
+          "ar": "معايير الألماس الأربعة: ماذا تراقب؟"
+        },
+        "metin": {
+          "tr": "Karat, renk, berraklık ve kesim birlikte değerlendirilir; sertifikada (GIA / IGI / HRD) dördü de yazar.",
+          "en": "Carat, colour, clarity and cut are judged together; the certificate (GIA / IGI / HRD) lists all four.",
+          "ar": "يُقيَّم القيراط واللون والنقاء والقطع معًا؛ وتذكرها الشهادة (GIA / IGI / HRD) جميعًا."
+        },
+        "kartlar": {
+          "karat": {
+            "baslik": {
+              "tr": "Karat",
+              "en": "Carat",
+              "ar": "القيراط"
+            },
+            "metin": {
+              "tr": "Ağırlıktır: 1 ct = 0,2 g. Boy, karatın küp köküyle büyür.",
+              "en": "Weight: 1 ct = 0.2 g. Size grows with the cube root of carat.",
+              "ar": "الوزن: 1 قيراط = 0.2 غ. يكبر الحجم مع الجذر التكعيبي للقيراط."
+            }
+          },
+          "renk": {
+            "baslik": {
+              "tr": "Renk",
+              "en": "Colour",
+              "ar": "اللون"
+            },
+            "metin": {
+              "tr": "D renksizdir; M'ye doğru sarımsılık artar.",
+              "en": "D is colourless; yellowish tint grows towards M.",
+              "ar": "D عديم اللون؛ ويزداد الاصفرار نحو M."
+            }
+          },
+          "berraklik": {
+            "baslik": {
+              "tr": "Berraklık",
+              "en": "Clarity",
+              "ar": "النقاء"
+            },
+            "metin": {
+              "tr": "İç ve dış kusurların 10× lupla görünürlüğü.",
+              "en": "Visibility of inclusions and blemishes at 10×.",
+              "ar": "مدى ظهور الشوائب الداخلية والخارجية بتكبير 10×."
+            }
+          },
+          "kesim": {
+            "baslik": {
+              "tr": "Kesim",
+              "en": "Cut",
+              "ar": "القطع"
+            },
+            "metin": {
+              "tr": "Parlaklığı en çok belirleyen ölçü.",
+              "en": "The factor that most decides sparkle.",
+              "ar": "العامل الأهم في تحديد اللمعان."
+            }
+          }
+        },
+        "renkGrup": [
+          {
+            "harf": "D–F",
+            "ad": {
+              "tr": "renksiz",
+              "en": "colourless",
+              "ar": "عديم اللون"
+            }
+          },
+          {
+            "harf": "G–J",
+            "ad": {
+              "tr": "renksize yakın",
+              "en": "near colourless",
+              "ar": "شبه عديم اللون"
+            }
+          },
+          {
+            "harf": "K–M",
+            "ad": {
+              "tr": "hafif sarımsı",
+              "en": "faint yellow",
+              "ar": "اصفرار خفيف"
+            }
+          }
+        ],
+        "berraklik": [
+          {
+            "kod": "FL",
+            "puan": 6,
+            "metin": {
+              "tr": "Kusursuz: 10× büyütmede iç ve dış kusur yok",
+              "en": "Flawless: no inclusions or blemishes at 10×",
+              "ar": "خالٍ من العيوب: لا شوائب عند تكبير 10×"
+            }
+          },
+          {
+            "kod": "IF",
+            "puan": 6,
+            "metin": {
+              "tr": "İçi kusursuz: yalnız yüzeyde çok küçük iz",
+              "en": "Internally flawless: only tiny surface marks",
+              "ar": "خالٍ داخليًا: علامات سطحية دقيقة فقط"
+            }
+          },
+          {
+            "kod": "VVS1",
+            "puan": 5,
+            "metin": {
+              "tr": "Çok çok küçük kusur; uzman lupla zor görür",
+              "en": "Very, very slight; hard to see even for an expert at 10×",
+              "ar": "شوائب ضئيلة جدًا يصعب رؤيتها حتى للخبير"
+            }
+          },
+          {
+            "kod": "VVS2",
+            "puan": 5,
+            "metin": {
+              "tr": "Çok çok küçük kusur",
+              "en": "Very, very slight inclusions",
+              "ar": "شوائب ضئيلة جدًا"
+            }
+          },
+          {
+            "kod": "VS1",
+            "puan": 4,
+            "metin": {
+              "tr": "Çok küçük kusur; lupla görülür, gözle görülmez",
+              "en": "Very slight; visible at 10×, not to the eye",
+              "ar": "شوائب طفيفة جدًا ترى بالعدسة لا بالعين"
+            }
+          },
+          {
+            "kod": "VS2",
+            "puan": 4,
+            "metin": {
+              "tr": "Çok küçük kusur",
+              "en": "Very slight inclusions",
+              "ar": "شوائب طفيفة جدًا"
+            }
+          },
+          {
+            "kod": "SI1",
+            "puan": 3,
+            "metin": {
+              "tr": "Küçük kusur; gözle çoğu zaman görülmez",
+              "en": "Slight; usually not visible to the eye",
+              "ar": "شوائب طفيفة لا ترى غالبًا بالعين"
+            }
+          },
+          {
+            "kod": "SI2",
+            "puan": 2,
+            "metin": {
+              "tr": "Küçük kusur; bazen gözle seçilir",
+              "en": "Slight; sometimes visible to the eye",
+              "ar": "شوائب طفيفة ترى أحيانًا بالعين"
+            }
+          },
+          {
+            "kod": "I1",
+            "puan": 1,
+            "metin": {
+              "tr": "Belirgin kusur; gözle görülebilir",
+              "en": "Included; may be visible to the eye",
+              "ar": "شوائب واضحة قد ترى بالعين"
+            }
+          },
+          {
+            "kod": "I2",
+            "puan": 0,
+            "metin": {
+              "tr": "Belirgin kusur",
+              "en": "Included",
+              "ar": "شوائب واضحة"
+            }
+          },
+          {
+            "kod": "I3",
+            "puan": 0,
+            "metin": {
+              "tr": "Belirgin kusur, parlaklığı düşürür",
+              "en": "Included; reduces brilliance",
+              "ar": "شوائب واضحة تقلل اللمعان"
+            }
+          }
+        ],
+        "kesim": [
+          {
+            "kod": "excellent",
+            "puan": 4,
+            "ad": {
+              "tr": "Mükemmel",
+              "en": "Excellent",
+              "ar": "ممتاز"
+            },
+            "metin": {
+              "tr": "Işığı en iyi geri yansıtır; en çok parlayan kesim",
+              "en": "Best light return; the most brilliant cut",
+              "ar": "أفضل انعكاس للضوء وأكثر القطع لمعانًا"
+            }
+          },
+          {
+            "kod": "very-good",
+            "puan": 3,
+            "ad": {
+              "tr": "Çok iyi",
+              "en": "Very good",
+              "ar": "جيد جدًا"
+            },
+            "metin": {
+              "tr": "Mükemmele yakın parlaklık, daha uygun fiyat",
+              "en": "Near-excellent sparkle at a better price",
+              "ar": "لمعان قريب من الممتاز بسعر أنسب"
+            }
+          },
+          {
+            "kod": "good",
+            "puan": 2,
+            "ad": {
+              "tr": "İyi",
+              "en": "Good",
+              "ar": "جيد"
+            },
+            "metin": {
+              "tr": "Işığın bir kısmı yandan kaçar",
+              "en": "Some light escapes from the sides",
+              "ar": "يتسرب جزء من الضوء من الجوانب"
+            }
+          },
+          {
+            "kod": "fair",
+            "puan": 1,
+            "ad": {
+              "tr": "Orta",
+              "en": "Fair",
+              "ar": "مقبول"
+            },
+            "metin": {
+              "tr": "Belirgin ışık kaybı",
+              "en": "Noticeable light loss",
+              "ar": "فقدان واضح للضوء"
+            }
+          },
+          {
+            "kod": "poor",
+            "puan": 0,
+            "ad": {
+              "tr": "Zayıf",
+              "en": "Poor",
+              "ar": "ضعيف"
+            },
+            "metin": {
+              "tr": "Taş donuk görünür",
+              "en": "The stone looks dull",
+              "ar": "يبدو الحجر باهتًا"
+            }
+          }
+        ],
+        "arac": {
+          "baslik": {
+            "tr": "Taşımı yorumla",
+            "en": "Read my stone",
+            "ar": "قيّم حجري"
+          },
+          "metin": {
+            "tr": "Sertifikadaki dört değeri seçin; yaklaşık boyut, puan ve öneri anında hesaplanır.",
+            "en": "Pick the four values on the certificate; approximate size, score and advice are calculated instantly.",
+            "ar": "اختر القيم الأربع في الشهادة؛ يُحسب الحجم التقريبي والتقييم والنصيحة فورًا."
+          },
+          "karat": {
+            "tr": "Karat (ct)",
+            "en": "Carat (ct)",
+            "ar": "القيراط (ct)"
+          },
+          "renk": {
+            "tr": "Renk",
+            "en": "Colour",
+            "ar": "اللون"
+          },
+          "berraklik": {
+            "tr": "Berraklık",
+            "en": "Clarity",
+            "ar": "النقاء"
+          },
+          "kesim": {
+            "tr": "Kesim",
+            "en": "Cut",
+            "ar": "القطع"
+          },
+          "capFmt": {
+            "tr": "{ct} ct yuvarlak taş ≈ {mm} mm çap",
+            "en": "{ct} ct round stone ≈ {mm} mm across",
+            "ar": "حجر دائري {ct} قيراط ≈ قطر {mm} مم"
+          }
+        },
+        "siniflar": {
+          "ust": {
+            "tr": "Üst sınıf",
+            "en": "Top grade",
+            "ar": "درجة عليا"
+          },
+          "cokIyi": {
+            "tr": "Çok iyi",
+            "en": "Very good",
+            "ar": "جيد جدًا"
+          },
+          "dengeli": {
+            "tr": "Dengeli",
+            "en": "Balanced",
+            "ar": "متوازن"
+          },
+          "ekonomik": {
+            "tr": "Ekonomik",
+            "en": "Budget",
+            "ar": "اقتصادي"
+          }
+        },
+        "oneri": {
+          "kesim": {
+            "tr": "Parlaklığı en çok kesim belirler: bütçe aynıysa karattan biraz kısıp kesimi yükseltin.",
+            "en": "Cut drives sparkle most: on the same budget, trade a little carat for a better cut.",
+            "ar": "القطع هو الأهم للمعان: بنفس الميزانية قلّل القيراط قليلًا وارفع جودة القطع."
+          },
+          "renk": {
+            "tr": "Bu renk ve berraklık gözle ayırt edilmez; G–H renk ve VS2 ile aynı görüntüyü daha uygun bütçeye alabilirsiniz.",
+            "en": "This colour and clarity are indistinguishable to the eye; G–H and VS2 give the same look for less.",
+            "ar": "لا تميز العين هذا اللون والنقاء؛ يعطي G–H وVS2 المظهر نفسه بتكلفة أقل."
+          },
+          "berraklik": {
+            "tr": "Tektaşta en az SI1 berraklık seçin; I sınıfı kusurlar gözle görülebilir.",
+            "en": "Choose at least SI1 for a solitaire; I-grade inclusions can be visible.",
+            "ar": "اختر نقاء SI1 على الأقل للسوليتير؛ قد ترى شوائب الدرجة I."
+          },
+          "dengeli": {
+            "tr": "Dengeli bir seçim; sertifikada bu değerleri teyit edin.",
+            "en": "A balanced choice; confirm these values on the certificate.",
+            "ar": "اختيار متوازن؛ تحقق من هذه القيم في الشهادة."
+          }
+        },
+        "varsayilan": {
+          "karat": 0.5,
+          "renk": "G",
+          "berraklik": "VS2",
+          "kesim": "excellent"
+        },
+        "not": {
+          "tr": "Puan ve öneri bilgilendirme amaçlıdır; taşın değeri sertifika ve mağazadaki incelemeyle belirlenir.",
+          "en": "Score and advice are for guidance only; a stone's value is set by its certificate and an in-store inspection.",
+          "ar": "التقييم والنصيحة للإرشاد فقط؛ تتحدد قيمة الحجر بالشهادة والفحص في المتجر."
+        }
+      },
+      "id": "s2l2bl",
+      "path": "kuyumcu-pirlanta-4c",
+      "local": "body",
+      "data": [],
+      "index": 18
+    },
+    {
+      "name": "Yüzük Ölçüsü Rehberi",
+      "description": "Evde yüzük ölçüsü alma rehberi: adım adım yöntem (şerit/ip ile parmak çevresi ya da mevcut yüzüğün iç çapı), mm → numara hesaplayıcı (istemci tarafı, JS kapalıyken tablo yeterli) ve çevre / çap / numara tablosu. Numara, iç çevreden desing.numaraFark (varsayılan 40) çıkarılarak hesaplanır; çap = çevre / π. Tablo aralığı desing.minCevre…maxCevre. Kesin ölçü için mağaza notu her zaman görünür.",
+      "version": "1.0.0",
+      "icon": "straighten",
+      "category": "page-text",
+      "tags": [
+        "kuyumcu",
+        "yüzük",
+        "ölçü",
+        "rehber",
+        "hesaplayıcı"
+      ],
+      "desing": {
+        "max": "1100px",
+        "numaraFark": 40,
+        "minCevre": 44,
+        "maxCevre": 70,
+        "title": {
+          "tr": "Yüzük ölçünüzü evde bulun",
+          "en": "Find your ring size at home",
+          "ar": "اعرف مقاس خاتمك في المنزل"
+        },
+        "description": {
+          "tr": "Evde birkaç dakikada yaklaşık ölçünüzü bulabilirsiniz. Alyans ve tektaş gibi özel siparişlerde kesin ölçüyü mağazada almanızı öneririz.",
+          "en": "You can find your approximate size at home in a few minutes. For wedding bands and custom orders we recommend a final measurement in store.",
+          "ar": "يمكنك معرفة مقاسك التقريبي في المنزل خلال دقائق. للدبل والطلبات الخاصة ننصح بأخذ المقاس النهائي في المتجر."
+        },
+        "stepsTitle": {
+          "tr": "Adım adım",
+          "en": "Step by step",
+          "ar": "خطوة بخطوة"
+        },
+        "steps": [
+          {
+            "tr": "İnce bir kâğıt şerit ya da esnemeyen bir ipi, yüzüğü takacağınız parmağın en kalın yerine (boğum) sarın.",
+            "en": "Wrap a thin paper strip or non-stretch string around the widest part (knuckle) of the finger.",
+            "ar": "لفّ شريطًا ورقيًا رفيعًا أو خيطًا غير مطاطي حول أعرض جزء من الإصبع (المفصل)."
+          },
+          {
+            "tr": "Uçların birleştiği noktayı kalemle işaretleyin; şerit ne sıkmalı ne de bol olmalı.",
+            "en": "Mark where the ends meet; the strip should be neither tight nor loose.",
+            "ar": "علّم نقطة التقاء الطرفين؛ يجب ألا يكون الشريط ضيقًا أو واسعًا."
+          },
+          {
+            "tr": "Şeridi açıp cetvelle milimetre cinsinden ölçün: bu sayı parmak çevrenizdir.",
+            "en": "Unroll it and measure in millimetres with a ruler: this is your finger circumference.",
+            "ar": "افرد الشريط وقِسه بالمليمتر بالمسطرة: هذا هو محيط إصبعك."
+          },
+          {
+            "tr": "Mevcut bir yüzüğünüz varsa iç çapını (iç kenardan iç kenara) ölçüp aşağıdaki hesaplayıcıda «çap» seçeneğini kullanabilirsiniz.",
+            "en": "If you have a ring that fits, measure its inner diameter (inside edge to inside edge) and use the “diameter” option below.",
+            "ar": "إن كان لديك خاتم مناسب فقِس قطره الداخلي واستخدم خيار «القطر» في الحاسبة أدناه."
+          },
+          {
+            "tr": "Parmaklar gün içinde ve sıcakta şişebilir; ölçüyü akşamüstü, oda sıcaklığında almak daha doğru sonuç verir.",
+            "en": "Fingers swell during the day and in heat; measuring late afternoon at room temperature is more accurate.",
+            "ar": "تنتفخ الأصابع خلال اليوم وفي الحر؛ القياس عصرًا في حرارة الغرفة أدق."
+          }
+        ],
+        "calcTitle": {
+          "tr": "Ölçüden numaraya",
+          "en": "From measurement to size",
+          "ar": "من القياس إلى المقاس"
+        },
+        "modeLabel": {
+          "tr": "Ne ölçtünüz?",
+          "en": "What did you measure?",
+          "ar": "ماذا قست؟"
+        },
+        "modeCevre": {
+          "tr": "Parmak çevresi",
+          "en": "Finger circumference",
+          "ar": "محيط الإصبع"
+        },
+        "modeCap": {
+          "tr": "Yüzüğün iç çapı",
+          "en": "Ring inner diameter",
+          "ar": "القطر الداخلي للخاتم"
+        },
+        "valueLabel": {
+          "tr": "Ölçü (mm)",
+          "en": "Measurement (mm)",
+          "ar": "القياس (مم)"
+        },
+        "calcButton": {
+          "tr": "Numarayı hesapla",
+          "en": "Calculate size",
+          "ar": "احسب المقاس"
+        },
+        "resultFmt": {
+          "tr": "Yaklaşık numaranız: {n} (çevre {c} mm, çap {d} mm)",
+          "en": "Your approximate size: {n} (circumference {c} mm, diameter {d} mm)",
+          "ar": "مقاسك التقريبي: {n} (المحيط {c} مم، القطر {d} مم)"
+        },
+        "rangeText": {
+          "tr": "Bu ölçü tablo aralığının dışında; lütfen tekrar ölçün ya da mağazaya danışın.",
+          "en": "This measurement is outside the table range; please re-measure or ask in store.",
+          "ar": "هذا القياس خارج نطاق الجدول؛ يُرجى إعادة القياس أو الاستفسار في المتجر."
+        },
+        "tableTitle": {
+          "tr": "Ölçü tablosu",
+          "en": "Size chart",
+          "ar": "جدول المقاسات"
+        },
+        "colNumara": {
+          "tr": "Numara",
+          "en": "Size (TR)",
+          "ar": "المقاس"
+        },
+        "colCevre": {
+          "tr": "İç çevre (mm)",
+          "en": "Inner circumference (mm)",
+          "ar": "المحيط الداخلي (مم)"
+        },
+        "colCap": {
+          "tr": "İç çap (mm)",
+          "en": "Inner diameter (mm)",
+          "ar": "القطر الداخلي (مم)"
+        },
+        "note": {
+          "tr": "Alyans ve tektaşta kesin ölçüyü Şehitkamil mağazamızda ölçü halkasıyla alıyoruz; ölçü ayarı aynı gün.",
+          "en": "For wedding bands and solitaires we take the final size with ring gauges at our Sehitkamil store; resizing is same-day.",
+          "ar": "نأخذ المقاس النهائي للدبل والسوليتير بحلقات القياس في متجرنا في شهيد كامل؛ والتعديل في اليوم نفسه."
+        }
+      },
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing (adımlar, tablo aralığı, numaraFark)"
+      },
+      "id": "2ognh1",
+      "path": "yuzuk-olcu-rehberi",
+      "local": "body",
+      "data": [],
+      "index": 19
+    },
+    {
+      "name": "Randevu Hizmet Sepeti — çoklu hizmet seçimi, canlı süre ve fiyat toplamı",
+      "description": "Üstte hizmet karoları çoklu seçilir (ikon, ad, açıklama, süre · fiyat, + / ✓ rozeti). Altında kasa fişi bandı: seçilenler listesi, adet, canlı toplam süre ve toplam tutar (sayfa dilinde), yanında tarih, saat, ad, telefon ve gönder. Gönderimde seçilen hizmetler tek satırda, toplam ayrı satırda; .ics takvim süresi toplam süre. Seçim yoksa gönderim uyarır. JS yokken karolar işaretlenir, toplam fişi gizli. Tüm randevu-* modülleri tek hizmet (radyo/açılır liste) seçtirir; bu modül sepet mantığıyla birden çok hizmeti checkbox ile toplar ve toplam süre/tutarı canlı hesaplar (sepet parçası). randevu-yan-ozet'in yapışkan özet kartı yerine karo menü + kesik kenarlı kasa fişi bandı iskeleti. Sunucusuz gönderim (formAction JSON POST › WhatsApp › .ics › mailto), kapalı gün denetimi, KVKK onayı. Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Gönderim yolu yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "shopping_bag",
+      "category": "randevu",
+      "subCategory": "service-basket",
+      "tags": [
+        "randevu",
+        "basket",
+        "multi-select",
+        "total",
+        "salon",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": {
+          "tr": "Randevu",
+          "en": "Appointment",
+          "ar": "موعد"
+        },
+        "baslik": {
+          "tr": "Mağazada size ayrılmış masa",
+          "en": "A table reserved for you in store",
+          "ar": "طاولة محجوزة لك في المتجر"
+        },
+        "metin": {
+          "tr": "Bir ya da birkaç hizmet seçin, günü ve saati belirleyin; talep WhatsApp'ta hazır açılır, mağaza onaylar. Form demodur, veri saklanmaz.",
+          "en": "Choose one or more services, pick a day and time; the request opens ready in WhatsApp and the store confirms. The form is a demo and stores no data.",
+          "ar": "اختر خدمة أو أكثر وحدد اليوم والساعة؛ يُفتح الطلب جاهزًا في واتساب ويؤكده المتجر. النموذج تجريبي ولا يحفظ أي بيانات."
+        },
+        "bg": "var(--mx-site-bg, #ffffff)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 68%, var(--mx-site-bg, #ffffff))",
+        "kartBg": "var(--mx-site-surface, #f6f7f9)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "sepetBos": {
+          "tr": "Henüz hizmet seçmediniz.",
+          "en": "No service selected yet.",
+          "ar": "لم تختر أي خدمة بعد."
+        },
+        "toplamAd": {
+          "tr": "Toplam",
+          "en": "Total",
+          "ar": "المجموع"
+        },
+        "sureAd": {
+          "tr": "Toplam süre",
+          "en": "Total time",
+          "ar": "المدة الإجمالية"
+        },
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
+        "color": "var(--mx-site-text, #111318)",
+        "phone": "+90 555 000 00 00",
+        "whatsapp": "905550000000",
+        "email": "info@cevdetmucevherat.example",
+        "submit": "whatsapp",
+        "location": {
+          "tr": "Şehitkamil, Gaziantep (demo adres)",
+          "en": "Sehitkamil, Gaziantep (demo address)",
+          "ar": "شهيد كامل، غازي عنتاب (عنوان تجريبي)"
+        },
+        "leadDays": 0,
+        "maxDays": 30,
+        "hours": {
+          "days": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "start": "09:30",
+          "end": "19:30",
+          "slot": 30
+        },
+        "closed": [
+          "2026-12-31",
+          "2027-01-01"
+        ],
+        "kvkk": {
+          "text": {
+            "tr": "Kişisel verilerimin yalnız bu randevu talebi için işlenmesine ilişkin aydınlatma metnini okudum.",
+            "en": "I have read the privacy notice on processing my personal data only for this appointment request.",
+            "ar": "قرأت إشعار الخصوصية بشأن معالجة بياناتي الشخصية لطلب هذا الموعد فقط."
+          },
+          "href": "kisiselveriler"
+        },
+        "successText": {
+          "tr": "Talebiniz hazırlandı; randevu mağazanın onayıyla kesinleşir. (Demo)",
+          "en": "Your request is ready; the appointment is confirmed once the store approves it. (Demo)",
+          "ar": "طلبك جاهز؛ ويصبح الموعد مؤكدًا بعد موافقة المتجر. (تجريبي)"
+        },
+        "konu": {
+          "tr": "Randevu talebi",
+          "en": "Appointment request",
+          "ar": "طلب موعد"
+        }
+      },
+      "data": [
+        {
+          "ad": {
+            "tr": "Düğün / nişan seti hazırlama",
+            "en": "Wedding / engagement set",
+            "ar": "تجهيز طقم الزفاف / الخطوبة"
+          },
+          "sure": 45,
+          "ikon": "redeem",
+          "metin": {
+            "tr": "Bütçe ve grama göre set önerisi; parçalar tartılıp yazılı verilir.",
+            "en": "A set proposal by budget and weight; pieces are weighed and listed in writing.",
+            "ar": "اقتراح طقم حسب الميزانية والوزن؛ تُوزن القطع وتُكتب."
+          }
+        },
+        {
+          "ad": {
+            "tr": "Pırlanta danışmanlığı (4C)",
+            "en": "Diamond consultation (4C)",
+            "ar": "استشارة الألماس (4C)"
+          },
+          "sure": 30,
+          "ikon": "diamond",
+          "metin": {
+            "tr": "Sertifikalı taşlar lupla birlikte incelenir.",
+            "en": "Certified stones are examined together under a loupe.",
+            "ar": "تُفحص الأحجار المعتمدة معًا بالعدسة."
+          }
+        },
+        {
+          "ad": {
+            "tr": "Yüzük ölçü ayarı",
+            "en": "Ring resizing",
+            "ar": "تعديل مقاس الخاتم"
+          },
+          "sure": 20,
+          "fiyat": 250,
+          "ikon": "straighten",
+          "metin": {
+            "tr": "Ölçü halkasıyla ölçüm, aynı gün teslim.",
+            "en": "Measured with gauges, same-day delivery.",
+            "ar": "قياس بالحلقات وتسليم في اليوم نفسه."
+          }
+        },
+        {
+          "ad": {
+            "tr": "Bozdurma ve takas",
+            "en": "Exchange and trade-in",
+            "ar": "الصرف والاستبدال"
+          },
+          "sure": 15,
+          "ikon": "currency_exchange",
+          "metin": {
+            "tr": "Ayar testi ve hassas tartıyla, günün fiyatından.",
+            "en": "With karat testing and precise weighing, at the day's rate.",
+            "ar": "باختبار العيار والوزن الدقيق وبسعر اليوم."
+          }
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing",
+        "alanlar": {
+          "ad": "hizmet adı (dil sözlüğü, zorunlu) — eski `services[].name`",
+          "sure": "dakika — eski `duration`",
+          "fiyat": "sayı (sayfa diliyle biçimlenir) — eski `price`",
+          "ikon": "Material Symbols adı",
+          "metin": "kısa açıklama (dil sözlüğü)",
+          "img": "görsel (destekleyen yerleşimde)"
+        }
+      },
+      "id": "lh3g5w",
+      "path": "randevu-hizmet-sepeti",
+      "local": "body",
+      "index": 20
+    },
+    {
+      "name": "İletişim Harita Perdesi — tıklayınca yüklenen harita (gizlilik perdesi) + kanal satırları",
+      "description": "Sağda bulanık sokak deseni ve sallanan iğneyle «harita perdesi»: adres alt şeritte yazılı; yuvarlak harita düğmesine basılınca Google Maps gömmesi (desing haritaGomme / mapEmbed, yoksa adresten embed) o anda kurulur, perde kalkar. Öncesinde üçüncü taraf isteği yok. Altında yol tarifi bağlantısı; solda başlık ve öteki kanallar çizgili satırlarda. iletisim-harita-ust / -yan / form-harita haritayı (ya da yer tutucuyu) sayfa açılır açılmaz basar; bu modül haritayı RIZA İLE yükler: iframe JS'le yalnız tıklamada kurulur (haritaPerde), JS yoksa düğme gizli kalır ve yalnız dış bağlantı çalışır. Kanallar desing'den (adres · telefon · WhatsApp · e-posta · saat) + data satırları; etiketler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Kanal yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "map",
+      "category": "contact",
+      "subCategory": "map-consent",
+      "tags": [
+        "contact",
+        "map",
+        "privacy",
+        "consent",
+        "interactive",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": {
+          "tr": "İletişim",
+          "en": "Contact",
+          "ar": "اتصل بنا"
+        },
+        "baslik": {
+          "tr": "Şehitkamil'deki mağazamız",
+          "en": "Our store in Sehitkamil",
+          "ar": "متجرنا في شهيد كامل"
+        },
+        "metin": {
+          "tr": "Harita yalnız düğmeye bastığınızda yüklenir (öncesinde üçüncü taraf isteği yok). Adres semt düzeyindedir; telefon ve WhatsApp demo numaradır.",
+          "en": "The map loads only when you press the button (no third-party request before that). The address is district-level; phone and WhatsApp are demo numbers.",
+          "ar": "تُحمَّل الخريطة فقط عند الضغط على الزر (لا طلبات لطرف ثالث قبل ذلك). العنوان على مستوى الحي؛ والهاتف وواتساب أرقام تجريبية."
+        },
+        "adres": {
+          "tr": "Şehitkamil, Gaziantep (demo adres)",
+          "en": "Sehitkamil, Gaziantep (demo address)",
+          "ar": "شهيد كامل، غازي عنتاب (عنوان تجريبي)"
+        },
+        "telefon": "+90 555 000 00 00",
+        "eposta": "info@cevdetmucevherat.example",
+        "whatsapp": "+90 555 000 00 00",
+        "saat": {
+          "tr": "Pazartesi–Cumartesi 09:30 – 19:30",
+          "en": "Monday–Saturday 09:30 – 19:30",
+          "ar": "الاثنين–السبت 09:30 – 19:30"
+        },
+        "haritaUrl": "https://www.google.com/maps/search/?api=1&query=%C5%9Eehitkamil%2C%20Gaziantep",
+        "haritaGomme": "https://www.google.com/maps?q=%C5%9Eehitkamil%2C%20Gaziantep&output=embed",
+        "waMesaj": {
+          "tr": "Merhaba Cevdet Mücevherat, mağazanıza gelmek istiyorum.",
+          "en": "Hello Cevdet Mücevherat, I would like to visit your store.",
+          "ar": "مرحبًا Cevdet Mücevherat، أود زيارة متجركم."
+        },
+        "bg": "var(--mx-site-surface, #f6f7f9)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 70%, var(--mx-site-surface, #f6f7f9))",
+        "kartBg": "var(--mx-site-bg, #ffffff)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "color": "var(--mx-site-text, #111318)"
+      },
+      "data": [],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing",
+        "alanlar": {
+          "ikon": "Material Symbols adı (kanal türü ikondan da anlaşılır: mail · call · location_on · schedule)",
+          "deger": "dil sözlüğü (görünen değer, zorunlu; eski `text`)",
+          "url": "bağlantı (boşsa e-posta/telefon/haritadan türetilir)",
+          "baslik": "dil sözlüğü (kanal etiketi)"
+        }
+      },
+      "id": "xll01u",
+      "path": "iletisim-harita-perde",
+      "local": "body",
+      "index": 21
+    },
+    {
+      "name": "Kuyumcu Vitrin Galerisi — asimetrik vitrin camı ızgarası + yerel büyütücü",
+      "description": "İlk kare 2×2 büyük, diğerleri kare olan asimetrik ızgara; her karede ayar damgası çipi ve alt yazı, üzerine gelince altın ince çerçeve. Kareye tıklanınca yerel <dialog> büyütücü (önceki/sonraki, Esc, ok tuşları, RTL'de ters); JS yokken kare tam boy görselin bağlantısıdır. Büyük görsel yalnız açılınca yüklenir. Galeri-* şablonlarının D17 kotası dolduğu için kuyumcu-7 ile açıldı.",
+      "version": "1.0.0",
+      "icon": "photo_library",
+      "category": "body",
+      "tags": [
+        "kuyumcu",
+        "galeri",
+        "lightbox",
+        "vitrin"
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "data (görsel dizisi)"
+      },
+      "desing": {
+        "ust": {
+          "tr": "Galeri",
+          "en": "Gallery",
+          "ar": "المعرض"
+        },
+        "baslik": {
+          "tr": "Vitrinden kareler",
+          "en": "Frames from the display",
+          "ar": "لقطات من الواجهة"
+        },
+        "metin": {
+          "tr": "Mağaza ve ürün görselleri yerel üretimdir, temsilîdir. Büyütmek için kareye dokunun.",
+          "en": "Store and product images are locally generated and representative. Tap a frame to enlarge.",
+          "ar": "صور المتجر والمنتجات مولّدة محليًا وتمثيلية. المس الصورة لتكبيرها."
+        },
+        "kapatAd": {
+          "tr": "Kapat",
+          "en": "Close",
+          "ar": "إغلاق"
+        },
+        "oncekiAd": {
+          "tr": "Önceki",
+          "en": "Previous",
+          "ar": "السابق"
+        },
+        "sonrakiAd": {
+          "tr": "Sonraki",
+          "en": "Next",
+          "ar": "التالي"
+        },
+        "buyutAd": {
+          "tr": "Büyüt",
+          "en": "Enlarge",
+          "ar": "تكبير"
+        }
+      },
+      "data": [
+        {
+          "img": "kuyumcu-7-hero.webp",
+          "imgKucuk": "kuyumcu-7-hero-960.webp",
+          "w": 1600,
+          "h": 900,
+          "ad": {
+            "tr": "Şehitkamil mağazası: vitrin tezgâhı",
+            "en": "The Sehitkamil store: display counter",
+            "ar": "متجر شهيد كامل: طاولة العرض"
+          },
+          "damga": ""
+        },
+        {
+          "img": "kuyumcu-7-burma-22.webp",
+          "imgKucuk": "kuyumcu-7-burma-22-480.webp",
+          "w": 1024,
+          "h": 1024,
+          "ad": {
+            "tr": "Antep burması",
+            "en": "Antep twist",
+            "ar": "المبروم العنتابي"
+          },
+          "damga": "22K"
+        },
+        {
+          "img": "kuyumcu-7-tektas.webp",
+          "imgKucuk": "kuyumcu-7-tektas-480.webp",
+          "w": 1024,
+          "h": 1024,
+          "ad": {
+            "tr": "Tektaş 0,30 ct",
+            "en": "Solitaire 0.30 ct",
+            "ar": "سوليتير 0.30 قيراط"
+          },
+          "damga": "14K"
+        },
+        {
+          "img": "kuyumcu-7-hasir-22.webp",
+          "imgKucuk": "kuyumcu-7-hasir-22-480.webp",
+          "w": 1024,
+          "h": 1024,
+          "ad": {
+            "tr": "Hasır bilezik",
+            "en": "Woven bangle",
+            "ar": "سوار مضفور"
+          },
+          "damga": "22K"
+        },
+        {
+          "img": "kuyumcu-7-ceyrek.webp",
+          "imgKucuk": "kuyumcu-7-ceyrek-480.webp",
+          "w": 1024,
+          "h": 1024,
+          "ad": {
+            "tr": "Çeyrek altın",
+            "en": "Quarter coin",
+            "ar": "ربع ليرة"
+          },
+          "damga": "22K"
+        },
+        {
+          "img": "kuyumcu-7-italyan-zincir-14.webp",
+          "imgKucuk": "kuyumcu-7-italyan-zincir-14-480.webp",
+          "w": 1024,
+          "h": 1024,
+          "ad": {
+            "tr": "İtalyan zincir",
+            "en": "Italian chain",
+            "ar": "سلسلة إيطالية"
+          },
+          "damga": "14K"
+        },
+        {
+          "img": "kuyumcu-7-bestas.webp",
+          "imgKucuk": "kuyumcu-7-bestas-480.webp",
+          "w": 1024,
+          "h": 1024,
+          "ad": {
+            "tr": "Beştaş yüzük",
+            "en": "Five-stone ring",
+            "ar": "خاتم خماسي"
+          },
+          "damga": "14K"
+        },
+        {
+          "img": "kuyumcu-7-ata.webp",
+          "imgKucuk": "kuyumcu-7-ata-480.webp",
+          "w": 1024,
+          "h": 1024,
+          "ad": {
+            "tr": "Ata lira",
+            "en": "Ata lira",
+            "ar": "ليرة أتا"
+          },
+          "damga": "22K"
+        },
+        {
+          "img": "kuyumcu-7-alyans.webp",
+          "imgKucuk": "kuyumcu-7-alyans-480.webp",
+          "w": 1024,
+          "h": 1024,
+          "ad": {
+            "tr": "Alyans çifti",
+            "en": "Wedding band pair",
+            "ar": "زوج دبل"
+          },
+          "damga": "14K"
+        },
+        {
+          "img": "kuyumcu-7-gram-altin.webp",
+          "imgKucuk": "kuyumcu-7-gram-altin-480.webp",
+          "w": 1024,
+          "h": 1024,
+          "ad": {
+            "tr": "Gram altın",
+            "en": "Gold bar",
+            "ar": "سبيكة ذهب"
+          },
+          "damga": "24K"
+        }
+      ],
+      "id": "0j6td4",
+      "path": "kuyumcu-vitrin-galeri",
+      "local": "body",
+      "index": 22
+    },
+    {
+      "name": "Sayaç Döner Vitrin — 3B döner tablada mücevher kesimli rakamlar",
+      "description": "Her rakam pırlanta kesimli (SVG) bir vitrin taşı: rakam, etiket, not ve köşede oval ayar damgası; altında ışıklı kaide. JS ile taşlar 3B döner tabla halkasına dizilir, öndeki parlar; önceki/sonraki, damga çipleri ve ok tuşlarıyla tabla kısa yoldan döner. JS yoksa taşlar düz ızgara. sayac-ray yatay kaydırma, sayac-yigin yelpaze, sayac-yaprak-takvim yaprak yığınıdır; bu modül taşları perspective + rotateY ile 3B döner tabla halkasına dizer (kuyumcu vitrini dili: kesim SVG + ayar damgası + kaide iskeleti). Sayılar sayfa diliyle biçimlenir (Intl), metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "diamond",
+      "category": "stats",
+      "subCategory": "turntable",
+      "tags": [
+        "stats",
+        "carousel",
+        "3d",
+        "jewelry",
+        "interactive",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": {
+          "tr": "Kurumsal",
+          "en": "About",
+          "ar": "من نحن"
+        },
+        "baslik": {
+          "tr": "Rakamlarla Cevdet Mücevherat",
+          "en": "Cevdet Mücevherat in figures",
+          "ar": "Cevdet Mücevherat بالأرقام"
+        },
+        "metin": {
+          "tr": "Kurgusal demo rakamlar; gerçek işletme verisi değildir.",
+          "en": "Fictional demo figures; not real business data.",
+          "ar": "أرقام تجريبية افتراضية؛ ليست بيانات حقيقية."
+        },
+        "bg": "var(--mx-site-text, #111318)",
+        "text": "var(--mx-site-bg, #ffffff)",
+        "muted": "color-mix(in srgb, var(--mx-site-bg, #ffffff) 78%, var(--mx-site-text, #111318))",
+        "kartBg": "color-mix(in srgb, var(--mx-site-bg, #ffffff) 7%, transparent)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-bg, #ffffff) 18%, transparent)",
+        "accent": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 55%, var(--mx-site-bg, #ffffff))",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 45%, var(--mx-site-bg, #ffffff))",
+        "accentText": "var(--mx-site-text, #111318)",
+        "vurguBg": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 55%, var(--mx-site-bg, #ffffff))",
+        "vurguText": "var(--mx-site-text, #111318)",
+        "bgcolor": "var(--mx-site-text, #111318)",
+        "color": "var(--mx-site-bg, #ffffff)"
+      },
+      "data": [
+        {
+          "sayi": 38,
+          "sonek": {
+            "tr": " yıl",
+            "en": " yrs",
+            "ar": " عامًا"
+          },
+          "etiket": {
+            "tr": "Şehitkamil'de",
+            "en": "in Sehitkamil",
+            "ar": "في شهيد كامل"
+          },
+          "ikon": "storefront"
+        },
+        {
+          "sayi": 22,
+          "sonek": {
+            "tr": " ayar",
+            "en": "K",
+            "ar": " عيار"
+          },
+          "etiket": {
+            "tr": "Burma damgası",
+            "en": "Twist hallmark",
+            "ar": "دمغة المبروم"
+          },
+          "ikon": "verified"
+        },
+        {
+          "sayi": 1200,
+          "sonek": "+",
+          "etiket": {
+            "tr": "Hazırlanan set",
+            "en": "Sets prepared",
+            "ar": "أطقم مجهزة"
+          },
+          "ikon": "redeem"
+        },
+        {
+          "sayi": 4,
+          "sonek": "C",
+          "etiket": {
+            "tr": "Pırlanta ölçütü",
+            "en": "Diamond criteria",
+            "ar": "معايير الألماس"
+          },
+          "ikon": "diamond"
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "data",
+        "alanlar": {
+          "sayi": "sayı (zorunlu; 1200 · \"4.9\")",
+          "onek": "önek (dil sözlüğü; ör. «%»)",
+          "sonek": "sonek (dil sözlüğü; ör. «+», «/5»)",
+          "etiket": "etiket (dil sözlüğü, zorunlu)",
+          "metin": "kısa not (dil sözlüğü)",
+          "ikon": "Material Symbols adı",
+          "ondalik": "ondalık basamak (yoksa sayıdan)",
+          "max": "oran tavanı (halka/çubuk/dolgu; yoksa % → 100, değilse listedeki en büyük)"
+        }
+      },
+      "id": "lkmjly",
+      "path": "sayac-doner-vitrin",
+      "local": "body",
+      "index": 23
+    },
+    {
+      "name": "Değer Özen Kontrol — kaydırdıkça işaretlenen liste + ilerleme halkası",
+      "description": "Tek sütun, dikey raylı kontrol listesi: her değer ikonlu bir madde; okur kaydırdıkça maddelerin kutusu tek tek işaretlenir, yandaki yapışkan özet kartında halka dolar ve «n / toplam» sayacı artar. JS yoksa / hareket azaltılmışsa tüm maddeler işaretli son hâl. deger-onay-liste sabit, iki sütun tik listesidir; bu modülde işaretler kaydırmayla tek tek atılır ve ilerleme bir halka + sayaçla izlenir (ilerleme anlatısı). Metinler dil sözlüğü, renkler desing + var(--mx-site-*), mantıksal CSS → RTL. Veri yoksa blok basılmaz.",
+      "version": "1.0.0",
+      "icon": "task_alt",
+      "category": "values",
+      "subCategory": "progress-checklist",
+      "tags": [
+        "values",
+        "checklist",
+        "progress",
+        "scroll",
+        "ring",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(56px, 8vw, 104px)",
+        "yuvarlak": "18px",
+        "ust": {
+          "tr": "İlkelerimiz",
+          "en": "Our principles",
+          "ar": "مبادئنا"
+        },
+        "baslik": {
+          "tr": "Tartıda ne görürseniz faturada o",
+          "en": "What you see on the scale is what you pay",
+          "ar": "ما تراه على الميزان هو ما تدفعه"
+        },
+        "metin": {
+          "tr": "Kuyumculukta güven beş alışkanlıkla kurulur.",
+          "en": "Trust in jewellery rests on five habits.",
+          "ar": "الثقة في الصياغة تقوم على خمس عادات."
+        },
+        "bg": "var(--mx-site-surface, #f6f7f9)",
+        "text": "var(--mx-site-text, #111318)",
+        "muted": "color-mix(in srgb, var(--mx-site-text, #111318) 70%, var(--mx-site-surface, #f6f7f9))",
+        "kartBg": "var(--mx-site-bg, #ffffff)",
+        "cizgi": "color-mix(in srgb, var(--mx-site-text, #111318) 12%, transparent)",
+        "accent": "var(--mx-site-primary, #2563eb)",
+        "accentInk": "color-mix(in srgb, var(--mx-site-primary, #2563eb) 70%, var(--mx-site-text, #111318))",
+        "accentText": "var(--mx-site-primary-contrast, #ffffff)",
+        "vurguBg": "var(--mx-site-primary, #2563eb)",
+        "vurguText": "var(--mx-site-primary-contrast, #ffffff)",
+        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "color": "var(--mx-site-text, #111318)"
+      },
+      "data": [
+        {
+          "ikon": "verified",
+          "baslik": {
+            "tr": "Ayar damgası",
+            "en": "Karat hallmark",
+            "ar": "دمغة العيار"
+          },
+          "metin": {
+            "tr": "Her parçada milyem damgası; 22 ayar = 916, 14 ayar = 585.",
+            "en": "A millesimal hallmark on every piece; 22K = 916, 14K = 585.",
+            "ar": "دمغة العيار على كل قطعة؛ 22 = 916 و14 = 585."
+          }
+        },
+        {
+          "ikon": "scale",
+          "baslik": {
+            "tr": "Hassas tartı",
+            "en": "Precise weighing",
+            "ar": "وزن دقيق"
+          },
+          "metin": {
+            "tr": "Gram, müşterinin önünde 0,01 g hassasiyetle tartılır.",
+            "en": "Weight is measured to 0.01 g in front of the customer.",
+            "ar": "يُوزن بدقة 0.01 غ أمام العميل."
+          }
+        },
+        {
+          "ikon": "receipt_long",
+          "baslik": {
+            "tr": "Yazılı fiyat",
+            "en": "Written price",
+            "ar": "سعر مكتوب"
+          },
+          "metin": {
+            "tr": "Has fiyatı, işçilik ve toplam ayrı satırda yazılır.",
+            "en": "Gold price, labour and total on separate lines.",
+            "ar": "سعر الذهب والمصنعية والمجموع في أسطر منفصلة."
+          }
+        },
+        {
+          "ikon": "workspace_premium",
+          "baslik": {
+            "tr": "Sertifikalı taş",
+            "en": "Certified stones",
+            "ar": "أحجار معتمدة"
+          },
+          "metin": {
+            "tr": "Pırlantada GIA / IGI / HRD sertifikası.",
+            "en": "GIA / IGI / HRD certificates for diamonds.",
+            "ar": "شهادات GIA / IGI / HRD للألماس."
+          }
+        },
+        {
+          "ikon": "build",
+          "baslik": {
+            "tr": "Ömür boyu bakım",
+            "en": "Lifetime care",
+            "ar": "عناية مدى الحياة"
+          },
+          "metin": {
+            "tr": "Temizlik, parlatma ve tırnak kontrolü ücretsiz.",
+            "en": "Cleaning, polishing and prong checks are free.",
+            "ar": "التنظيف والتلميع وفحص المخالب مجانًا."
+          }
+        }
+      ],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "data",
+        "alanlar": {
+          "ikon": "Material Symbols adı",
+          "baslik": "dil sözlüğü (zorunlu)",
+          "metin": "dil sözlüğü",
+          "etiket": "dil sözlüğü (küçük üst etiket)",
+          "img": "görsel yolu (destekleyen yerleşimde)",
+          "url": "iç/dış bağlantı (kartın tamamı tıklanır)"
+        }
+      },
+      "id": "iuocfd",
+      "path": "deger-ozen-kontrol",
+      "local": "body",
+      "index": 24
+    },
+    {
+      "name": "Alt Dev Harf — footer'ın dibine oturan kırpık dev site adı",
+      "description": "Üstte logo, büyük punto tanıtım cümlesi ve düğme; ortada çizgiler arasında iri sayfa satırı, ikincil bağlantılar, iletişim ve saatler; en dipte ekran genişliğinde, alt yarısı kırpılmış dev site adı (hover'da yükselir). Marka adı footer'ın zemini olur: ekran boyu, yarısı kesik, soluk vurgu tonunda bir harf duvarı — moda ve vitrin markalarının imza kapanışı; ad süs olarak ekran okuyucudan gizli. Sayfalar site sayfalarından, iletişim desing → site ayarı, sosyal wmSocialBar, dil seçici {{langbar}}. Metinler dil sözlüğü / lang.json; renkler desing + var(--mx-site-*); mantıksal CSS → RTL.",
+      "version": "1.0.0",
+      "icon": "format_size",
+      "category": "footer",
+      "subCategory": "giant-wordmark",
+      "tags": [
+        "footer",
+        "wordmark",
+        "giant-type",
+        "editorial",
+        "rtl",
+        "fabrika"
+      ],
+      "desing": {
+        "max": "1200px",
+        "bosluk": "clamp(48px, 6vw, 80px)",
+        "yuvarlak": "18px",
+        "ust": "",
+        "baslik": "",
+        "metin": "",
+        "hakkinda": {
+          "tr": "Cevdet Mücevherat: Gaziantep Şehitkamil'de 22 ayar bilezik, ziynet, gram altın, alyans ve sertifikalı pırlanta. Demo site: fiyatlar DEMO VERİ, telefon ve WhatsApp demo numaradır; görseller temsilîdir.",
+          "en": "Cevdet Mücevherat: 22K bangles, gold coins, gold bars, wedding bands and certified diamonds in Sehitkamil, Gaziantep. Demo site: prices are DEMO DATA, phone and WhatsApp are demo numbers; images are representative.",
+          "ar": "Cevdet Mücevherat: أساور عيار 22 وليرات وسبائك ودبل وألماس معتمد في شهيد كامل، غازي عنتاب. موقع تجريبي: الأسعار بيانات تجريبية، والهاتف وواتساب أرقام تجريبية؛ الصور تمثيلية."
+        },
+        "tel": "+90 555 000 00 00",
+        "eposta": "info@cevdetmucevherat.example",
+        "adres": {
+          "tr": "Şehitkamil, Gaziantep (demo adres)",
+          "en": "Sehitkamil, Gaziantep (demo address)",
+          "ar": "شهيد كامل، غازي عنتاب (عنوان تجريبي)"
+        },
+        "cta_ad": {
+          "tr": "WhatsApp'tan sor",
+          "en": "Ask on WhatsApp",
+          "ar": "اسأل عبر واتساب"
+        },
+        "cta_url": "https://wa.me/905550000000",
+        "rightsText": "",
+        "bg": "#1A2014",
+        "text": "#F6F5EC",
+        "muted": "#C9CDB8",
+        "kartBg": "#232A1B",
+        "cizgi": "rgba(246, 245, 236, 0.16)",
+        "accent": "#AFC877",
+        "accentInk": "#C9D99A",
+        "accentText": "#10140B",
+        "vurguBg": "#AFC877",
+        "vurguText": "#10140B",
+        "logoH": "44px",
+        "bgcolor": "#1A2014",
+        "color": "#F6F5EC",
+        "hours": [
+          {
+            "days": {
+              "tr": "Pazartesi – Cumartesi",
+              "en": "Monday – Saturday",
+              "ar": "الاثنين – السبت"
+            },
+            "time": "09:30 – 19:30"
+          },
+          {
+            "days": {
+              "tr": "Pazar",
+              "en": "Sunday",
+              "ar": "الأحد"
+            },
+            "time": {
+              "tr": "Kapalı",
+              "en": "Closed",
+              "ar": "مغلق"
+            }
+          }
+        ],
+        "legal": [
+          {
+            "text": {
+              "tr": "KVKK aydınlatma",
+              "en": "Privacy notice (KVKK)",
+              "ar": "إشعار حماية البيانات"
+            },
+            "href": "kisiselveriler"
+          },
+          {
+            "text": {
+              "tr": "Gizlilik",
+              "en": "Privacy policy",
+              "ar": "سياسة الخصوصية"
+            },
+            "href": "gizlilikpolitikasi"
+          },
+          {
+            "text": {
+              "tr": "Yasal uyarı",
+              "en": "Legal notice",
+              "ar": "إشعار قانوني"
+            },
+            "href": "yasaluyari"
+          }
+        ]
+      },
+      "data": [],
+      "veri": {
+        "statik": true,
+        "dinamik": false,
+        "kaynak": "desing",
+        "alanlar": {
+          "hakkinda": "kısa tanıtım (dil sözlüğü; yoksa setting.description)",
+          "tel": "telefon (yoksa setting.phone)",
+          "eposta": "e-posta (yoksa setting.email)",
+          "adres": "adres (dil sözlüğü; yoksa setting.address)",
+          "services": "bağlantı listesi [{ name, href }] (footer-10)",
+          "hours": "çalışma saatleri [{ days, time }]",
+          "legal": "yasal bağlantılar [{ text, href }]",
+          "social": "sosyal hesaplar [{ ad, url }] (yoksa site ayarı)",
+          "rightsText": "telif satırı (yoksa @all-rights@)",
+          "nlTitle": "bülten başlığı (bülten formu yalnız başlık/metin + alıcı e-posta varken)"
+        }
+      },
+      "id": "inpyqt",
+      "path": "alt-harf-dev",
+      "local": "footer",
+      "index": 25
+    }
+  ]
+}

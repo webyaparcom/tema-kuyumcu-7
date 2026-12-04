@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cevdet Mücevherat · TR | EN | AR</title>
+  <meta name="description" content="Cevdet Mücevherat: Gaziantep Şehitkamil'de 22 ayar bilezik, ziynet, gram altın, alyans ve sertifikalı pırlanta; filtreli katalog ve WhatsApp ile fiyat sorma. Demo site. Dil seçin / Choose language: TR, EN, AR." />
+  <link rel="canonical" href="https://kuyumcu-7.webyapar.com/tr/" />
+  <link rel="alternate" hreflang="tr" href="https://kuyumcu-7.webyapar.com/tr/" />
+  <link rel="alternate" hreflang="en" href="https://kuyumcu-7.webyapar.com/en/" />
+  <link rel="alternate" hreflang="ar" href="https://kuyumcu-7.webyapar.com/ar/" />
+  <link rel="alternate" hreflang="x-default" href="https://kuyumcu-7.webyapar.com/tr/" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://kuyumcu-7.webyapar.com/#organization","name":"Cevdet Mücevherat","url":"https://kuyumcu-7.webyapar.com/","logo":"https://kuyumcu-7.webyapar.com/img/logo.png","email":"info@cevdetmucevherat.example","telephone":"+90 555 000 00 00"}</script>
+  <script>
+(function() {
+  var available = ["tr","en","ar"];
+  var fallbackLang = "en";
+  var defaultLang = "tr";
+  var settingDefaultLang = "";
+  if (settingDefaultLang && available.indexOf(settingDefaultLang) !== -1) {
+    location.replace('/' + settingDefaultLang + '/' + (location.search || '') + (location.hash || ''));
+    return;
+  }
+  var browserLangs = [];
+  if (navigator.languages && navigator.languages.length) {
+    navigator.languages.forEach(function(l) {
+      var code = (l.split('-')[0] || '').toLowerCase();
+      if (code && browserLangs.indexOf(code) === -1) browserLangs.push(code);
+    });
+  }
+  if (!browserLangs.length && navigator.language) {
+    browserLangs.push((navigator.language.split('-')[0] || defaultLang).toLowerCase());
+  }
+  var chosen = null;
+  for (var i = 0; i < browserLangs.length; i++) {
+    if (available.indexOf(browserLangs[i]) !== -1) {
+      chosen = browserLangs[i];
+      break;
+    }
+  }
+  if (chosen === null) {
+    chosen = fallbackLang;
+  }
+  var target = '/' + chosen + '/' + (location.search || '') + (location.hash || '');
+  location.replace(target);
+})();
+  </script>
+</head>
+<body>
+  <h1>Cevdet Mücevherat</h1>
+  <noscript><p>Dil seçin: <a href="/tr/">TR</a> | <a href="/en/">EN</a> | <a href="/ar/">AR</a></p></noscript>
+</body>
+</html>
