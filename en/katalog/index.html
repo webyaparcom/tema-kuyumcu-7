@@ -159,7 +159,7 @@
 </script>
   
   <meta name="mx-cerez-simge" content="gizle" />
-<link rel="stylesheet" href="style.css?v=a00e04f5">
+<link rel="stylesheet" href="style.css?v=9012ae35">
 </head>
 
 <body>
@@ -181,14 +181,20 @@
       }
     })();
   </script>
-  <div id="header"><div class="h0000-db" id="db-k8db01" role="region" aria-label="Demo site notice" data-tone="info" style="--db-bg:var(--mx-site-text, #1b1b1b);--db-fg:var(--mx-site-bg, #ffffff)">
-  <span class="material-symbols-outlined h0000-db-icon" aria-hidden="true">info</span>
-  <p class="h0000-db-text">This is a demo site — the content is fictional and no payment is taken</p>
-  <a class="h0000-db-cta" href="https://webyapar.com/temalar" target="_blank" rel="noopener noreferrer">
-    <span>Get this theme</span><span class="mx-visually-hidden"> (opens in a new tab)</span>
-    <span class="material-symbols-outlined mx-flip h0000-db-arrow" aria-hidden="true">arrow_forward</span>
-  </a>
-  
+  <div id="header"><div class="h0000-db" id="db-k8db01" data-tone="info" style="--db-bg:var(--mx-site-text, #1b1b1b);--db-fg:var(--mx-site-bg, #ffffff)" hidden>
+  <div class="h0000-db-kutu" role="dialog" aria-modal="true" aria-labelledby="db-k8db01-b" aria-describedby="db-k8db01-m" aria-label="Demo site notice">
+    <span class="material-symbols-outlined h0000-db-icon" aria-hidden="true">info</span>
+    <p class="h0000-db-baslik" id="db-k8db01-b">Demo site</p>
+    <p class="h0000-db-text" id="db-k8db01-m">This is a demo site — the content is fictional and no payment is taken</p>
+    <div class="h0000-db-eylem">
+      <button type="button" class="h0000-db-ok" data-db-ok>Got it</button>
+      <a class="h0000-db-cta" href="https://webyapar.com/temalar" target="_blank" rel="noopener noreferrer">
+        <span>Get this theme</span><span class="mx-visually-hidden"> (opens in a new tab)</span>
+        <span class="material-symbols-outlined mx-flip h0000-db-arrow" aria-hidden="true">arrow_forward</span>
+      </a>
+      
+    </div>
+  </div>
 </div>
 <script defer src="https://webyapar.com/api/portal/tema-hata.js"></script>
 
@@ -199,65 +205,84 @@
     if (!kok) {
       return;
     }
-    var itilenler = [];
-    var gorulen = [];
+    var ANAHTAR = "mx-demo-onay";
+    var CEREZ = "mx_demo_onay";
 
-    function ustaTasi() {
-      var govde = document.body;
-      if (!govde || kok.parentNode === govde) {
+    function webyaparMi(host) {
+      host = String(host || "").toLowerCase();
+      return host === "webyapar.com" || host === "www.webyapar.com";
+    }
+    function hostAl(adres) {
+      try { return new URL(adres).hostname; } catch (e) { return ""; }
+    }
+    function webyaparIcinde() {
+      if (webyaparMi(location.hostname)) {
+        return true;
+      }
+      var cercevede = false;
+      try { cercevede = window.self !== window.top; } catch (e) { cercevede = true; }
+      if (!cercevede) {
+        return false;
+      }
+      var atalar = location.ancestorOrigins;
+      if (atalar && atalar.length) {
+        for (var i = 0; i < atalar.length; i++) {
+          if (webyaparMi(hostAl(atalar[i]))) { return true; }
+        }
+      }
+      return webyaparMi(hostAl(document.referrer));
+    }
+    function onayliMi() {
+      try { if (localStorage.getItem(ANAHTAR) === "1") { return true; } } catch (e) {}
+      return document.cookie.split(/;\s*/).indexOf(CEREZ + "=1") !== -1;
+    }
+    function onayla() {
+      try { localStorage.setItem(ANAHTAR, "1"); } catch (e) {}
+      var alan = /(^|\.)webyapar\.com$/i.test(location.hostname) ? "; domain=.webyapar.com" : "";
+      document.cookie = CEREZ + "=1; max-age=31536000; path=/; SameSite=Lax" + alan + (location.protocol === "https:" ? "; Secure" : "");
+    }
+
+    if (webyaparIcinde() || onayliMi()) {
+      kok.parentNode.removeChild(kok);
+      return;
+    }
+
+    var ok = kok.querySelector("[data-db-ok]");
+    var onceki = document.activeElement;
+    if (document.body && kok.parentNode !== document.body) {
+      document.body.appendChild(kok);
+    }
+    kok.hidden = false;
+    var eskiTasma = document.documentElement.style.overflow;
+    document.documentElement.style.overflow = "hidden";
+
+    function kapat() {
+      onayla();
+      document.documentElement.style.overflow = eskiTasma;
+      document.removeEventListener("keydown", tus, true);
+      if (kok.parentNode) { kok.parentNode.removeChild(kok); }
+      if (onceki && onceki.focus) { try { onceki.focus(); } catch (e) {} }
+    }
+    function tus(e) {
+      if (e.key === "Escape") {
+        e.preventDefault();
+        kapat();
         return;
       }
-      var ilk = document.getElementById("header");
-      if (ilk && ilk.parentNode === govde) {
-        govde.insertBefore(kok, ilk);
-      } else {
-        govde.insertBefore(kok, govde.firstChild);
+      if (e.key !== "Tab") {
+        return;
       }
+      var odak = kok.querySelectorAll("button, a[href]");
+      if (!odak.length) { return; }
+      var ilk = odak[0], son = odak[odak.length - 1];
+      if (e.shiftKey && document.activeElement === ilk) { e.preventDefault(); son.focus(); }
+      else if (!e.shiftKey && document.activeElement === son) { e.preventDefault(); ilk.focus(); }
     }
-
-    function adayMi(el) {
-      if (el === kok || kok.contains(el) || el.nodeType !== 1) {
-        return false;
-      }
-      var cs = window.getComputedStyle(el);
-      if ((cs.position !== "fixed" && cs.position !== "sticky") || cs.display === "none") {
-        return false;
-      }
-      
-      return parseFloat(cs.top) === 0 && el.offsetHeight > 0 && el.offsetHeight <= 200;
+    if (ok) {
+      ok.addEventListener("click", kapat);
+      setTimeout(function () { ok.focus(); }, 50);
     }
-
-    function it() {
-      var h = kok.offsetHeight;
-      document.documentElement.style.setProperty("--mx-demo-bandi-h", h + "px");
-      var liste = document.querySelectorAll("#header *, body > *");
-      for (var i = 0; i < liste.length; i++) {
-        var el = liste[i];
-        if (gorulen.indexOf(el) !== -1) {
-          continue;
-        }
-        if (adayMi(el)) {
-          gorulen.push(el);
-          itilenler.push(el);
-        }
-      }
-      for (var j = 0; j < itilenler.length; j++) {
-        itilenler[j].style.top = h + "px";
-      }
-    }
-
-    ustaTasi();
-    it();
-    window.addEventListener("load", function () {
-      ustaTasi();
-      it();
-      setTimeout(it, 400);
-      setTimeout(it, 1500);
-    });
-    window.addEventListener("resize", it);
-    if (window.ResizeObserver) {
-      new window.ResizeObserver(it).observe(kok);
-    }
+    document.addEventListener("keydown", tus, true);
   })();
 </script>
 <div class="h0001">
