@@ -43,5 +43,10 @@ if (afData.updatedAt) {
   }
 }
 function afSet(re, val) { html = html.replace(re, function () { return val; }); }
+/* v1.1 (4 Ara 2026, Yunus): bilgi notu + «Son güncelleme» satiri istege bagli. desing.showNote === false ya da disclaimer bos
+   → not cizilmez; showNote === false → guncelleme satiri da cizilmez. Alan yoksa (eski kayit) eskisi gibi gorunur. */
+var afNotYok = afD.showNote === false;
+if (afNotYok || !String(afL("disclaimer") || "").trim()) { html = html.replace(/\s*<p class="modulex-af-disc">[\s\S]*?<\/p>/, ""); }
+if (afNotYok) { afUpdated = ""; html = html.replace(/\s*<p class="modulex-af-upd">\{\{afUpdated\}\}<\/p>/, ""); }
 afSet(/\{\{afItems\}\}/g, afItems);
 afSet(/\{\{afUpdated\}\}/g, afUpdated);
