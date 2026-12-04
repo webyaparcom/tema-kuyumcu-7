@@ -1,0 +1,247 @@
+{
+  "name": "Kuyumcu Katalog + WhatsApp — filtreli katalog, ürün detayı, fiyat sor / sipariş",
+  "description": "Ayar, tür ve gram aralığına göre süzülen, sıralanabilen kuyumcu kataloğu; kartta ayar damgası, gram, tahmini fiyat (gram × ayarın gram satışı, sikkede adet; pırlantada «sorunuz») ve wa.me «fiyat sor»; altta ürün detayı (nitelikler, adet, WhatsApp ile sipariş). Izgara ve ilk detay sunucuda basılır (JS'siz gezilir), JS filtreler, URL'yi ?ayar=&tur=&gmin=&gmax=&urun= ile eşler. limit + katalogUrl ile ana sayfa vitrini kipi. Dış API yok; fiyatlar desing.fiyat (demo işaretli).",
+  "version": "1.0.0",
+  "icon": "storefront",
+  "category": "body",
+  "tags": [
+    "kuyumcu",
+    "katalog",
+    "filtre",
+    "whatsapp",
+    "ürün detay",
+    "altın"
+  ],
+  "veri": {
+    "statik": true,
+    "dinamik": false,
+    "kaynak": "data (ürün dizisi) + desing.fiyat (gram/adet satış)"
+  },
+  "desing": {
+    "ust": {
+      "tr": "",
+      "en": "",
+      "ar": ""
+    },
+    "baslik": {
+      "tr": "",
+      "en": "",
+      "ar": ""
+    },
+    "metin": {
+      "tr": "",
+      "en": "",
+      "ar": ""
+    },
+    "wa": "",
+    "waGoster": "",
+    "waDemo": false,
+    "firma": "",
+    "fiyat": {
+      "has": 0,
+      "ayar22": 0,
+      "ayar18": 0,
+      "ayar14": 0,
+      "gram": 0,
+      "ceyrek": 0,
+      "yarim": 0,
+      "tam": 0,
+      "ata": 0,
+      "gumus": 0
+    },
+    "fiyatDemo": true,
+    "limit": 0,
+    "filtre": true,
+    "detay": true,
+    "katalogUrl": "",
+    "turlar": {},
+    "waFiyatSor": {
+      "tr": "Merhaba {firma}, {urun} için güncel fiyat bilgisi alabilir miyim?",
+      "en": "Hello {firma}, could I get the current price for {urun}?",
+      "ar": "مرحبًا {firma}، هل يمكنني معرفة السعر الحالي لـ {urun}؟"
+    },
+    "waSiparis": {
+      "tr": "Merhaba {firma}, {adet} adet {urun} sipariş vermek istiyorum. Teslimat ve ödeme bilgisi rica ederim.",
+      "en": "Hello {firma}, I would like to order {adet} × {urun}. Please share delivery and payment details.",
+      "ar": "مرحبًا {firma}، أود طلب {adet} × {urun}. أرجو إرسال معلومات التسليم والدفع."
+    },
+    "etiket": {
+      "ayar": {
+        "tr": "Ayar",
+        "en": "Karat",
+        "ar": "العيار"
+      },
+      "tur": {
+        "tr": "Tür",
+        "en": "Type",
+        "ar": "النوع"
+      },
+      "gram": {
+        "tr": "Gram",
+        "en": "Weight",
+        "ar": "الوزن"
+      },
+      "gramAralik": {
+        "tr": "Gram aralığı",
+        "en": "Weight range",
+        "ar": "نطاق الوزن"
+      },
+      "gramMin": {
+        "tr": "En az gram",
+        "en": "Minimum grams",
+        "ar": "الحد الأدنى بالغرام"
+      },
+      "gramMax": {
+        "tr": "En çok gram",
+        "en": "Maximum grams",
+        "ar": "الحد الأقصى بالغرام"
+      },
+      "sirala": {
+        "tr": "Sırala",
+        "en": "Sort",
+        "ar": "ترتيب"
+      },
+      "tumu": {
+        "tr": "Tümü",
+        "en": "All",
+        "ar": "الكل"
+      },
+      "onerilen": {
+        "tr": "Önerilen",
+        "en": "Recommended",
+        "ar": "المقترح"
+      },
+      "gramArtan": {
+        "tr": "Gram (artan)",
+        "en": "Weight (low to high)",
+        "ar": "الوزن (تصاعدي)"
+      },
+      "gramAzalan": {
+        "tr": "Gram (azalan)",
+        "en": "Weight (high to low)",
+        "ar": "الوزن (تنازلي)"
+      },
+      "fiyatArtan": {
+        "tr": "Tahmini fiyat (artan)",
+        "en": "Estimated price (low to high)",
+        "ar": "السعر التقديري (تصاعدي)"
+      },
+      "temizle": {
+        "tr": "Temizle",
+        "en": "Clear",
+        "ar": "مسح"
+      },
+      "incele": {
+        "tr": "İncele",
+        "en": "Details",
+        "ar": "التفاصيل"
+      },
+      "fiyatSor": {
+        "tr": "Fiyat sor",
+        "en": "Ask price",
+        "ar": "اسأل عن السعر"
+      },
+      "siparis": {
+        "tr": "WhatsApp ile sipariş",
+        "en": "Order on WhatsApp",
+        "ar": "اطلب عبر واتساب"
+      },
+      "adet": {
+        "tr": "Adet",
+        "en": "Quantity",
+        "ar": "الكمية"
+      },
+      "detayBaslik": {
+        "tr": "Ürün detayı",
+        "en": "Product details",
+        "ar": "تفاصيل المنتج"
+      },
+      "bos": {
+        "tr": "Bu ölçütlere uyan ürün yok; filtreleri temizleyin ya da WhatsApp'tan özel sipariş isteyin.",
+        "en": "No product matches these filters; clear them or ask for a custom order on WhatsApp.",
+        "ar": "لا توجد منتجات مطابقة؛ امسح عوامل التصفية أو اطلب طلبًا خاصًا عبر واتساب."
+      },
+      "sayac": {
+        "tr": "{n} ürün listeleniyor",
+        "en": "{n} products listed",
+        "ar": "{n} منتجات معروضة"
+      },
+      "tahmini": {
+        "tr": "tahmini",
+        "en": "estimated",
+        "ar": "تقديري"
+      },
+      "iscilikHaric": {
+        "tr": "tahmini, işçilik hariç",
+        "en": "estimated, excl. labour",
+        "ar": "تقديري، دون المصنعية"
+      },
+      "fiyatSorunuz": {
+        "tr": "Fiyat için sorunuz",
+        "en": "Ask for price",
+        "ar": "اسأل عن السعر"
+      },
+      "demoNo": {
+        "tr": "Demo numara: {no}",
+        "en": "Demo number: {no}",
+        "ar": "رقم تجريبي: {no}"
+      },
+      "geri": {
+        "tr": "← Kataloğa dön",
+        "en": "← Back to catalogue",
+        "ar": "→ العودة إلى الكتالوج"
+      },
+      "ayarFmt": {
+        "tr": "{n} ayar",
+        "en": "{n}K",
+        "ar": "عيار {n}"
+      },
+      "gramFmt": {
+        "tr": "{n} g",
+        "en": "{n} g",
+        "ar": "{n} غ"
+      },
+      "gumus925": {
+        "tr": "925 gümüş",
+        "en": "925 silver",
+        "ar": "فضة 925"
+      },
+      "karat": {
+        "tr": "Pırlanta",
+        "en": "Diamond",
+        "ar": "الألماس"
+      },
+      "renk": {
+        "tr": "Renk",
+        "en": "Colour",
+        "ar": "اللون"
+      },
+      "berraklik": {
+        "tr": "Berraklık",
+        "en": "Clarity",
+        "ar": "النقاء"
+      },
+      "fiyatNot": {
+        "tr": "",
+        "en": "",
+        "ar": ""
+      },
+      "demoRozet": {
+        "tr": "",
+        "en": "",
+        "ar": ""
+      },
+      "tumuAd": {
+        "tr": "",
+        "en": "",
+        "ar": ""
+      },
+      "filtreAria": {
+        "tr": "Ürün filtresi",
+        "en": "Product filter",
+        "ar": "تصفية المنتجات"
+      }
+    }
+  },
+  "data": []
+}

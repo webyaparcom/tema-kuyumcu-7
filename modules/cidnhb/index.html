@@ -1,0 +1,48 @@
+<section class="modulex-kva" aria-labelledby="modulex-kva-{{id}}-b">
+  <div class="modulex-kva-ic">{{kvagovde}}</div>
+</section>
+
+<style>
+  .modulex-kva { --kva-bg: var(--mx-site-bg, #f6f5ec); --kva-text: var(--mx-site-text, #1a2014); --kva-surface: var(--mx-site-surface, #eaebda); --kva-accent: var(--mx-site-primary, #46601f); --kva-on: var(--mx-site-primary-contrast, #ffffff); --kva-gold: var(--mx-site-accent, #b08a2e); --kva-muted: color-mix(in srgb, var(--kva-text) 74%, var(--kva-bg)); --kva-line: color-mix(in srgb, var(--kva-text) 14%, transparent); box-sizing: border-box; width: 100%; background: var(--kva-bg); color: var(--kva-text); padding: clamp(28px, 5vw, 72px) 20px clamp(40px, 6vw, 88px); overflow-x: hidden; overflow-x: clip; }
+  .modulex-kva *, .modulex-kva *::before, .modulex-kva *::after { box-sizing: border-box; }
+  .modulex-kva-ic { max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(24px, 4vw, 56px); align-items: center; }
+  .modulex-kva-ust { display: inline-flex; align-items: center; gap: 10px; margin: 0 0 14px; font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--kva-accent); }
+  .modulex-kva-ust::before { content: ""; width: 28px; height: 2px; background: var(--kva-gold); }
+  .modulex-kva-baslik { margin: 0 0 16px; font-family: var(--mx-font-heading, inherit); font-size: clamp(38px, 5.6vw, 72px); line-height: 1.02; font-weight: 700; letter-spacing: -.01em; text-wrap: balance; }
+  .modulex-kva-metin { margin: 0 0 24px; max-width: 52ch; font-size: 17px; line-height: 1.7; color: var(--kva-muted); }
+  .modulex-kva-cta { display: flex; flex-wrap: wrap; gap: 12px; }
+  .modulex-kva-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 50px; padding: 12px 22px; border-radius: var(--mx-radius-md, 8px); background: var(--kva-accent); color: var(--kva-on); font-weight: 700; text-decoration: none; border: 2px solid var(--kva-accent); transition: transform .2s ease, box-shadow .2s ease; }
+  .modulex-kva-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 22px -12px var(--kva-accent); }
+  .modulex-kva-btn--wa { background: transparent; color: var(--kva-text); border-color: #1a7f45; }
+  .modulex-kva-btn--wa .material-symbols-outlined { color: #1a7f45; }
+  .modulex-kva-btn:focus-visible { outline: 3px solid var(--kva-gold); outline-offset: 3px; }
+  .modulex-kva-not { margin: 10px 0 0; font-size: 13px; color: var(--kva-muted); }
+  .modulex-kva-cipler { list-style: none; margin: 26px 0 0; padding: 18px 0 0; border-top: 1px solid var(--kva-line); display: flex; flex-wrap: wrap; gap: 10px 18px; }
+  .modulex-kva-cipler li { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; }
+  .modulex-kva-cipler .material-symbols-outlined { font-size: 20px; color: var(--kva-gold); }
+  .modulex-kva-demo { margin: 16px 0 0; font-size: 12.5px; color: var(--kva-muted); }
+  .modulex-kva-sahne { position: relative; padding-bottom: 64px; }
+  .modulex-kva-sahne picture { display: block; }
+  .modulex-kva-ana { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; border-radius: var(--mx-radius-lg, 14px); background: #2a2a22; }
+  .modulex-kva-kolaj { position: absolute; inset-inline: 6%; bottom: 0; list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  .modulex-kva-kare { position: relative; background: var(--kva-bg); border: 1px solid var(--kva-line); border-radius: var(--mx-radius-md, 8px); padding: 6px; box-shadow: 0 18px 32px -22px rgba(0, 0, 0, .45); }
+  .modulex-kva-kare img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: calc(var(--mx-radius-md, 8px) - 3px); }
+  .modulex-kva-damga { position: absolute; top: 12px; inset-inline-start: 12px; min-width: 44px; padding: 3px 8px; border-radius: 999px; border: 1.5px solid var(--kva-gold); background: var(--kva-bg); color: var(--kva-text); font-size: 12px; font-weight: 800; text-align: center; }
+  .modulex-kva-kad { display: block; padding: 7px 4px 2px; font-size: 13px; font-weight: 600; line-height: 1.3; }
+  [dir="rtl"] .modulex-kva-baslik, [lang="ar"] .modulex-kva-baslik { letter-spacing: 0; }
+  @media (max-width: 960px) {
+    .modulex-kva-ic { grid-template-columns: 1fr; }
+    .modulex-kva-sahne { order: -1; }
+  }
+  @media (max-width: 720px) {
+    .modulex-kva { padding: 16px 16px 40px; }
+    .modulex-kva-ana { aspect-ratio: 4 / 5; max-height: 62vh; }
+    .modulex-kva-kolaj { inset-inline: 4%; gap: 8px; }
+    .modulex-kva-kad { font-size: 11.5px; }
+    .modulex-kva-damga { top: 8px; inset-inline-start: 8px; font-size: 11px; }
+    .modulex-kva-baslik { font-size: clamp(34px, 10vw, 44px); }
+    .modulex-kva-metin { font-size: 16px; }
+    .modulex-kva-btn { flex: 1 1 100%; }
+  }
+  @media (prefers-reduced-motion: reduce) { .modulex-kva-btn { transition: none; } .modulex-kva-btn:hover { transform: none; } }
+</style>

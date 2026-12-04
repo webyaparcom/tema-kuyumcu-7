@@ -1,0 +1,140 @@
+<section class="modulex-kss" id="modulex-kss-{{id}}" aria-labelledby="modulex-kss-{{id}}-b">
+  <div class="modulex-kss-ic">{{kssgovde}}</div>
+</section>
+
+<style>
+  .modulex-kss { --kss-bg: var(--mx-site-surface-2, #eaebda); --kss-text: var(--mx-site-text, #1a2014); --kss-card: var(--mx-site-bg, #f6f5ec); --kss-accent: var(--mx-site-primary, #46601f); --kss-on: var(--mx-site-primary-contrast, #ffffff); --kss-gold: var(--mx-site-accent, #b08a2e); --kss-muted: color-mix(in srgb, var(--kss-text) 72%, var(--kss-bg)); --kss-line: color-mix(in srgb, var(--kss-text) 16%, transparent); box-sizing: border-box; width: 100%; padding: clamp(40px, 6vw, 80px) 20px; background: var(--kss-bg); color: var(--kss-text); }
+  .modulex-kss *, .modulex-kss *::before, .modulex-kss *::after { box-sizing: border-box; }
+  .modulex-kss-ic { max-width: 1280px; margin: 0 auto; }
+  .modulex-kss-bas { margin-bottom: 24px; max-width: 760px; }
+  .modulex-kss-ust { margin: 0 0 8px; font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--kss-accent); }
+  .modulex-kss-baslik { margin: 0; font-family: var(--mx-font-heading, inherit); font-size: clamp(30px, 4vw, 46px); line-height: 1.08; }
+  .modulex-kss-metin { margin: 10px 0 0; line-height: 1.7; color: var(--kss-muted); }
+  .modulex-kss-duzen { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(18px, 3vw, 36px); align-items: start; }
+  .modulex-kss-cipler { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+  .modulex-kss-cip { position: relative; }
+  .modulex-kss-cip input, .modulex-kss-setkart input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+  .modulex-kss-cip span { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 18px; border-radius: 999px; border: 1.5px solid var(--kss-line); background: var(--kss-card); font-weight: 700; cursor: pointer; }
+  .modulex-kss-cip input:checked + span { background: var(--kss-accent); border-color: var(--kss-accent); color: var(--kss-on); }
+  .modulex-kss-cip input:focus-visible + span, .modulex-kss-setkart:has(input:focus-visible) { outline: 3px solid var(--kss-gold); outline-offset: 2px; }
+  .modulex-kss-setler { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .modulex-kss-set[hidden] { display: none; }
+  .modulex-kss-setkart { position: relative; display: flex; flex-direction: column; gap: 6px; height: 100%; padding: 16px 16px 14px; border: 1.5px solid var(--kss-line); border-radius: var(--mx-radius-lg, 14px); background: var(--kss-card); cursor: pointer; transition: border-color .2s ease, box-shadow .2s ease; }
+  .modulex-kss-setkart:hover { border-color: var(--kss-accent); }
+  .modulex-kss-setkart:has(input:checked) { border-color: var(--kss-accent); box-shadow: inset 0 0 0 1.5px var(--kss-accent); }
+  .modulex-kss-setkart:has(input:checked)::after { content: "✓"; position: absolute; top: 12px; inset-inline-end: 12px; width: 26px; height: 26px; display: grid; place-items: center; border-radius: 50%; background: var(--kss-accent); color: var(--kss-on); font-weight: 800; font-size: 14px; }
+  .modulex-kss-setust { display: flex; gap: 8px; align-items: center; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+  .modulex-kss-settur { padding: 2px 8px; border-radius: 999px; border: 1.5px solid var(--kss-gold); }
+  .modulex-kss-setad { font-family: var(--mx-font-heading, inherit); font-size: 22px; font-weight: 700; line-height: 1.15; padding-inline-end: 30px; }
+  .modulex-kss-setacik { font-size: 14px; line-height: 1.55; color: var(--kss-muted); }
+  .modulex-kss-setgram { margin-top: auto; font-weight: 800; font-variant-numeric: tabular-nums; }
+  .modulex-kss-ozet { position: sticky; top: 96px; padding: clamp(16px, 2.4vw, 24px); border-radius: var(--mx-radius-lg, 14px); background: var(--kss-card); border: 1px solid var(--kss-line); box-shadow: 0 24px 40px -34px rgba(0, 0, 0, .55); }
+  .modulex-kss-oad { margin: 0 0 12px; font-family: var(--mx-font-heading, inherit); font-size: 26px; line-height: 1.15; }
+  .modulex-kss-oad small { font-family: inherit; font-size: 13px; font-weight: 700; color: var(--kss-muted); margin-inline-start: 6px; }
+  .modulex-kss-parcalar { margin: 0 0 14px; padding: 0; border: 0; }
+  .modulex-kss-parcalar legend { margin-bottom: 8px; font-size: 13px; font-weight: 700; }
+  .modulex-kss-parcalar ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+  .modulex-kss-parca { display: grid; grid-template-columns: auto auto 1fr; grid-template-areas: "c i a" "c i o"; align-items: center; column-gap: 10px; padding: 6px 8px; border-radius: var(--mx-radius-md, 8px); border: 1px solid var(--kss-line); cursor: pointer; min-height: 56px; }
+  .modulex-kss-parca input { grid-area: c; width: 20px; height: 20px; accent-color: var(--kss-accent); }
+  .modulex-kss-parca img { grid-area: i; width: 44px; height: 44px; object-fit: cover; border-radius: 6px; }
+  .modulex-kss-pad { grid-area: a; font-weight: 700; font-size: 14.5px; line-height: 1.3; }
+  .modulex-kss-poz { grid-area: o; font-size: 13px; color: var(--kss-muted); }
+  .modulex-kss-parca:has(input:not(:checked)) { opacity: .55; }
+  .modulex-kss-parca:has(input:not(:checked)) .modulex-kss-pad { text-decoration: line-through; }
+  .modulex-kss-toplam { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin: 0 0 12px; }
+  .modulex-kss-toplam div { padding: 10px; border-radius: var(--mx-radius-md, 8px); background: var(--kss-bg); }
+  .modulex-kss-toplam dt { font-size: 12px; color: var(--kss-muted); }
+  .modulex-kss-toplam dd { margin: 2px 0 0; font-weight: 800; font-size: 17px; font-variant-numeric: tabular-nums; }
+  .modulex-kss-toplam small { display: block; font-size: 11.5px; font-weight: 600; color: var(--kss-muted); }
+  .modulex-kss-not, .modulex-kss-demo { margin: 0 0 12px; font-size: 13px; line-height: 1.6; color: var(--kss-muted); }
+  .modulex-kss-demo { margin: 10px 0 0; }
+  .modulex-kss-eylem { display: flex; flex-wrap: wrap; gap: 8px; }
+  .modulex-kss-btn { flex: 1 1 auto; display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 48px; padding: 10px 16px; border-radius: var(--mx-radius-md, 8px); border: 2px solid var(--kss-accent); background: var(--kss-accent); color: var(--kss-on); font-weight: 700; text-decoration: none; }
+  .modulex-kss-btn--wa { background: #1a7f45; border-color: #1a7f45; color: #ffffff; }
+  .modulex-kss-btn--ikincil { background: transparent; color: var(--kss-text); }
+  .modulex-kss-btn[aria-disabled="true"] { opacity: .5; pointer-events: none; }
+  .modulex-kss-btn:focus-visible { outline: 3px solid var(--kss-gold); outline-offset: 2px; }
+  @media (max-width: 900px) { .modulex-kss-duzen { grid-template-columns: 1fr; } .modulex-kss-ozet { position: static; } }
+  @media (max-width: 520px) { .modulex-kss { padding: 36px 12px; } .modulex-kss-setler { grid-template-columns: 1fr; } .modulex-kss-toplam { grid-template-columns: 1fr 1fr; } .modulex-kss-toplam div:last-child { grid-column: 1 / -1; } }
+  @media (prefers-reduced-motion: reduce) { .modulex-kss-setkart { transition: none; } }
+</style>
+
+<script>
+(() => {
+  const kok = document.getElementById("modulex-kss-{{id}}");
+  if (!kok) { return; }
+  const vEl = kok.querySelector("[data-kss-veri]");
+  let V = null;
+  try { V = JSON.parse(vEl ? vEl.textContent : "null"); } catch (x) { V = null; }
+  if (!V) { return; }
+  const P = "modulex-kss";
+  const ozetEl = kok.querySelector("[data-kss-ozet]");
+  const dizin = {};
+  V.urunler.forEach((u) => { dizin[u.id] = u; });
+  const fmt = (s, o) => String(s || "").replace(/\{(\w+)\}/g, (m, k) => (o[k] == null ? "" : String(o[k])));
+  const kac = (s) => String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  const nf = (h) => { try { return new Intl.NumberFormat(V.lang, { maximumFractionDigits: h }); } catch (x) { return new Intl.NumberFormat("en", { maximumFractionDigits: h }); } };
+  const para = (n) => { try { return new Intl.NumberFormat(V.lang, { style: "currency", currency: "TRY", maximumFractionDigits: 0 }).format(n); } catch (x) { return Math.round(n) + " TL"; } };
+  const ayarYaz = (a) => fmt(V.e.ayarFmt, { n: a });
+  const gramYaz = (g) => fmt(V.e.gramFmt, { n: nf(3).format(g) });
+  const ikon = (ad) => '<span class="material-symbols-outlined" aria-hidden="true">' + ad + "</span>";
+  let set = V.setler[0], haric = {};
+
+  const hesap = () => {
+    const ps = set.parcalar.map((id) => dizin[id]);
+    const dahil = ps.filter((u) => !haric[u.id]);
+    const gram = Math.round(dahil.reduce((t, u) => t + u.gram, 0) * 1000) / 1000;
+    return { ps, dahil, gram, fiyat: dahil.reduce((t, u) => t + (u.fiyat || 0), 0), sor: dahil.filter((u) => u.fiyat == null).length };
+  };
+  const waHref = (o) => {
+    const liste = o.dahil.map((u, i) => (i + 1) + ") " + u.ad + " — " + ayarYaz(u.ayar) + ", " + gramYaz(u.gram) + " (" + u.id + ")").join("\n");
+    return "https://wa.me/" + V.wa + "?text=" + encodeURIComponent(fmt(V.waSet, { firma: V.firma, set: set.ad, liste: liste, gram: gramYaz(o.gram) }));
+  };
+  const toplamH = (o) => '<div><dt>' + kac(V.e.parca) + "</dt><dd>" + o.dahil.length + " / " + o.ps.length + "</dd></div>"
+    + "<div><dt>" + kac(V.e.toplamGram) + "</dt><dd>" + kac(gramYaz(o.gram)) + "</dd></div>"
+    + "<div><dt>" + kac(V.e.tahmini) + "</dt><dd>" + kac(para(o.fiyat)) + (o.sor ? "<small>" + kac(fmt(V.e.pirlantaEk, { n: o.sor })) + "</small>" : "") + "</dd></div>";
+  const ciz = (odak) => {
+    const o = hesap();
+    ozetEl.innerHTML = '<h3 class="' + P + '-oad" tabindex="-1">' + kac(set.ad) + " <small>" + kac(V.e.turAd[set.tur]) + "</small></h3>"
+      + '<fieldset class="' + P + '-parcalar"><legend>' + kac(V.e.parcalar) + '</legend><ul role="list">'
+      + o.ps.map((u) => '<li><label class="' + P + '-parca"><input type="checkbox" value="' + kac(u.id) + '" data-kss-parca' + (haric[u.id] ? "" : " checked") + " />"
+        + (u.img ? '<img src="' + kac(u.img) + '" alt="" width="56" height="56" loading="lazy" decoding="async" />' : "")
+        + '<span class="' + P + '-pad">' + kac(u.ad) + '</span><span class="' + P + '-poz">' + kac(ayarYaz(u.ayar)) + " · " + kac(gramYaz(u.gram)) + " · " + kac(u.fiyat == null ? V.e.sorunuz : para(u.fiyat)) + "</span></label></li>").join("")
+      + "</ul></fieldset>"
+      + '<dl class="' + P + '-toplam" aria-live="polite" data-kss-toplam>' + toplamH(o) + "</dl>"
+      + (V.e.not ? '<p class="' + P + '-not">' + kac(V.e.not) + "</p>" : "")
+      + '<div class="' + P + '-eylem">' + (V.wa ? '<a class="' + P + "-btn " + P + '-btn--wa" data-kss-wa target="_blank" rel="noopener" href="' + kac(waHref(o)) + '"' + (o.dahil.length ? "" : ' aria-disabled="true"') + ">" + ikon("chat") + kac(V.e.waAd) + "</a>" : "")
+      + (V.randevu && V.e.randevuAd ? '<a class="' + P + "-btn " + P + '-btn--ikincil" href="' + kac(V.randevu) + '">' + ikon("event") + kac(V.e.randevuAd) + "</a>" : "") + "</div>"
+      + (V.demo ? '<p class="' + P + '-demo">' + kac(V.demo) + "</p>" : "");
+    if (odak && window.matchMedia && matchMedia("(max-width: 900px)").matches) {
+      const h = ozetEl.querySelector("h3");
+      if (h) { h.focus({ preventScroll: true }); ozetEl.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" }); }
+    }
+  };
+  const guncelle = () => {
+    const o = hesap();
+    const t = ozetEl.querySelector("[data-kss-toplam]");
+    if (t) { t.innerHTML = toplamH(o); }
+    const wa = ozetEl.querySelector("[data-kss-wa]");
+    if (wa) { wa.href = waHref(o); if (o.dahil.length) { wa.removeAttribute("aria-disabled"); } else { wa.setAttribute("aria-disabled", "true"); } }
+  };
+  kok.addEventListener("change", (ev) => {
+    const el = ev.target;
+    if (el.hasAttribute("data-kss-set")) {
+      const s = V.setler.find((x) => x.id === el.value);
+      if (s) { set = s; haric = {}; ciz(true); }
+    } else if (el.hasAttribute("data-kss-parca")) {
+      if (el.checked) { delete haric[el.value]; } else { haric[el.value] = true; }
+      guncelle();
+    } else if (el.hasAttribute("data-kss-tur")) {
+      const tur = el.value;
+      kok.querySelectorAll("[data-kss-set-li]").forEach((li) => { li.hidden = !!tur && li.getAttribute("data-kss-set-li") !== tur; });
+      const secili = kok.querySelector("[data-kss-set]:checked");
+      if (secili && secili.closest("[data-kss-set-li]").hidden) {
+        const ilk = kok.querySelector("[data-kss-set-li]:not([hidden]) [data-kss-set]");
+        if (ilk) { ilk.checked = true; const s = V.setler.find((x) => x.id === ilk.value); if (s) { set = s; haric = {}; ciz(false); } }
+      }
+    }
+  });
+})();
+</script>

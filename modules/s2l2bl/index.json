@@ -1,0 +1,377 @@
+{
+  "name": "Pırlanta 4C Rehberi — karat, renk, berraklık, kesim + taş yorumlayıcı",
+  "description": "Dört kartlı 4C rehberi: Karat (SVG boy karşılaştırması, ct → yaklaşık çap mm), Renk (D→M renk şeridi ve gruplar), Berraklık (FL…I3 ölçeği), Kesim (ışık geri dönüş çubukları); altta «taşımı yorumla» aracı: karat · renk · berraklık · kesim seçilince yaklaşık çap, 0–100 puan, sınıf ve öneri. Varsayılan seçimin yorumu sunucuda basılır (JS'siz okunur). Dış API yok.",
+  "version": "1.0.0",
+  "icon": "diamond",
+  "category": "body",
+  "tags": [
+    "kuyumcu",
+    "pırlanta",
+    "4C",
+    "rehber",
+    "hesaplayıcı"
+  ],
+  "veri": {
+    "statik": true,
+    "dinamik": false,
+    "kaynak": "desing (ölçekler ve metinler)"
+  },
+  "desing": {
+    "ust": {
+      "tr": "Pırlanta rehberi",
+      "en": "Diamond guide",
+      "ar": "دليل الألماس"
+    },
+    "baslik": {
+      "tr": "Pırlantada 4C: neye bakmalı?",
+      "en": "The 4Cs of diamonds: what to look for",
+      "ar": "معايير الألماس الأربعة: ماذا تراقب؟"
+    },
+    "metin": {
+      "tr": "Karat, renk, berraklık ve kesim birlikte değerlendirilir; sertifikada (GIA / IGI / HRD) dördü de yazar.",
+      "en": "Carat, colour, clarity and cut are judged together; the certificate (GIA / IGI / HRD) lists all four.",
+      "ar": "يُقيَّم القيراط واللون والنقاء والقطع معًا؛ وتذكرها الشهادة (GIA / IGI / HRD) جميعًا."
+    },
+    "kartlar": {
+      "karat": {
+        "baslik": {
+          "tr": "Karat",
+          "en": "Carat",
+          "ar": "القيراط"
+        },
+        "metin": {
+          "tr": "Ağırlıktır: 1 ct = 0,2 g. Boy, karatın küp köküyle büyür.",
+          "en": "Weight: 1 ct = 0.2 g. Size grows with the cube root of carat.",
+          "ar": "الوزن: 1 قيراط = 0.2 غ. يكبر الحجم مع الجذر التكعيبي للقيراط."
+        }
+      },
+      "renk": {
+        "baslik": {
+          "tr": "Renk",
+          "en": "Colour",
+          "ar": "اللون"
+        },
+        "metin": {
+          "tr": "D renksizdir; M'ye doğru sarımsılık artar.",
+          "en": "D is colourless; yellowish tint grows towards M.",
+          "ar": "D عديم اللون؛ ويزداد الاصفرار نحو M."
+        }
+      },
+      "berraklik": {
+        "baslik": {
+          "tr": "Berraklık",
+          "en": "Clarity",
+          "ar": "النقاء"
+        },
+        "metin": {
+          "tr": "İç ve dış kusurların 10× lupla görünürlüğü.",
+          "en": "Visibility of inclusions and blemishes at 10×.",
+          "ar": "مدى ظهور الشوائب الداخلية والخارجية بتكبير 10×."
+        }
+      },
+      "kesim": {
+        "baslik": {
+          "tr": "Kesim",
+          "en": "Cut",
+          "ar": "القطع"
+        },
+        "metin": {
+          "tr": "Parlaklığı en çok belirleyen ölçü.",
+          "en": "The factor that most decides sparkle.",
+          "ar": "العامل الأهم في تحديد اللمعان."
+        }
+      }
+    },
+    "renkGrup": [
+      {
+        "harf": "D–F",
+        "ad": {
+          "tr": "renksiz",
+          "en": "colourless",
+          "ar": "عديم اللون"
+        }
+      },
+      {
+        "harf": "G–J",
+        "ad": {
+          "tr": "renksize yakın",
+          "en": "near colourless",
+          "ar": "شبه عديم اللون"
+        }
+      },
+      {
+        "harf": "K–M",
+        "ad": {
+          "tr": "hafif sarımsı",
+          "en": "faint yellow",
+          "ar": "اصفرار خفيف"
+        }
+      }
+    ],
+    "berraklik": [
+      {
+        "kod": "FL",
+        "puan": 6,
+        "metin": {
+          "tr": "Kusursuz: 10× büyütmede iç ve dış kusur yok",
+          "en": "Flawless: no inclusions or blemishes at 10×",
+          "ar": "خالٍ من العيوب: لا شوائب عند تكبير 10×"
+        }
+      },
+      {
+        "kod": "IF",
+        "puan": 6,
+        "metin": {
+          "tr": "İçi kusursuz: yalnız yüzeyde çok küçük iz",
+          "en": "Internally flawless: only tiny surface marks",
+          "ar": "خالٍ داخليًا: علامات سطحية دقيقة فقط"
+        }
+      },
+      {
+        "kod": "VVS1",
+        "puan": 5,
+        "metin": {
+          "tr": "Çok çok küçük kusur; uzman lupla zor görür",
+          "en": "Very, very slight; hard to see even for an expert at 10×",
+          "ar": "شوائب ضئيلة جدًا يصعب رؤيتها حتى للخبير"
+        }
+      },
+      {
+        "kod": "VVS2",
+        "puan": 5,
+        "metin": {
+          "tr": "Çok çok küçük kusur",
+          "en": "Very, very slight inclusions",
+          "ar": "شوائب ضئيلة جدًا"
+        }
+      },
+      {
+        "kod": "VS1",
+        "puan": 4,
+        "metin": {
+          "tr": "Çok küçük kusur; lupla görülür, gözle görülmez",
+          "en": "Very slight; visible at 10×, not to the eye",
+          "ar": "شوائب طفيفة جدًا ترى بالعدسة لا بالعين"
+        }
+      },
+      {
+        "kod": "VS2",
+        "puan": 4,
+        "metin": {
+          "tr": "Çok küçük kusur",
+          "en": "Very slight inclusions",
+          "ar": "شوائب طفيفة جدًا"
+        }
+      },
+      {
+        "kod": "SI1",
+        "puan": 3,
+        "metin": {
+          "tr": "Küçük kusur; gözle çoğu zaman görülmez",
+          "en": "Slight; usually not visible to the eye",
+          "ar": "شوائب طفيفة لا ترى غالبًا بالعين"
+        }
+      },
+      {
+        "kod": "SI2",
+        "puan": 2,
+        "metin": {
+          "tr": "Küçük kusur; bazen gözle seçilir",
+          "en": "Slight; sometimes visible to the eye",
+          "ar": "شوائب طفيفة ترى أحيانًا بالعين"
+        }
+      },
+      {
+        "kod": "I1",
+        "puan": 1,
+        "metin": {
+          "tr": "Belirgin kusur; gözle görülebilir",
+          "en": "Included; may be visible to the eye",
+          "ar": "شوائب واضحة قد ترى بالعين"
+        }
+      },
+      {
+        "kod": "I2",
+        "puan": 0,
+        "metin": {
+          "tr": "Belirgin kusur",
+          "en": "Included",
+          "ar": "شوائب واضحة"
+        }
+      },
+      {
+        "kod": "I3",
+        "puan": 0,
+        "metin": {
+          "tr": "Belirgin kusur, parlaklığı düşürür",
+          "en": "Included; reduces brilliance",
+          "ar": "شوائب واضحة تقلل اللمعان"
+        }
+      }
+    ],
+    "kesim": [
+      {
+        "kod": "excellent",
+        "puan": 4,
+        "ad": {
+          "tr": "Mükemmel",
+          "en": "Excellent",
+          "ar": "ممتاز"
+        },
+        "metin": {
+          "tr": "Işığı en iyi geri yansıtır; en çok parlayan kesim",
+          "en": "Best light return; the most brilliant cut",
+          "ar": "أفضل انعكاس للضوء وأكثر القطع لمعانًا"
+        }
+      },
+      {
+        "kod": "very-good",
+        "puan": 3,
+        "ad": {
+          "tr": "Çok iyi",
+          "en": "Very good",
+          "ar": "جيد جدًا"
+        },
+        "metin": {
+          "tr": "Mükemmele yakın parlaklık, daha uygun fiyat",
+          "en": "Near-excellent sparkle at a better price",
+          "ar": "لمعان قريب من الممتاز بسعر أنسب"
+        }
+      },
+      {
+        "kod": "good",
+        "puan": 2,
+        "ad": {
+          "tr": "İyi",
+          "en": "Good",
+          "ar": "جيد"
+        },
+        "metin": {
+          "tr": "Işığın bir kısmı yandan kaçar",
+          "en": "Some light escapes from the sides",
+          "ar": "يتسرب جزء من الضوء من الجوانب"
+        }
+      },
+      {
+        "kod": "fair",
+        "puan": 1,
+        "ad": {
+          "tr": "Orta",
+          "en": "Fair",
+          "ar": "مقبول"
+        },
+        "metin": {
+          "tr": "Belirgin ışık kaybı",
+          "en": "Noticeable light loss",
+          "ar": "فقدان واضح للضوء"
+        }
+      },
+      {
+        "kod": "poor",
+        "puan": 0,
+        "ad": {
+          "tr": "Zayıf",
+          "en": "Poor",
+          "ar": "ضعيف"
+        },
+        "metin": {
+          "tr": "Taş donuk görünür",
+          "en": "The stone looks dull",
+          "ar": "يبدو الحجر باهتًا"
+        }
+      }
+    ],
+    "arac": {
+      "baslik": {
+        "tr": "Taşımı yorumla",
+        "en": "Read my stone",
+        "ar": "قيّم حجري"
+      },
+      "metin": {
+        "tr": "Sertifikadaki dört değeri seçin; yaklaşık boyut, puan ve öneri anında hesaplanır.",
+        "en": "Pick the four values on the certificate; approximate size, score and advice are calculated instantly.",
+        "ar": "اختر القيم الأربع في الشهادة؛ يُحسب الحجم التقريبي والتقييم والنصيحة فورًا."
+      },
+      "karat": {
+        "tr": "Karat (ct)",
+        "en": "Carat (ct)",
+        "ar": "القيراط (ct)"
+      },
+      "renk": {
+        "tr": "Renk",
+        "en": "Colour",
+        "ar": "اللون"
+      },
+      "berraklik": {
+        "tr": "Berraklık",
+        "en": "Clarity",
+        "ar": "النقاء"
+      },
+      "kesim": {
+        "tr": "Kesim",
+        "en": "Cut",
+        "ar": "القطع"
+      },
+      "capFmt": {
+        "tr": "{ct} ct yuvarlak taş ≈ {mm} mm çap",
+        "en": "{ct} ct round stone ≈ {mm} mm across",
+        "ar": "حجر دائري {ct} قيراط ≈ قطر {mm} مم"
+      }
+    },
+    "siniflar": {
+      "ust": {
+        "tr": "Üst sınıf",
+        "en": "Top grade",
+        "ar": "درجة عليا"
+      },
+      "cokIyi": {
+        "tr": "Çok iyi",
+        "en": "Very good",
+        "ar": "جيد جدًا"
+      },
+      "dengeli": {
+        "tr": "Dengeli",
+        "en": "Balanced",
+        "ar": "متوازن"
+      },
+      "ekonomik": {
+        "tr": "Ekonomik",
+        "en": "Budget",
+        "ar": "اقتصادي"
+      }
+    },
+    "oneri": {
+      "kesim": {
+        "tr": "Parlaklığı en çok kesim belirler: bütçe aynıysa karattan biraz kısıp kesimi yükseltin.",
+        "en": "Cut drives sparkle most: on the same budget, trade a little carat for a better cut.",
+        "ar": "القطع هو الأهم للمعان: بنفس الميزانية قلّل القيراط قليلًا وارفع جودة القطع."
+      },
+      "renk": {
+        "tr": "Bu renk ve berraklık gözle ayırt edilmez; G–H renk ve VS2 ile aynı görüntüyü daha uygun bütçeye alabilirsiniz.",
+        "en": "This colour and clarity are indistinguishable to the eye; G–H and VS2 give the same look for less.",
+        "ar": "لا تميز العين هذا اللون والنقاء؛ يعطي G–H وVS2 المظهر نفسه بتكلفة أقل."
+      },
+      "berraklik": {
+        "tr": "Tektaşta en az SI1 berraklık seçin; I sınıfı kusurlar gözle görülebilir.",
+        "en": "Choose at least SI1 for a solitaire; I-grade inclusions can be visible.",
+        "ar": "اختر نقاء SI1 على الأقل للسوليتير؛ قد ترى شوائب الدرجة I."
+      },
+      "dengeli": {
+        "tr": "Dengeli bir seçim; sertifikada bu değerleri teyit edin.",
+        "en": "A balanced choice; confirm these values on the certificate.",
+        "ar": "اختيار متوازن؛ تحقق من هذه القيم في الشهادة."
+      }
+    },
+    "varsayilan": {
+      "karat": 0.5,
+      "renk": "G",
+      "berraklik": "VS2",
+      "kesim": "excellent"
+    },
+    "not": {
+      "tr": "",
+      "en": "",
+      "ar": ""
+    }
+  }
+}

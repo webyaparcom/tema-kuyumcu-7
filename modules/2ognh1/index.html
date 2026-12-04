@@ -1,0 +1,99 @@
+<section class="modulex-yo" id="modulex-yo-{{id}}" aria-labelledby="modulex-yo-{{id}}-t">
+  <div class="modulex-yo-wrap">
+    <h2 class="modulex-yo-title" id="modulex-yo-{{id}}-t">{{title}}</h2>
+    <p class="modulex-yo-desc">{{description}}</p>
+    <div class="modulex-yo-cols">
+      <div class="modulex-yo-steps">
+        <h3>{{stepsTitle}}</h3>
+        <ol>{{yoSteps}}</ol>
+      </div>
+      <form class="modulex-yo-calc" data-yo-form data-fark="{{yoFark}}" data-min="{{yoMin}}" data-max="{{yoMax}}" data-fmt="{{resultFmt}}" data-range="{{rangeText}}">
+        <h3>{{calcTitle}}</h3>
+        <fieldset>
+          <legend>{{modeLabel}}</legend>
+          <label><input type="radio" name="mode" value="cevre" checked /> {{modeCevre}}</label>
+          <label><input type="radio" name="mode" value="cap" /> {{modeCap}}</label>
+        </fieldset>
+        <label class="modulex-yo-field" for="modulex-yo-{{id}}-v">{{valueLabel}}</label>
+        <input id="modulex-yo-{{id}}-v" class="modulex-yo-input" name="olcu" type="number" min="10" max="100" step="0.1" inputmode="decimal" required />
+        <button type="submit" class="modulex-yo-btn">{{calcButton}}</button>
+        <p class="modulex-yo-result" role="status" aria-live="polite" data-yo-result></p>
+      </form>
+    </div>
+    <div class="modulex-yo-scroll" tabindex="0" role="region" aria-labelledby="modulex-yo-{{id}}-c">
+      <table class="modulex-yo-table">
+        <caption id="modulex-yo-{{id}}-c">{{tableTitle}}</caption>
+        <thead><tr><th scope="col">{{colNumara}}</th><th scope="col">{{colCevre}}</th><th scope="col">{{colCap}}</th></tr></thead>
+        <tbody>{{yoRows}}</tbody>
+      </table>
+    </div>
+    <p class="modulex-yo-note"><span class="material-symbols-outlined" aria-hidden="true">storefront</span><span>{{note}}</span></p>
+  </div>
+</section>
+
+<style>
+  .modulex-yo { --yo-bg: var(--mx-site-bg, #ffffff); --yo-text: var(--mx-site-text, #1b1b1b); --yo-surface: var(--mx-site-surface, #f6f6f4); --yo-accent: var(--mx-site-primary, #2563eb); --yo-on-accent: var(--mx-site-primary-contrast, #ffffff); --yo-border: color-mix(in srgb, var(--mx-site-text, #1b1b1b) 16%, transparent); --yo-muted: color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff)); box-sizing: border-box; width: 100%; padding: 56px 20px; background: var(--yo-bg); color: var(--yo-text); }
+  .modulex-yo *, .modulex-yo *::before, .modulex-yo *::after { box-sizing: border-box; }
+  .modulex-yo-wrap { max-width: --max--; margin: 0 auto; }
+  .modulex-yo-title { margin: 0 0 8px; font-size: clamp(26px, 3.2vw, 36px); font-weight: 800; line-height: 1.2; color: var(--yo-text); }
+  .modulex-yo-desc { margin: 0 0 28px; max-width: 70ch; line-height: 1.7; color: var(--yo-muted); }
+  .modulex-yo-cols { display: grid; grid-template-columns: 1.3fr 1fr; gap: 28px; align-items: start; margin-bottom: 28px; }
+  .modulex-yo h3 { margin: 0 0 12px; font-size: 20px; font-weight: 700; color: var(--yo-text); }
+  .modulex-yo-steps ol { margin: 0; padding-inline-start: 22px; display: grid; gap: 10px; line-height: 1.65; }
+  .modulex-yo-calc { padding: 22px; border: 1px solid var(--yo-border); border-radius: 16px; background: var(--yo-surface); color: var(--yo-text); }
+  .modulex-yo-calc fieldset { margin: 0 0 12px; padding: 0; border: 0; display: grid; gap: 8px; }
+  .modulex-yo-calc legend { margin-bottom: 6px; font-weight: 600; font-size: 14px; }
+  .modulex-yo-calc fieldset label { display: flex; align-items: center; gap: 8px; min-height: 32px; }
+  .modulex-yo-calc input[type="radio"] { width: 18px; height: 18px; accent-color: var(--yo-accent); }
+  .modulex-yo-field { display: block; margin-bottom: 6px; font-weight: 600; font-size: 14px; }
+  .modulex-yo-input { width: 100%; min-height: 46px; padding: 10px 12px; border: 1px solid var(--yo-border); border-radius: 10px; background: var(--yo-bg); color: var(--yo-text); font: inherit; }
+  .modulex-yo-btn { margin-top: 12px; width: 100%; min-height: 48px; border: 0; border-radius: 12px; background: var(--yo-accent); color: var(--yo-on-accent); font: inherit; font-weight: 700; cursor: pointer; }
+  .modulex-yo-result { margin: 12px 0 0; font-weight: 700; line-height: 1.5; }
+  .modulex-yo-result:empty { display: none; }
+  .modulex-yo-scroll { max-height: 420px; overflow: auto; border: 1px solid var(--yo-border); border-radius: 12px; }
+  .modulex-yo-table { width: 100%; border-collapse: collapse; font-size: 15px; text-align: center; }
+  .modulex-yo-table caption { padding: 10px 14px; text-align: start; font-weight: 700; }
+  .modulex-yo-table th, .modulex-yo-table td { padding: 9px 10px; border-top: 1px solid var(--yo-border); }
+  .modulex-yo-table thead th { position: sticky; top: 0; background: var(--yo-surface); color: var(--yo-text); }
+  .modulex-yo-table tbody th { font-weight: 700; }
+  .modulex-yo-table tr.is-hit th, .modulex-yo-table tr.is-hit td { background: color-mix(in srgb, var(--mx-site-primary, #2563eb) 16%, var(--mx-site-bg, #ffffff)); color: var(--yo-text); font-weight: 800; }
+  .modulex-yo-note { display: flex; gap: 8px; align-items: flex-start; margin: 16px 0 0; color: var(--yo-muted); line-height: 1.6; }
+  .modulex-yo-note .material-symbols-outlined { color: var(--yo-accent); }
+  .modulex-yo :is(input, button, .modulex-yo-scroll):focus-visible { outline: 2px solid var(--yo-accent); outline-offset: 2px; }
+  @media (max-width: 820px) { .modulex-yo { padding: 40px 14px; } .modulex-yo-cols { grid-template-columns: 1fr; } }
+  @media (prefers-reduced-motion: reduce) { .modulex-yo *, .modulex-yo { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+</style>
+
+<script>
+(function () {
+  var kok = document.getElementById("modulex-yo-{{id}}");
+  if (!kok) { return; }
+  var f = kok.querySelector("[data-yo-form]");
+  var out = kok.querySelector("[data-yo-result]");
+  if (!f || !out) { return; }
+  var fark = Number(f.getAttribute("data-fark")) || 0;
+  var min = Number(f.getAttribute("data-min"));
+  var max = Number(f.getAttribute("data-max"));
+  var lang = document.documentElement.lang || "tr";
+  var nf = new Intl.NumberFormat(lang + "-u-nu-latn", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  f.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var v = Number(String(f.elements.olcu.value || "").replace(",", "."));
+    if (!isFinite(v) || v <= 0) { f.elements.olcu.setAttribute("aria-invalid", "true"); f.elements.olcu.focus(); return; }
+    f.elements.olcu.setAttribute("aria-invalid", "false");
+    var mod = f.querySelector('input[name="mode"]:checked');
+    var cevre = mod && mod.value === "cap" ? v * Math.PI : v;
+    var yuv = Math.round(cevre);
+    var eski = kok.querySelectorAll("tr.is-hit");
+    for (var i = 0; i < eski.length; i++) { eski[i].classList.remove("is-hit"); }
+    if (yuv < min || yuv > max) { out.textContent = f.getAttribute("data-range") || ""; return; }
+    out.textContent = String(f.getAttribute("data-fmt") || "").replace(/\{n\}/g, String(yuv - fark)).replace(/\{c\}/g, nf.format(cevre)).replace(/\{d\}/g, nf.format(cevre / Math.PI));
+    var tr = kok.querySelector('tr[data-yo-c="' + yuv + '"]');
+    if (tr) {
+      tr.classList.add("is-hit");
+      var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      tr.scrollIntoView({ block: "nearest", behavior: reduce ? "auto" : "smooth" });
+    }
+  });
+})();
+</script>

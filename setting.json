@@ -1,0 +1,84 @@
+{
+  "order": false,
+  "user": false,
+  "description": {
+    "tr": "Cevdet Mücevherat: Gaziantep Şehitkamil'de 22 ayar bilezik, ziynet, gram altın, alyans ve sertifikalı pırlanta; filtreli katalog ve WhatsApp ile fiyat sorma. Demo site.",
+    "en": "Cevdet Mucevherat: 22K bangles, gold coins, gold bars, wedding bands and certified diamonds in Sehitkamil, Gaziantep; filtered catalogue and WhatsApp price requests. Demo site.",
+    "ar": "Cevdet Mücevherat: أساور عيار 22 وليرات وسبائك ودبل وألماس معتمد في شهيد كامل، غازي عنتاب؛ كتالوج مصفّى وسؤال عن السعر عبر واتساب. موقع تجريبي."
+  },
+  "keyword": {
+    "tr": "Gaziantep kuyumcu, burma bilezik, çeyrek altın, gram altın, pırlanta tektaş, alyans",
+    "en": "Gaziantep jeweller, twisted bangle, quarter gold coin, gold bar, diamond solitaire, wedding band",
+    "ar": "صائغ غازي عنتاب، سوار مبروم، ربع ليرة، سبيكة ذهب، سوليتير ألماس، دبلة"
+  },
+  "category": "Kurumsal",
+  "name": "Cevdet Mücevherat",
+  "domain": "kuyumcu-7.webyapar.com",
+  "langs": {
+    "tr": true,
+    "en": true,
+    "ar": true,
+    "de": false,
+    "ru": false,
+    "es": false,
+    "fr": false,
+    "it": false,
+    "ja": false,
+    "zh": false,
+    "ko": false,
+    "pt": false
+  },
+  "logo": "logo.png",
+  "multi": false,
+  "publishMode": "static",
+  "font": {
+    "heading": "barlow-condensed",
+    "body": "noto-sans",
+    "ar": {
+      "heading": "rubik",
+      "body": "rubik"
+    }
+  },
+  "colorScheme": "auto",
+  "theme_color": "#46601F",
+  "seo": {
+    "noindex": true
+  },
+  "cssTokens": {
+    "--mx-radius-sm": "4px",
+    "--mx-radius-md": "8px",
+    "--mx-radius-lg": "14px",
+    "--mx-radius-xl": "14px"
+  },
+  "icon": "icon.png",
+  "phone": "+90 555 000 00 00",
+  "email": "info@cevdetmucevherat.example",
+  "address": {
+    "tr": "Şehitkamil, Gaziantep (demo adres)",
+    "en": "Sehitkamil, Gaziantep (demo address)",
+    "ar": "شهيد كامل، غازي عنتاب (عنوان تجريبي)"
+  },
+  "city": "Gaziantep",
+  "country": "TR",
+  "businessName": "Cevdet Mücevherat",
+  "businessType": "JewelryStore",
+  "addressRegion": "Gaziantep",
+  "geo": {
+    "lat": 37.0745,
+    "lng": 37.3637
+  },
+  "openingHours": [
+    {
+      "days": [
+        "Mo",
+        "Tu",
+        "We",
+        "Th",
+        "Fr",
+        "Sa"
+      ],
+      "opens": "09:30",
+      "closes": "19:30"
+    }
+  ]
+}

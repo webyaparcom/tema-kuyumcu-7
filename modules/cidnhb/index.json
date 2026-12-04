@@ -1,0 +1,75 @@
+{
+  "name": "Kuyumcu Vitrin Açılışı — başlık, WhatsApp ve ayar damgalı ürün kolajı",
+  "description": "Solda üst etiket, h1, metin, katalog + WhatsApp düğmeleri ve güven çipleri; sağda büyük vitrin görseli (mobilde ayrı dikey görsel, <picture>) ve üstüne binen üç ürünlük ayar damgalı kolaj (22K · 14K · 0,30 ct). JS yok; LCP görseli eager + fetchpriority=high. Kuyumcu-7 teması için tasarlandı (D17 yeni modül).",
+  "version": "1.0.0",
+  "icon": "diamond",
+  "category": "body",
+  "tags": [
+    "kuyumcu",
+    "hero",
+    "açılış",
+    "whatsapp",
+    "vitrin"
+  ],
+  "veri": {
+    "statik": true,
+    "dinamik": false,
+    "kaynak": "desing (metinler) + data {cipler, kolaj}"
+  },
+  "desing": {
+    "ust": {
+      "tr": "",
+      "en": "",
+      "ar": ""
+    },
+    "baslik": {
+      "tr": "",
+      "en": "",
+      "ar": ""
+    },
+    "metin": {
+      "tr": "",
+      "en": "",
+      "ar": ""
+    },
+    "img": "",
+    "imgMobil": "",
+    "imgKucuk": "",
+    "alt": {
+      "tr": "",
+      "en": "",
+      "ar": ""
+    },
+    "cta_ad": {
+      "tr": "",
+      "en": "",
+      "ar": ""
+    },
+    "cta_url": "",
+    "wa": "",
+    "waAd": {
+      "tr": "",
+      "en": "",
+      "ar": ""
+    },
+    "waMetin": {
+      "tr": "",
+      "en": "",
+      "ar": ""
+    },
+    "waNot": {
+      "tr": "",
+      "en": "",
+      "ar": ""
+    },
+    "demoNot": {
+      "tr": "",
+      "en": "",
+      "ar": ""
+    }
+  },
+  "data": {
+    "cipler": [],
+    "kolaj": []
+  }
+}

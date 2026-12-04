@@ -1,0 +1,39 @@
+{
+  "id": "49i58asnrm",
+  "name": {
+    "tr": "Randevu",
+    "en": "Appointment",
+    "ar": "موعد"
+  },
+  "description": {
+    "tr": "Set hazırlama, pırlanta danışmanlığı, ölçü ayarı ve bozdurma için mağaza randevusu: hizmetleri seçin, gün ve saat belirleyin, WhatsApp ile iletin.",
+    "en": "Store appointment for set preparation, diamond consultation, resizing and exchange: choose services, a day and time, send via WhatsApp.",
+    "ar": "موعد في المتجر لتجهيز الأطقم واستشارة الألماس وتعديل المقاس والصرف: اختر الخدمات واليوم والساعة وأرسل عبر واتساب."
+  },
+  "keyword": {
+    "tr": "kuyumcu randevu, pırlanta danışmanlığı, yüzük ölçü ayarı",
+    "en": "jeweller appointment, diamond consultation, ring resizing",
+    "ar": "موعد صائغ، استشارة الألماس، تعديل مقاس الخاتم"
+  },
+  "path": "randevu",
+  "icon": "event",
+  "category": "",
+  "status": "play",
+  "desing": {
+    "header": [],
+    "body": [
+      "lh3g5w"
+    ],
+    "footer": []
+  },
+  "index": 4,
+  "url": "",
+  "text": {},
+  "title": {
+    "tr": "Randevu",
+    "en": "Appointment",
+    "ar": "موعد"
+  },
+  "date": "2026-12-03T18:37:33.885Z",
+  "update": "2026-12-03T21:51:00.288Z"
+}

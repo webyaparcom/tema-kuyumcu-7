@@ -1,0 +1,151 @@
+{
+  "name": "Kuyumcu Set Seçici — düğün / nişan seti, parça çıkar, toplam gram + WhatsApp",
+  "description": "Tür çipleri (Tümü / Düğün / Nişan) ve set kartları (radyo); seçili setin özetinde parçalar onay kutusuyla çıkarılır, toplam gram ve tahmini fiyat (işçilik hariç; pırlantalı parça «sorunuz» olarak ayrı) canlı hesaplanır, wa.me «bu seti sor» iletisi parça listesi + toplamla kurulur. Tüm setler ve ilk setin özeti sunucuda basılır (JS'siz okunur). Dış API yok.",
+  "version": "1.0.0",
+  "icon": "redeem",
+  "category": "body",
+  "tags": [
+    "kuyumcu",
+    "düğün",
+    "nişan",
+    "set",
+    "whatsapp",
+    "hesaplayıcı"
+  ],
+  "veri": {
+    "statik": true,
+    "dinamik": false,
+    "kaynak": "data {setler, urunler} + desing.fiyat"
+  },
+  "desing": {
+    "ust": {
+      "tr": "",
+      "en": "",
+      "ar": ""
+    },
+    "baslik": {
+      "tr": "",
+      "en": "",
+      "ar": ""
+    },
+    "metin": {
+      "tr": "",
+      "en": "",
+      "ar": ""
+    },
+    "wa": "",
+    "waGoster": "",
+    "waDemo": false,
+    "firma": "",
+    "fiyat": {
+      "has": 0,
+      "ayar22": 0,
+      "ayar18": 0,
+      "ayar14": 0,
+      "gram": 0,
+      "ceyrek": 0,
+      "yarim": 0,
+      "tam": 0,
+      "ata": 0
+    },
+    "turlar": {
+      "dugun": {
+        "tr": "Düğün",
+        "en": "Wedding",
+        "ar": "زفاف"
+      },
+      "nisan": {
+        "tr": "Nişan",
+        "en": "Engagement",
+        "ar": "خطوبة"
+      }
+    },
+    "waSet": {
+      "tr": "Merhaba {firma}, «{set}» için fiyat ve randevu bilgisi almak istiyorum.\n{liste}\nToplam: {gram}.",
+      "en": "Hello {firma}, I would like price and appointment details for «{set}».\n{liste}\nTotal: {gram}.",
+      "ar": "مرحبًا {firma}، أود معرفة السعر وموعد لطقم «{set}».\n{liste}\nالمجموع: {gram}."
+    },
+    "randevuUrl": "",
+    "etiket": {
+      "tumu": {
+        "tr": "Tümü",
+        "en": "All",
+        "ar": "الكل"
+      },
+      "turAria": {
+        "tr": "Set türü",
+        "en": "Set type",
+        "ar": "نوع الطقم"
+      },
+      "parcaSay": {
+        "tr": "{n} parça",
+        "en": "{n} pieces",
+        "ar": "{n} قطع"
+      },
+      "parcalar": {
+        "tr": "Setteki parçalar — istemediğinizi çıkarın",
+        "en": "Pieces in the set — untick what you don't want",
+        "ar": "قطع الطقم — ألغِ ما لا تريده"
+      },
+      "parca": {
+        "tr": "Parça",
+        "en": "Pieces",
+        "ar": "القطع"
+      },
+      "toplamGram": {
+        "tr": "Toplam gram",
+        "en": "Total weight",
+        "ar": "الوزن الكلي"
+      },
+      "tahminiFiyat": {
+        "tr": "Tahmini fiyat",
+        "en": "Estimated price",
+        "ar": "السعر التقديري"
+      },
+      "pirlantaEk": {
+        "tr": "+ {n} pırlantalı parça (sorunuz)",
+        "en": "+ {n} diamond piece(s) (ask)",
+        "ar": "+ {n} قطعة ألماس (اسأل)"
+      },
+      "sorunuz": {
+        "tr": "fiyat sorunuz",
+        "en": "ask for price",
+        "ar": "اسأل عن السعر"
+      },
+      "waAd": {
+        "tr": "Bu seti WhatsApp'tan sor",
+        "en": "Ask about this set on WhatsApp",
+        "ar": "اسأل عن هذا الطقم عبر واتساب"
+      },
+      "randevuAd": {
+        "tr": "Mağazada randevu al",
+        "en": "Book a store visit",
+        "ar": "احجز زيارة للمتجر"
+      },
+      "not": {
+        "tr": "",
+        "en": "",
+        "ar": ""
+      },
+      "demoNo": {
+        "tr": "Demo numara: {no}",
+        "en": "Demo number: {no}",
+        "ar": "رقم تجريبي: {no}"
+      },
+      "ayarFmt": {
+        "tr": "{n} ayar",
+        "en": "{n}K",
+        "ar": "عيار {n}"
+      },
+      "gramFmt": {
+        "tr": "{n} g",
+        "en": "{n} g",
+        "ar": "{n} غ"
+      }
+    }
+  },
+  "data": {
+    "setler": [],
+    "urunler": []
+  }
+}

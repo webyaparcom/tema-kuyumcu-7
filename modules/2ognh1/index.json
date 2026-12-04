@@ -1,0 +1,50 @@
+{
+  "name": "Yüzük Ölçüsü Rehberi",
+  "description": "Evde yüzük ölçüsü alma rehberi: adım adım yöntem (şerit/ip ile parmak çevresi ya da mevcut yüzüğün iç çapı), mm → numara hesaplayıcı (istemci tarafı, JS kapalıyken tablo yeterli) ve çevre / çap / numara tablosu. Numara, iç çevreden desing.numaraFark (varsayılan 40) çıkarılarak hesaplanır; çap = çevre / π. Tablo aralığı desing.minCevre…maxCevre. Kesin ölçü için mağaza notu her zaman görünür.",
+  "version": "1.0.0",
+  "icon": "straighten",
+  "category": "page-text",
+  "tags": ["kuyumcu", "yüzük", "ölçü", "rehber", "hesaplayıcı"],
+  "desing": {
+    "max": "1100px",
+    "numaraFark": 40,
+    "minCevre": 44,
+    "maxCevre": 70,
+    "title": { "tr": "Yüzük Ölçüsü Nasıl Alınır?", "en": "How to Measure Your Ring Size", "ar": "كيف تقيس مقاس الخاتم؟" },
+    "description": {
+      "tr": "Evde birkaç dakikada yaklaşık ölçünüzü bulabilirsiniz. Alyans ve tektaş gibi özel siparişlerde kesin ölçüyü mağazada almanızı öneririz.",
+      "en": "You can find your approximate size at home in a few minutes. For wedding bands and custom orders we recommend a final measurement in store.",
+      "ar": "يمكنك معرفة مقاسك التقريبي في المنزل خلال دقائق. للدبل والطلبات الخاصة ننصح بأخذ المقاس النهائي في المتجر."
+    },
+    "stepsTitle": { "tr": "Adım adım", "en": "Step by step", "ar": "خطوة بخطوة" },
+    "steps": [
+      { "tr": "İnce bir kâğıt şerit ya da esnemeyen bir ipi, yüzüğü takacağınız parmağın en kalın yerine (boğum) sarın.", "en": "Wrap a thin paper strip or non-stretch string around the widest part (knuckle) of the finger.", "ar": "لفّ شريطًا ورقيًا رفيعًا أو خيطًا غير مطاطي حول أعرض جزء من الإصبع (المفصل)." },
+      { "tr": "Uçların birleştiği noktayı kalemle işaretleyin; şerit ne sıkmalı ne de bol olmalı.", "en": "Mark where the ends meet; the strip should be neither tight nor loose.", "ar": "علّم نقطة التقاء الطرفين؛ يجب ألا يكون الشريط ضيقًا أو واسعًا." },
+      { "tr": "Şeridi açıp cetvelle milimetre cinsinden ölçün: bu sayı parmak çevrenizdir.", "en": "Unroll it and measure in millimetres with a ruler: this is your finger circumference.", "ar": "افرد الشريط وقِسه بالمليمتر بالمسطرة: هذا هو محيط إصبعك." },
+      { "tr": "Mevcut bir yüzüğünüz varsa iç çapını (iç kenardan iç kenara) ölçüp aşağıdaki hesaplayıcıda «çap» seçeneğini kullanabilirsiniz.", "en": "If you have a ring that fits, measure its inner diameter (inside edge to inside edge) and use the “diameter” option below.", "ar": "إن كان لديك خاتم مناسب فقِس قطره الداخلي واستخدم خيار «القطر» في الحاسبة أدناه." },
+      { "tr": "Parmaklar gün içinde ve sıcakta şişebilir; ölçüyü akşamüstü, oda sıcaklığında almak daha doğru sonuç verir.", "en": "Fingers swell during the day and in heat; measuring late afternoon at room temperature is more accurate.", "ar": "تنتفخ الأصابع خلال اليوم وفي الحر؛ القياس عصرًا في حرارة الغرفة أدق." }
+    ],
+    "calcTitle": { "tr": "Ölçüden numaraya", "en": "From measurement to size", "ar": "من القياس إلى المقاس" },
+    "modeLabel": { "tr": "Ne ölçtünüz?", "en": "What did you measure?", "ar": "ماذا قست؟" },
+    "modeCevre": { "tr": "Parmak çevresi", "en": "Finger circumference", "ar": "محيط الإصبع" },
+    "modeCap": { "tr": "Yüzüğün iç çapı", "en": "Ring inner diameter", "ar": "القطر الداخلي للخاتم" },
+    "valueLabel": { "tr": "Ölçü (mm)", "en": "Measurement (mm)", "ar": "القياس (مم)" },
+    "calcButton": { "tr": "Numarayı hesapla", "en": "Calculate size", "ar": "احسب المقاس" },
+    "resultFmt": { "tr": "Yaklaşık numaranız: {n} (çevre {c} mm, çap {d} mm)", "en": "Your approximate size: {n} (circumference {c} mm, diameter {d} mm)", "ar": "مقاسك التقريبي: {n} (المحيط {c} مم، القطر {d} مم)" },
+    "rangeText": { "tr": "Bu ölçü tablo aralığının dışında; lütfen tekrar ölçün ya da mağazaya danışın.", "en": "This measurement is outside the table range; please re-measure or ask in store.", "ar": "هذا القياس خارج نطاق الجدول؛ يُرجى إعادة القياس أو الاستفسار في المتجر." },
+    "tableTitle": { "tr": "Ölçü tablosu", "en": "Size chart", "ar": "جدول المقاسات" },
+    "colNumara": { "tr": "Numara", "en": "Size (TR)", "ar": "المقاس" },
+    "colCevre": { "tr": "İç çevre (mm)", "en": "Inner circumference (mm)", "ar": "المحيط الداخلي (مم)" },
+    "colCap": { "tr": "İç çap (mm)", "en": "Inner diameter (mm)", "ar": "القطر الداخلي (مم)" },
+    "note": {
+      "tr": "Numaralandırma üreticiye göre farklılık gösterebilir. Bu rehber yaklaşık sonuç verir; kesin ölçü için mağazamızda ölçü halkasıyla ücretsiz ölçü alabilirsiniz.",
+      "en": "Size numbering may differ between makers. This guide gives an approximate result; for an exact size, visit our store to be measured with a sizing ring.",
+      "ar": "قد يختلف ترقيم المقاسات بين المصنّعين. يعطي هذا الدليل نتيجة تقريبية؛ للمقاس الدقيق تفضل بزيارة متجرنا للقياس بحلقات القياس."
+    }
+  },
+  "veri": {
+    "statik": true,
+    "dinamik": false,
+    "kaynak": "desing (adımlar, tablo aralığı, numaraFark)"
+  }
+}

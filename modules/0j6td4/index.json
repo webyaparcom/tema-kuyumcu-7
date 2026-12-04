@@ -1,0 +1,56 @@
+{
+  "name": "Kuyumcu Vitrin Galerisi — asimetrik vitrin camı ızgarası + yerel büyütücü",
+  "description": "İlk kare 2×2 büyük, diğerleri kare olan asimetrik ızgara; her karede ayar damgası çipi ve alt yazı, üzerine gelince altın ince çerçeve. Kareye tıklanınca yerel <dialog> büyütücü (önceki/sonraki, Esc, ok tuşları, RTL'de ters); JS yokken kare tam boy görselin bağlantısıdır. Büyük görsel yalnız açılınca yüklenir. Galeri-* şablonlarının D17 kotası dolduğu için kuyumcu-7 ile açıldı.",
+  "version": "1.0.0",
+  "icon": "photo_library",
+  "category": "body",
+  "tags": [
+    "kuyumcu",
+    "galeri",
+    "lightbox",
+    "vitrin"
+  ],
+  "veri": {
+    "statik": true,
+    "dinamik": false,
+    "kaynak": "data (görsel dizisi)"
+  },
+  "desing": {
+    "ust": {
+      "tr": "",
+      "en": "",
+      "ar": ""
+    },
+    "baslik": {
+      "tr": "",
+      "en": "",
+      "ar": ""
+    },
+    "metin": {
+      "tr": "",
+      "en": "",
+      "ar": ""
+    },
+    "kapatAd": {
+      "tr": "Kapat",
+      "en": "Close",
+      "ar": "إغلاق"
+    },
+    "oncekiAd": {
+      "tr": "Önceki",
+      "en": "Previous",
+      "ar": "السابق"
+    },
+    "sonrakiAd": {
+      "tr": "Sonraki",
+      "en": "Next",
+      "ar": "التالي"
+    },
+    "buyutAd": {
+      "tr": "Büyüt",
+      "en": "Enlarge",
+      "ar": "تكبير"
+    }
+  },
+  "data": []
+}
